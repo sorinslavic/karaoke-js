@@ -144,7 +144,8 @@ function render(elapsed) {
   if (elapsed < prep) {
     const remain = Math.ceil(prep - elapsed);
     countdownEl.textContent = "";
-    overlay.hidden = false;
+    // Overlay-ul apare doar in timpul redarii, nu la incarcare/editare (render(0)).
+    overlay.hidden = state !== "playing" && state !== "paused";
     overlayNum.textContent = remain;
     overlayDots.textContent = "● ".repeat(remain).trim();
     positionRows(0, 0);
