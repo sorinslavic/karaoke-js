@@ -152,3 +152,10 @@ body { overflow: hidden; }
   #controls input[type="range"] { width: 80px; }
   #total { font-size: 13px; }
 }
+
+/* Fix inaltime: trackul nu mai impinge pagina in jos */
+#stage { flex: 1 1 auto; min-height: 0; }
+.column { min-height: 0; }
+.viewport { flex: 1 1 auto; min-height: 0; position: relative; }
+.track { position: absolute; left: 0; right: 0; top: 0; }
+.row { margin-top: 0; margin-bottom: 0; }
