@@ -1,41 +1,36 @@
-// Karaoke JS - player configurabil pe mai multe trackuri de voce.
-// Editeaza CONFIG: adauga trackuri (coloanele se genereaza automat),
-// schimba culorile, versurile si duratele.
+// Karaoke JS - platforma de construit karaoke pe mai multe trackuri de voce.
+// Vanilla JavaScript, fara framework-uri, fara build. Gata pentru GitHub Pages.
+//
+// Modelul de date (o configuratie):
+// {
+//   name: "Domn, domn să-nălțăm",
+//   prepSeconds: 5,            // numaratoare inversa la inceput
+//   defaultLineSeconds: 2.2,   // durata implicita a fiecarui rand/vers
+//   tracks: [ { id, name, color }, ... ],   // fiecare track = o coloana
+//   rows: [ { <trackId>: "vers" | null, seconds?: 3.5 }, ... ]
+//   // rows sunt interclasate: fiecare rand e un moment, cate un vers per
+//   // track, null = pauza. seconds suprascrie durata doar pentru randul ala.
+// }
 
-const CONFIG = {
-  // Secunde de pregatire inainte sa inceapa (numaratoare inversa).
+const SAMPLE = {
+  name: "Domn, domn să-nălțăm",
   prepSeconds: 5,
-
-  // Durata implicita a fiecarui rand/vers, in secunde.
-  // Poate fi suprascrisa pe un singur rand cu: seconds: 3.5
   defaultLineSeconds: 2.2,
-
-  // Trackurile de voce. Fiecare track = o coloana verticala.
   tracks: [
     { id: "baieti", name: "BĂIEȚI", color: "#50afff" },
     { id: "fete", name: "FETE", color: "#ff6eaf" },
-    // { id: "toti", name: "TOȚI", color: "#ffd75e" }, // al treilea track
   ],
-
-  // Randurile sunt interclasate: fiecare rand este un moment,
-  // cu cate un vers per track. null = pauza pentru trackul acela.
   rows: [
-    // Intro: doar baietii, de doua ori
     { baieti: "Domn, domn să-nălțăm", fete: null },
     { baieti: "Domn, domn să-nălțăm", fete: null },
-
-    // Strofa 1
     { baieti: "Domn, domn să-nălțăm", fete: "Am plecat să colindăm" },
     { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
     { baieti: "Când boierii nu-s acasă", fete: "Când boierii nu-s acasă" },
     { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
     { baieti: "Când boierii nu-s acasă", fete: "Când boierii nu-s acasă" },
     { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
-    // Pauza intre strofe: doar baietii
     { baieti: "Domn, domn să-nălțăm", fete: null },
     { baieti: "Domn, domn să-nălțăm", fete: null },
-
-    // Strofa 2
     { baieti: "Domn, domn să-nălțăm", fete: "C-au plecat la vânătoare" },
     { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
     { baieti: "Să vâneze căprioare", fete: "Să vâneze căprioare" },
@@ -44,8 +39,6 @@ const CONFIG = {
     { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
     { baieti: "Domn, domn să-nălțăm", fete: null },
     { baieti: "Domn, domn să-nălțăm", fete: null },
-
-    // Strofa 3
     { baieti: "Domn, domn să-nălțăm", fete: "Căprioare n-au vânat" },
     { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
     { baieti: "Și-au vânat un iepuraș", fete: "Și-au vânat un iepuraș" },
@@ -54,8 +47,6 @@ const CONFIG = {
     { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
     { baieti: "Domn, domn să-nălțăm", fete: null },
     { baieti: "Domn, domn să-nălțăm", fete: null },
-
-    // Strofa 4
     { baieti: "Domn, domn să-nălțăm", fete: "Să facă din blana lui" },
     { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
     { baieti: "Veșmânt frumos Domnului", fete: "Veșmânt frumos Domnului" },
@@ -67,47 +58,36 @@ const CONFIG = {
   ],
 };
 
-// ---------- Player (nu trebuie sa editezi mai jos) ----------
+const STORAGE_KEY = "karaoke-js-configs";
+let config = structuredClone(SAMPLE);
 
-const stage = document.getElementById("stage");
-const countdownEl = document.getElementById("countdown");
-const playBtn = document.getElementById("btn-play");
-const restartBtn = document.getElementById("btn-restart");
-const fullscreenBtn = document.getElementById("btn-fullscreen");
-const lineSlider = document.getElementById("line-seconds");
-const lineLabel = document.getElementById("line-label");
-const prepSlider = document.getElementById("prep");
-const prepLabel = document.getElementById("prep-label");
-const totalLabel = document.getElementById("total-label");
+// ---------- Elemente ----------
+const $ = (id) => document.getElementById(id);
+const stage = $("stage"), countdownEl = $("countdown");
+const playBtn = $("btn-play"), editor = $("editor");
+const lineSlider = $("line-seconds"), prepSlider = $("prep");
 
-let state = "idle"; // idle | prep | playing | paused | done
-let rafId = null;
-let startedAt = 0;      // performance.now() la pornire, ajustat la pauza
-let pausedElapsed = 0;  // secunde scurse cand am pus pauza
-let columns = [];       // { track, trackEl, rowEls }
+// ---------- Player ----------
+let state = "idle"; // idle | playing | paused | done
+let rafId = null, startedAt = 0, pausedElapsed = 0;
+let columns = [];
 
-function rowSeconds(row) {
-  return row.seconds ?? Number(lineSlider.value);
-}
-function totalSeconds() {
-  return Number(prepSlider.value) +
-    CONFIG.rows.reduce((sum, row) => sum + rowSeconds(row), 0);
-}
-function formatTime(s) {
-  const m = Math.floor(s / 60);
-  const sec = Math.round(s % 60);
-  return m + ":" + String(sec).padStart(2, "0");
-}
+const rowSeconds = (row) => row.seconds ?? Number(lineSlider.value);
+const totalSeconds = () =>
+  Number(prepSlider.value) + config.rows.reduce((s, r) => s + rowSeconds(r), 0);
+const formatTime = (s) =>
+  Math.floor(s / 60) + ":" + String(Math.round(s % 60)).padStart(2, "0");
+
 function updateLabels() {
-  lineLabel.textContent = Number(lineSlider.value).toFixed(1);
-  prepLabel.textContent = prepSlider.value;
-  totalLabel.textContent = formatTime(totalSeconds());
+  $("line-label").textContent = Number(lineSlider.value).toFixed(1);
+  $("prep-label").textContent = prepSlider.value;
+  $("total-label").textContent = formatTime(totalSeconds());
 }
 
-// Genereaza coloanele din CONFIG.tracks si injecteaza versurile.
+// Genereaza coloanele din config.tracks si injecteaza versurile fiecarui track.
 function buildColumns() {
   stage.innerHTML = "";
-  columns = CONFIG.tracks.map((track) => {
+  columns = config.tracks.map((track) => {
     const section = document.createElement("section");
     section.className = "column";
     section.style.setProperty("--track-color", track.color);
@@ -121,15 +101,16 @@ function buildColumns() {
     const trackEl = document.createElement("div");
     trackEl.className = "track";
 
-    const rowEls = CONFIG.rows.map((row) => {
+    const rowEls = config.rows.map((row) => {
       const el = document.createElement("div");
       el.className = "row";
       const text = row[track.id];
-      el.textContent = text ?? "—";
+      const span = document.createElement("span");
+      span.textContent = text ?? "—";
       if (!text) el.classList.add("rest");
       const fill = document.createElement("div");
       fill.className = "fill";
-      el.appendChild(fill);
+      el.append(fill, span);
       trackEl.appendChild(el);
       return el;
     });
@@ -141,44 +122,37 @@ function buildColumns() {
   });
 }
 
+function positionRows(idx, progress) {
+  for (const col of columns) {
+    const rowH = col.rowEls[0]?.offsetHeight || 104;
+    const smooth = progress * progress * (3 - 2 * progress);
+    const scroll = idx + smooth * 0.85;
+    const offset = col.viewport.clientHeight / 2 - rowH / 2 - scroll * rowH;
+    col.trackEl.style.transform = `translateY(${offset}px)`;
+    col.rowEls.forEach((el, i) => {
+      el.classList.toggle("current", i === idx);
+      el.classList.toggle("sung", i < idx);
+      el.querySelector(".fill").style.width =
+        i === idx ? `${progress * 100}%` : "0%";
+    });
+  }
+}
+
 function render(elapsed) {
   const prep = Number(prepSlider.value);
   if (elapsed < prep) {
-    const remain = Math.ceil(prep - elapsed);
-    countdownEl.textContent = "● ".repeat(remain).trim();
-    positionRows(-1, 0);
+    countdownEl.textContent = "● ".repeat(Math.ceil(prep - elapsed)).trim();
+    positionRows(0, 0);
     return;
   }
   countdownEl.textContent = "";
-  let t = elapsed - prep;
-  let idx = CONFIG.rows.length - 1;
-  let progress = 1;
-  for (let i = 0; i < CONFIG.rows.length; i++) {
-    const dur = rowSeconds(CONFIG.rows[i]);
+  let t = elapsed - prep, idx = config.rows.length - 1, progress = 1;
+  for (let i = 0; i < config.rows.length; i++) {
+    const dur = rowSeconds(config.rows[i]);
     if (t < dur) { idx = i; progress = t / dur; break; }
     t -= dur;
   }
   positionRows(idx, progress);
-}
-
-function positionRows(idx, progress) {
-  for (const col of columns) {
-    const viewportH = col.viewport.clientHeight;
-    const rowH = col.rowEls[0]?.offsetHeight || 110;
-    // Derulare lina in sus, ca la creditele de film:
-    // randul curent sta in centru si urca treptat spre urmatorul.
-    const smooth = progress * progress * (3 - 2 * progress);
-    const scroll = idx + smooth * 0.85;
-    const offset = viewportH / 2 - rowH / 2 - scroll * rowH;
-    col.trackEl.style.transform = `translateY(${offset}px)`;
-
-    col.rowEls.forEach((el, i) => {
-      el.classList.toggle("current", i === idx);
-      el.classList.toggle("sung", i < idx);
-      const fill = el.querySelector(".fill");
-      fill.style.width = i === idx ? `${progress * 100}%` : "0%";
-    });
-  }
 }
 
 function tick(now) {
@@ -192,14 +166,9 @@ function tick(now) {
   render(elapsed);
   rafId = requestAnimationFrame(tick);
 }
-
 function play() {
-  if (state === "paused") {
-    startedAt = performance.now() - pausedElapsed * 1000;
-  } else {
-    buildColumns();
-    startedAt = performance.now();
-  }
+  if (state === "paused") startedAt = performance.now() - pausedElapsed * 1000;
+  else { buildColumns(); startedAt = performance.now(); }
   state = "playing";
   playBtn.textContent = "⏸ Pauză";
   rafId = requestAnimationFrame(tick);
@@ -210,8 +179,8 @@ function pause() {
   playBtn.textContent = "▶ Continuă";
   cancelAnimationFrame(rafId);
 }
-function stop(nextState) {
-  state = nextState;
+function stop(next) {
+  state = next;
   playBtn.textContent = "▶ Pornește";
   cancelAnimationFrame(rafId);
 }
@@ -221,23 +190,219 @@ function restart() {
   buildColumns();
   render(0);
 }
+function applyConfig(cfg) {
+  config = structuredClone(cfg);
+  lineSlider.value = config.defaultLineSeconds ?? 2.2;
+  prepSlider.value = config.prepSeconds ?? 5;
+  $("config-name").value = config.name ?? "";
+  updateLabels();
+  buildEditor();
+  restart();
+}
 
-playBtn.addEventListener("click", () => {
-  if (state === "playing") pause(); else play();
-});
-restartBtn.addEventListener("click", restart);
-fullscreenBtn.addEventListener("click", () => {
+playBtn.addEventListener("click", () => (state === "playing" ? pause() : play()));
+$("btn-restart").addEventListener("click", restart);
+$("btn-fullscreen").addEventListener("click", () => {
   if (document.fullscreenElement) document.exitFullscreen();
   else document.documentElement.requestFullscreen();
 });
-lineSlider.addEventListener("input", updateLabels);
-prepSlider.addEventListener("input", updateLabels);
+lineSlider.addEventListener("input", () => {
+  config.defaultLineSeconds = Number(lineSlider.value);
+  updateLabels();
+});
+prepSlider.addEventListener("input", () => {
+  config.prepSeconds = Number(prepSlider.value);
+  updateLabels();
+});
 window.addEventListener("resize", () => {
-  if (state === "idle" || state === "done") render(state === "done" ? totalSeconds() : 0);
+  if (state === "idle") render(0);
+  if (state === "done") render(totalSeconds());
 });
 
-lineSlider.value = CONFIG.defaultLineSeconds;
-prepSlider.value = CONFIG.prepSeconds;
-updateLabels();
-buildColumns();
-render(0);
+// ---------- Editor ----------
+$("btn-editor").addEventListener("click", () => { editor.hidden = false; });
+$("btn-close-editor").addEventListener("click", () => { editor.hidden = true; });
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+function smallBtn(label, title, onClick) {
+  const b = el("button", "small-btn", label);
+  b.type = "button";
+  b.title = title;
+  b.addEventListener("click", onClick);
+  return b;
+}
+
+function buildEditor() {
+  // Trackuri: nume + culoare + stergere
+  const tracksBox = $("tracks-editor");
+  tracksBox.innerHTML = "";
+  config.tracks.forEach((track, ti) => {
+    const box = el("div", "track-edit");
+    const color = el("input");
+    color.type = "color";
+    color.value = track.color;
+    color.title = "Culoarea trackului";
+    color.addEventListener("input", () => {
+      track.color = color.value;
+      buildColumns(); render(0);
+    });
+    const name = el("input");
+    name.type = "text";
+    name.value = track.name;
+    name.placeholder = "Nume track";
+    name.addEventListener("input", () => {
+      track.name = name.value;
+      buildColumns(); render(0);
+    });
+    box.append(color, name);
+    if (config.tracks.length > 1) {
+      box.append(smallBtn("🗑", "Șterge trackul", () => {
+        config.tracks.splice(ti, 1);
+        config.rows.forEach((r) => delete r[track.id]);
+        buildEditor(); restart();
+      }));
+    }
+    tracksBox.appendChild(box);
+  });
+
+  // Randuri: cate un camp per track + durata proprie (optional)
+  const rowsBox = $("rows-editor");
+  rowsBox.innerHTML = "";
+  config.rows.forEach((row, ri) => {
+    const box = el("div", "row-edit");
+    box.append(el("span", "num", String(ri + 1)));
+    for (const track of config.tracks) {
+      const input = el("input");
+      input.type = "text";
+      input.value = row[track.id] ?? "";
+      input.placeholder = track.name;
+      input.style.borderColor = track.color;
+      input.addEventListener("input", () => {
+        row[track.id] = input.value.trim() === "" ? null : input.value;
+        buildColumns(); render(0);
+      });
+      box.append(input);
+    }
+    const secs = el("input");
+    secs.type = "number";
+    secs.min = "0.3"; secs.step = "0.1";
+    secs.placeholder = "s";
+    secs.title = "Durata acestui rând (gol = implicită)";
+    if (row.seconds != null) secs.value = row.seconds;
+    secs.addEventListener("input", () => {
+      if (secs.value === "") delete row.seconds;
+      else row.seconds = Number(secs.value);
+      updateLabels();
+    });
+    box.append(secs);
+    box.append(smallBtn("↑", "Mută sus", () => {
+      if (ri === 0) return;
+      [config.rows[ri - 1], config.rows[ri]] = [config.rows[ri], config.rows[ri - 1]];
+      buildEditor(); restart();
+    }));
+    box.append(smallBtn("↓", "Mută jos", () => {
+      if (ri === config.rows.length - 1) return;
+      [config.rows[ri + 1], config.rows[ri]] = [config.rows[ri], config.rows[ri + 1]];
+      buildEditor(); restart();
+    }));
+    box.append(smallBtn("🗑", "Șterge rândul", () => {
+      config.rows.splice(ri, 1);
+      buildEditor(); restart(); updateLabels();
+    }));
+    rowsBox.appendChild(box);
+  });
+}
+
+$("btn-add-track").addEventListener("click", () => {
+  const colors = ["#ffd75e", "#7ee787", "#c792ea", "#ff9e64", "#4dd0e1"];
+  const id = "track" + Date.now().toString(36);
+  config.tracks.push({
+    id,
+    name: "TRACK " + (config.tracks.length + 1),
+    color: colors[config.tracks.length % colors.length],
+  });
+  config.rows.forEach((r) => (r[id] = null));
+  buildEditor(); restart();
+});
+$("btn-add-row").addEventListener("click", () => {
+  const row = {};
+  config.tracks.forEach((t) => (row[t.id] = null));
+  config.rows.push(row);
+  buildEditor(); restart(); updateLabels();
+});
+
+// ---------- Configuratii salvate (localStorage) ----------
+function loadSaved() {
+  try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) ?? {}; }
+  catch { return {}; }
+}
+function refreshConfigList() {
+  const list = $("config-list");
+  list.innerHTML = "";
+  const saved = loadSaved();
+  const names = Object.keys(saved);
+  if (!names.length) {
+    const opt = el("option", null, "(nicio configurație salvată)");
+    opt.value = "";
+    list.appendChild(opt);
+    return;
+  }
+  for (const name of names) {
+    const opt = el("option", null, name);
+    opt.value = name;
+    list.appendChild(opt);
+  }
+}
+$("btn-save-config").addEventListener("click", () => {
+  const name = $("config-name").value.trim() || config.name || "Fără nume";
+  config.name = name;
+  const saved = loadSaved();
+  saved[name] = structuredClone(config);
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+  refreshConfigList();
+  $("config-list").value = name;
+});
+$("btn-load-config").addEventListener("click", () => {
+  const name = $("config-list").value;
+  const saved = loadSaved();
+  if (name && saved[name]) applyConfig(saved[name]);
+});
+$("btn-delete-config").addEventListener("click", () => {
+  const name = $("config-list").value;
+  const saved = loadSaved();
+  if (name && saved[name]) {
+    delete saved[name];
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+    refreshConfigList();
+  }
+});
+$("btn-sample").addEventListener("click", () => applyConfig(SAMPLE));
+$("btn-export").addEventListener("click", () => {
+  const blob = new Blob([JSON.stringify(config, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = (config.name || "karaoke").replace(/[^\w-]+/g, "-") + ".json";
+  a.click();
+  URL.revokeObjectURL(a.href);
+});
+$("import-file").addEventListener("change", async (e) => {
+  const file = e.target.files[0];
+  if (!file) return;
+  try {
+    const cfg = JSON.parse(await file.text());
+    if (!Array.isArray(cfg.tracks) || !Array.isArray(cfg.rows)) throw new Error("format");
+    applyConfig(cfg);
+  } catch {
+    alert("Fișierul nu e o configurație Karaoke JS validă.");
+  }
+  e.target.value = "";
+});
+
+// ---------- Pornire ----------
+applyConfig(SAMPLE);
+refreshConfigList();

@@ -35,3 +35,12 @@ rows: [
   { baieti: "Domn, domn să-nălțăm", fete: "Am plecat să colindăm", toti: null, seconds: 3 },
 ]
 ```
+
+## Platforma de construit karaoke
+
+Apasă **✏️ Editare** în pagină:
+
+- **Trackuri**: adaugi/ștergi trackuri, le schimbi numele și culoarea; coloanele se generează automat.
+- **Versuri**: editezi fiecare rând interclasat, adaugi/ștergi/muți rânduri, setezi durata pe un rând anume.
+- **Configurații**: salvezi/încarci/ștergi configurații în browser (localStorage), export/import JSON.
+- Exemplul inclus: „Domn, domn să-nălțăm”, 2 trackuri (băieți albastru, fete roz), timing egal 2,2 s/vers.

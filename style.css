@@ -1,13 +1,13 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
+html, body { height: 100dvh; }
 body {
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
   background: #0d122c;
   color: #eef1ff;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  overflow-x: hidden;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  overflow: hidden;
 }
 
 /* Zapada discreta */
@@ -19,68 +19,80 @@ body::before {
   background-image:
     radial-gradient(2px 2px at 20px 30px, #fff, transparent),
     radial-gradient(2px 2px at 130px 90px, #fff, transparent),
-    radial-gradient(1.5px 1.5px at 70px 160px, #fff, transparent),
-    radial-gradient(2px 2px at 200px 50px, #fff, transparent);
+    radial-gradient(1.5px 1.5px at 70px 160px, #fff, transparent);
   background-size: 240px 220px;
-  opacity: 0.5;
+  opacity: 0.45;
+  z-index: 0;
 }
+header, main, footer { position: relative; z-index: 1; }
 
-header {
-  text-align: center;
-  padding: 14px 10px 4px;
-}
-header h1 { font-size: clamp(22px, 4vw, 40px); color: #ffd75e; }
-#countdown { height: 28px; font-size: 20px; color: #ffd75e; letter-spacing: 6px; }
-
-#stage {
-  flex: 1;
+/* ---------- Bara de sus ---------- */
+#topbar {
   display: flex;
-  gap: 16px;
-  padding: 10px 16px;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 14px;
+}
+#topbar h1 { font-size: clamp(18px, 3vw, 30px); color: #ffd75e; white-space: nowrap; }
+#countdown { flex: 1; text-align: center; color: #ffd75e; letter-spacing: 6px; font-size: 18px; min-height: 22px; }
+#topbar nav { display: flex; gap: 8px; }
+
+/* ---------- Scena: coloanele trackurilor ---------- */
+#stage {
+  display: flex;
+  gap: 14px;
+  padding: 6px 14px;
   min-height: 0;
 }
-
 .column {
-  flex: 1;
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 0;
   display: flex;
   flex-direction: column;
   background: #162044;
   border: 3px solid var(--track-color);
-  border-radius: 24px;
+  border-radius: 22px;
   overflow: hidden;
-  min-width: 0;
 }
 .column h2 {
+  flex: 0 0 auto;
   text-align: center;
   background: var(--track-color);
   color: #0e1026;
-  padding: 10px;
-  font-size: clamp(18px, 3vw, 34px);
+  padding: 8px 4px;
+  font-size: clamp(16px, 2.6vw, 32px);
   letter-spacing: 2px;
 }
 
+/* Div-ul in care se face scroll de text:
+   inaltime fixa din layout, continutul absolut inauntru. */
 .viewport {
-  flex: 1;
-  overflow: hidden;
+  flex: 1 1 auto;
+  min-height: 0;
   position: relative;
-  mask-image: linear-gradient(transparent, black 18%, black 82%, transparent);
-  -webkit-mask-image: linear-gradient(transparent, black 18%, black 82%, transparent);
+  overflow: hidden;
+  mask-image: linear-gradient(transparent, black 16%, black 84%, transparent);
+  -webkit-mask-image: linear-gradient(transparent, black 16%, black 84%, transparent);
 }
-.track { will-change: transform; }
-
+.track {
+  position: absolute;
+  left: 0; right: 0; top: 0;
+  will-change: transform;
+}
 .row {
   position: relative;
-  height: 110px;
+  height: 104px;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 8px 18px;
-  font-size: clamp(20px, 3.2vw, 38px);
+  padding: 6px 16px;
+  margin: 0 12px;
+  font-size: clamp(19px, 3vw, 36px);
   font-weight: 700;
   color: #dfe6ff;
-  border-radius: 18px;
-  margin: 4px 14px;
+  border-radius: 16px;
   overflow: hidden;
 }
 .row .fill {
@@ -89,9 +101,7 @@ header h1 { font-size: clamp(22px, 4vw, 40px); color: #ffd75e; }
   width: 0%;
   background: var(--track-color);
   opacity: 0.28;
-  z-index: 0;
 }
-.row { z-index: 1; }
 .row.current {
   color: var(--track-color);
   outline: 3px solid var(--track-color);
@@ -101,61 +111,106 @@ header h1 { font-size: clamp(22px, 4vw, 40px); color: #ffd75e; }
 .row.rest { color: #69759e; font-weight: 400; }
 .row.current.rest { color: var(--track-color); }
 
+/* ---------- Controale ---------- */
 #controls {
   display: flex;
   flex-wrap: wrap;
-  gap: 14px;
+  gap: 10px 16px;
   align-items: center;
   justify-content: center;
-  padding: 14px;
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
 }
-#controls button {
-  font-size: 18px;
+button, .file-btn {
+  font-size: 16px;
   font-weight: 700;
-  padding: 10px 22px;
+  padding: 9px 18px;
   border: none;
   border-radius: 999px;
   background: #ffd75e;
   color: #0e1026;
   cursor: pointer;
+  font-family: inherit;
 }
-#controls button:hover { filter: brightness(1.08); }
-#controls label { font-size: 15px; display: flex; align-items: center; gap: 8px; }
-#total { font-size: 15px; color: #aab6dd; }
+button:hover, .file-btn:hover { filter: brightness(1.08); }
+#controls label { font-size: 14px; display: flex; align-items: center; gap: 7px; }
+#total { font-size: 14px; color: #aab6dd; }
 
-/* Telefon: totul trebuie sa incapa pe un ecran, fara scroll de pagina */
-html, body { height: 100dvh; }
-body { overflow: hidden; }
-#stage { min-height: 0; }
-.viewport { min-height: 0; }
+/* ---------- Editor ---------- */
+#editor {
+  position: fixed;
+  top: 0; right: 0; bottom: 0;
+  width: min(560px, 100vw);
+  background: #111838;
+  border-left: 2px solid #2c3a75;
+  z-index: 10;
+  overflow-y: auto;
+  padding: 16px;
+  box-shadow: -12px 0 32px rgba(0,0,0,.5);
+}
+#editor-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+#editor section { margin-bottom: 22px; }
+#editor h3 { color: #ffd75e; margin-bottom: 10px; font-size: 17px; }
+.hint { color: #aab6dd; font-size: 13px; margin-bottom: 10px; }
+.row-flex { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; align-items: center; }
+#editor input[type="text"], #editor select {
+  flex: 1;
+  min-width: 120px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid #2c3a75;
+  background: #0d122c;
+  color: #eef1ff;
+  font-size: 15px;
+}
+#editor button, #editor .file-btn { font-size: 14px; padding: 8px 14px; }
 
+.track-edit, .row-edit {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  background: #162044;
+  border: 1px solid #2c3a75;
+  border-radius: 12px;
+  padding: 8px;
+  margin-bottom: 8px;
+}
+.track-edit input[type="color"] {
+  width: 44px; height: 38px;
+  border: none; border-radius: 8px;
+  background: none; cursor: pointer; padding: 0;
+}
+.row-edit { flex-wrap: wrap; }
+.row-edit .num { color: #aab6dd; font-size: 13px; width: 26px; text-align: right; }
+.row-edit input[type="text"] { flex: 1 1 130px; }
+.row-edit input[type="number"] {
+  width: 64px;
+  padding: 9px 8px;
+  border-radius: 10px;
+  border: 1px solid #2c3a75;
+  background: #0d122c;
+  color: #eef1ff;
+  font-size: 14px;
+}
+.small-btn { padding: 6px 10px !important; font-size: 13px !important; }
+
+/* ---------- Telefon ---------- */
 @media (max-width: 700px) {
-  header { padding: 8px 6px 0; }
-  header h1 { font-size: 20px; }
-  #countdown { height: 20px; font-size: 15px; }
-  #stage { gap: 8px; padding: 6px 8px; }
+  #topbar { padding: 6px 10px; }
+  #topbar h1 { font-size: 17px; }
+  #countdown { font-size: 14px; letter-spacing: 4px; }
+  #topbar button { font-size: 13px; padding: 7px 12px; }
+  #stage { gap: 8px; padding: 4px 8px; }
   .column { border-width: 2px; border-radius: 16px; }
-  .column h2 { padding: 6px 2px; font-size: 16px; letter-spacing: 1px; }
-  .row {
-    height: 84px;
-    font-size: 19px;
-    padding: 4px 8px;
-    margin: 3px 6px;
-    border-radius: 12px;
-  }
-  #controls {
-    gap: 8px;
-    padding: 8px 6px calc(8px + env(safe-area-inset-bottom));
-  }
-  #controls button { font-size: 15px; padding: 8px 14px; }
-  #controls label { font-size: 13px; gap: 5px; }
-  #controls input[type="range"] { width: 80px; }
-  #total { font-size: 13px; }
+  .column h2 { padding: 6px 2px; font-size: 15px; letter-spacing: 1px; }
+  .row { height: 82px; font-size: 18px; padding: 4px 8px; margin: 0 6px; border-radius: 12px; }
+  #controls { gap: 7px 10px; padding: 8px 8px calc(8px + env(safe-area-inset-bottom)); }
+  #controls button { font-size: 14px; padding: 8px 13px; }
+  #controls label { font-size: 12px; gap: 4px; }
+  #controls input[type="range"] { width: 72px; }
+  #total { font-size: 12px; }
 }
-
-/* Fix inaltime: trackul nu mai impinge pagina in jos */
-#stage { flex: 1 1 auto; min-height: 0; }
-.column { min-height: 0; }
-.viewport { flex: 1 1 auto; min-height: 0; position: relative; }
-.track { position: absolute; left: 0; right: 0; top: 0; }
-.row { margin-top: 0; margin-bottom: 0; }

@@ -3,30 +3,72 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Karaoke JS — player pe mai multe voci</title>
+<title>Karaoke JS — platformă de construit karaoke</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <h1>🎄 Domn, domn să-nălțăm</h1>
+<header id="topbar">
+  <h1>🎄 Karaoke JS</h1>
   <div id="countdown" aria-live="polite"></div>
+  <nav>
+    <button id="btn-editor" type="button">✏️ Editare</button>
+    <button id="btn-fullscreen" type="button">⛶</button>
+  </nav>
 </header>
 
-<!-- Coloanele se genereaza din CONFIG.tracks (vezi app.js) -->
-<main id="stage"></main>
+<main id="stage" aria-label="Player karaoke"></main>
 
 <footer id="controls">
   <button id="btn-play" type="button">▶ Pornește</button>
-  <button id="btn-restart" type="button">↺ De la început</button>
-  <label>Vers: <span id="line-label">2.2</span>s
+  <button id="btn-restart" type="button">↺</button>
+  <label>Vers <span id="line-label">2.2</span>s
     <input id="line-seconds" type="range" min="1" max="5" step="0.1" value="2.2">
   </label>
-  <label>Pregătire: <span id="prep-label">5</span>s
+  <label>Pregătire <span id="prep-label">5</span>s
     <input id="prep" type="range" min="0" max="10" step="1" value="5">
   </label>
-  <span id="total">Total: <span id="total-label">1:20</span></span>
-  <button id="btn-fullscreen" type="button">⛶ Ecran întreg</button>
+  <span id="total">Total <span id="total-label">1:20</span></span>
 </footer>
+
+<aside id="editor" hidden aria-label="Editor karaoke">
+  <div id="editor-head">
+    <h2>✏️ Editor karaoke</h2>
+    <button id="btn-close-editor" type="button">✕ Închide</button>
+  </div>
+
+  <section>
+    <h3>Configurații salvate</h3>
+    <div class="row-flex">
+      <input id="config-name" type="text" placeholder="Numele configurației">
+      <button id="btn-save-config" type="button">💾 Salvează</button>
+    </div>
+    <div class="row-flex">
+      <select id="config-list"></select>
+      <button id="btn-load-config" type="button">Încarcă</button>
+      <button id="btn-delete-config" type="button">Șterge</button>
+    </div>
+    <div class="row-flex">
+      <button id="btn-sample" type="button">↩ Exemplul Domn, domn</button>
+      <button id="btn-export" type="button">⬇ Export JSON</button>
+      <label class="file-btn">⬆ Import JSON
+        <input id="import-file" type="file" accept="application/json" hidden>
+      </label>
+    </div>
+  </section>
+
+  <section>
+    <h3>Trackuri de voce</h3>
+    <div id="tracks-editor"></div>
+    <button id="btn-add-track" type="button">＋ Adaugă track</button>
+  </section>
+
+  <section>
+    <h3>Versuri interclasate</h3>
+    <p class="hint">Fiecare rând e un moment. Lasă gol = pauză. „s” gol = durata implicită.</p>
+    <div id="rows-editor"></div>
+    <button id="btn-add-row" type="button">＋ Adaugă rând</button>
+  </section>
+</aside>
 
 <script src="app.js"></script>
 </body>
