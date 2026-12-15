@@ -223,3 +223,87 @@ button:hover, .file-btn:hover { filter: brightness(1.08); }
   #topbar nav { flex: 0 0 auto; gap: 6px; }
   #topbar nav button { font-size: 12px; padding: 7px 10px; white-space: nowrap; }
 }
+
+/* ---------- Tema glamorous ---------- */
+body {
+  background:
+    radial-gradient(900px 500px at 15% -10%, rgba(255,110,175,.28), transparent 60%),
+    radial-gradient(900px 500px at 85% -10%, rgba(80,175,255,.30), transparent 60%),
+    radial-gradient(700px 500px at 50% 115%, rgba(255,215,94,.18), transparent 60%),
+    linear-gradient(160deg, #141033 0%, #0d122c 55%, #1a0f2e 100%);
+}
+#topbar h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  background: linear-gradient(90deg, #ffe9a8, #ffd75e, #ffb84d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: none;
+  letter-spacing: 1px;
+}
+.column {
+  background: linear-gradient(180deg, rgba(255,255,255,.09), rgba(255,255,255,.03));
+  border: 1px solid color-mix(in srgb, var(--track-color) 65%, white 10%);
+  box-shadow: 0 18px 44px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.18),
+    0 0 34px color-mix(in srgb, var(--track-color) 28%, transparent);
+  backdrop-filter: blur(10px);
+}
+.column h2 {
+  background: linear-gradient(90deg,
+    color-mix(in srgb, var(--track-color) 70%, white 30%),
+    var(--track-color),
+    color-mix(in srgb, var(--track-color) 75%, #7b2ff7 25%));
+  letter-spacing: 4px;
+  text-shadow: 0 1px 0 rgba(255,255,255,.35);
+}
+.row { text-shadow: 0 2px 14px rgba(0,0,0,.45); }
+.row.current {
+  background: linear-gradient(90deg, rgba(255,255,255,.10), rgba(255,255,255,.04));
+  box-shadow: 0 0 26px color-mix(in srgb, var(--track-color) 45%, transparent),
+    inset 0 1px 0 rgba(255,255,255,.25);
+}
+button, .file-btn {
+  background: linear-gradient(135deg, #ffe9a8, #ffd75e 45%, #ff9e4d);
+  box-shadow: 0 8px 22px rgba(255,180,77,.35), inset 0 1px 0 rgba(255,255,255,.6);
+}
+#editor {
+  background: linear-gradient(180deg, #1b1440, #111838);
+  border-left: 1px solid rgba(255,215,94,.4);
+}
+
+/* ---------- Countdown pe mijlocul paginii ---------- */
+#countdown-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  background: radial-gradient(closest-side, rgba(13,18,44,.55), transparent);
+}
+#countdown-overlay[hidden] { display: none; }
+#countdown-number {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(110px, 26vw, 220px);
+  font-weight: 700;
+  line-height: 1;
+  background: linear-gradient(180deg, #fff3c4, #ffd75e, #ff9e4d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 10px 34px rgba(255,180,77,.45));
+  animation: countdown-pulse 1s ease-in-out infinite;
+}
+#countdown-dots {
+  margin-top: 10px;
+  font-size: clamp(20px, 5vw, 34px);
+  letter-spacing: 14px;
+  color: #ffd75e;
+  text-shadow: 0 0 18px rgba(255,215,94,.8);
+}
+@keyframes countdown-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.07); }
+}

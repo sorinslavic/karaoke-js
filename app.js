@@ -5,7 +5,7 @@
 // {
 //   name: "Domn, domn să-nălțăm",
 //   prepSeconds: 5,            // numaratoare inversa la inceput
-//   defaultLineSeconds: 2.2,   // durata implicita a fiecarui rand/vers
+//   defaultLineSeconds: 1.9,   // durata implicita a fiecarui rand/vers
 //   tracks: [ { id, name, color }, ... ],   // fiecare track = o coloana
 //   rows: [ { <trackId>: "vers" | null, seconds?: 3.5 }, ... ]
 //   // rows sunt interclasate: fiecare rand e un moment, cate un vers per
@@ -15,7 +15,7 @@
 const SAMPLE = {
   name: "Domn, domn să-nălțăm",
   prepSeconds: 5,
-  defaultLineSeconds: 2.2,
+  defaultLineSeconds: 1.9,
   tracks: [
     { id: "baieti", name: "BĂIEȚI", color: "#50afff" },
     { id: "fete", name: "FETE", color: "#ff6eaf" },
@@ -64,6 +64,7 @@ let config = structuredClone(SAMPLE);
 // ---------- Elemente ----------
 const $ = (id) => document.getElementById(id);
 const stage = $("stage"), countdownEl = $("countdown");
+const overlay = $("countdown-overlay"), overlayNum = $("countdown-number"), overlayDots = $("countdown-dots");
 const playBtn = $("btn-play"), editor = $("editor");
 const lineSlider = $("line-seconds"), prepSlider = $("prep");
 
@@ -141,11 +142,16 @@ function positionRows(idx, progress) {
 function render(elapsed) {
   const prep = Number(prepSlider.value);
   if (elapsed < prep) {
-    countdownEl.textContent = "● ".repeat(Math.ceil(prep - elapsed)).trim();
+    const remain = Math.ceil(prep - elapsed);
+    countdownEl.textContent = "";
+    overlay.hidden = false;
+    overlayNum.textContent = remain;
+    overlayDots.textContent = "● ".repeat(remain).trim();
     positionRows(0, 0);
     return;
   }
   countdownEl.textContent = "";
+  overlay.hidden = true;
   let t = elapsed - prep, idx = config.rows.length - 1, progress = 1;
   for (let i = 0; i < config.rows.length; i++) {
     const dur = rowSeconds(config.rows[i]);
@@ -161,6 +167,7 @@ function tick(now) {
     render(totalSeconds());
     stop("done");
     countdownEl.textContent = "🎄 La mulți ani!";
+    overlay.hidden = true;
     return;
   }
   render(elapsed);
@@ -187,6 +194,7 @@ function stop(next) {
 function restart() {
   stop("idle");
   countdownEl.textContent = "";
+  overlay.hidden = true;
   buildColumns();
   render(0);
 }
