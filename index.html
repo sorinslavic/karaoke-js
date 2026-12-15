@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Karaoke JS — player pe mai multe voci</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🎄 Domn, domn să-nălțăm</h1>
+  <div id="countdown" aria-live="polite"></div>
+</header>
+
+<!-- Coloanele se genereaza din CONFIG.tracks (vezi app.js) -->
+<main id="stage"></main>
+
+<footer id="controls">
+  <button id="btn-play" type="button">▶ Pornește</button>
+  <button id="btn-restart" type="button">↺ De la început</button>
+  <label>Vers: <span id="line-label">2.2</span>s
+    <input id="line-seconds" type="range" min="1" max="5" step="0.1" value="2.2">
+  </label>
+  <label>Pregătire: <span id="prep-label">5</span>s
+    <input id="prep" type="range" min="0" max="10" step="1" value="5">
+  </label>
+  <span id="total">Total: <span id="total-label">1:20</span></span>
+  <button id="btn-fullscreen" type="button">⛶ Ecran întreg</button>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
