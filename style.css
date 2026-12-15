@@ -214,3 +214,12 @@ button:hover, .file-btn:hover { filter: brightness(1.08); }
   #controls input[type="range"] { width: 72px; }
   #total { font-size: 12px; }
 }
+
+/* Fix bara de sus pe telefon: butonul Editare trebuie sa fie vizibil */
+@media (max-width: 700px) {
+  #topbar { gap: 6px; padding: 6px 8px; }
+  #topbar h1 { font-size: 15px; }
+  #countdown { font-size: 11px; letter-spacing: 2px; min-width: 0; overflow: hidden; }
+  #topbar nav { flex: 0 0 auto; gap: 6px; }
+  #topbar nav button { font-size: 12px; padding: 7px 10px; white-space: nowrap; }
+}
