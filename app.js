@@ -256,7 +256,7 @@ const SAMPLE2 = {
 
 const SAMPLE3 = {
   "name": "Iată vin colindători",
-  "prepSeconds": 8,
+  "prepSeconds": 7.5,
   "audio": "IATA_AUDIO",
   "defaultLineSeconds": 2.94,
   "tracks": [
@@ -281,19 +281,19 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde, colinde, colinde",
       "fete": null,
       "baieti": null,
-      "seconds": 4
+      "seconds": 4.3
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde",
       "fete": "Iată vin colindători",
       "baieti": null,
-      "seconds": 3.82
+      "seconds": 3.72
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "Florile dalbe",
       "baieti": "Florile dalbe",
-      "seconds": 1.8
+      "seconds": 1.9
     },
     {
       "fundal": "Colinde, colinde, colinde",
@@ -305,19 +305,19 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde, colinde, colinde",
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 3.91
+      "seconds": 3.75
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde",
       "fete": "Și ei vin mereu, mereu",
       "baieti": null,
-      "seconds": 3.82
+      "seconds": 3.72
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "Florile dalbe",
       "baieti": "Florile dalbe",
-      "seconds": 1.8
+      "seconds": 1.9
     },
     {
       "fundal": "Colinde, colinde, colinde",
@@ -329,19 +329,19 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde, colinde, colinde",
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 3.91
+      "seconds": 3.75
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde",
       "fete": "Dumnezeu adevărat",
       "baieti": null,
-      "seconds": 3.82
+      "seconds": 3.72
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "Florile dalbe",
       "baieti": "Florile dalbe",
-      "seconds": 1.8
+      "seconds": 1.9
     },
     {
       "fundal": "Colinde, colinde, colinde",
@@ -353,19 +353,19 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde, colinde, colinde",
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 3.91
+      "seconds": 3.75
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde",
       "fete": "Iată vin colindători",
       "baieti": null,
-      "seconds": 3.82
+      "seconds": 3.72
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "Florile dalbe",
       "baieti": "Florile dalbe",
-      "seconds": 1.8
+      "seconds": 1.9
     },
     {
       "fundal": "Colinde, colinde, colinde",
@@ -377,7 +377,7 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde, colinde, colinde",
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 3.91
+      "seconds": 3.75
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde",
@@ -439,9 +439,15 @@ function buildColumns() {
     const trackEl = document.createElement("div");
     trackEl.className = "track";
 
-    const rowEls = config.rows.map((row) => {
+    const rowEls = config.rows.map((row, rowIdx) => {
       const el = document.createElement("div");
       el.className = "row";
+      el.title = "Click = sari la momentul ăsta";
+      el.addEventListener("click", (ev) => {
+        const rect = el.getBoundingClientRect();
+        const frac = Math.min(1, Math.max(0, (ev.clientX - rect.left) / rect.width));
+        seekTo(rowStartTime(rowIdx) + frac * rowSeconds(row));
+      });
       const text = row[track.id];
       const span = document.createElement("span");
       span.textContent = text ?? "—";
@@ -546,6 +552,25 @@ function stopAudio() {
   try { audioEl.currentTime = 0; } catch {}
 }
 
+function rowStartTime(idx) {
+  let t = Number(prepSlider.value);
+  for (let i = 0; i < idx; i++) t += rowSeconds(config.rows[i]);
+  return t;
+}
+function seekTo(seconds) {
+  const target = Math.min(totalSeconds(), Math.max(0, seconds));
+  const audio = ensureAudio();
+  if (state === "playing") {
+    startedAt = performance.now() - target * 1000;
+    if (audio) { try { audio.currentTime = target; } catch {} audio.play().catch(() => {}); }
+  } else {
+    state = "paused";
+    pausedElapsed = target;
+    playBtn.textContent = "▶ Continuă";
+    if (audio) { audio.pause(); try { audio.currentTime = target; } catch {} }
+    render(target);
+  }
+}
 function play() {
   const audio = ensureAudio();
   if (state === "paused") {

@@ -352,3 +352,6 @@ body { background: radial-gradient(1200px 700px at 20% -10%, #3a2b5c 0%, transpa
 .column { background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.10); backdrop-filter: blur(6px); }
 .row.current { box-shadow: 0 6px 24px rgba(0,0,0,.35), inset 0 0 0 1px rgba(255,255,255,.12); }
 .row .dur-label { opacity: .45; }
+
+.row { cursor: pointer; }
+.row:hover { outline: 1px dashed rgba(255,255,255,.35); }
