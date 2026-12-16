@@ -293,13 +293,13 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde",
       "fete": "Florile dalbe",
       "baieti": "Florile dalbe",
-      "seconds": 1.7
+      "seconds": 1.8
     },
     {
       "fundal": "Colinde, colinde, colinde",
       "fete": "Noaptea pe la cântători",
       "baieti": null,
-      "seconds": 2.69
+      "seconds": 3.19
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde",
@@ -317,13 +317,13 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde",
       "fete": "Florile dalbe",
       "baieti": "Florile dalbe",
-      "seconds": 1.7
+      "seconds": 1.8
     },
     {
       "fundal": "Colinde, colinde, colinde",
       "fete": "Și-l aduc pe Dumnezeu",
       "baieti": null,
-      "seconds": 2.69
+      "seconds": 3.19
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde",
@@ -341,13 +341,13 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde",
       "fete": "Florile dalbe",
       "baieti": "Florile dalbe",
-      "seconds": 1.7
+      "seconds": 1.8
     },
     {
       "fundal": "Colinde, colinde, colinde",
       "fete": "Soare-n raze luminat",
       "baieti": null,
-      "seconds": 2.69
+      "seconds": 3.19
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde",
@@ -365,13 +365,13 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde",
       "fete": "Florile dalbe",
       "baieti": "Florile dalbe",
-      "seconds": 1.7
+      "seconds": 1.8
     },
     {
       "fundal": "Colinde, colinde, colinde",
       "fete": "Noaptea pe la cântători",
       "baieti": null,
-      "seconds": 2.69
+      "seconds": 3.19
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde",
