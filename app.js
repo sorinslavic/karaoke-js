@@ -258,7 +258,7 @@ const SAMPLE3 = {
   "name": "Iată vin colindători",
   "prepSeconds": 8,
   "audio": "IATA_AUDIO",
-  "defaultLineSeconds": 4.2,
+  "defaultLineSeconds": 3.53,
   "tracks": [
     {
       "id": "fundal",
@@ -281,103 +281,109 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde, colinde, colinde",
       "fete": null,
       "baieti": null,
-      "seconds": 4.4
+      "seconds": 3.67
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "Iată vin colindători",
       "baieti": null,
-      "seconds": 4.2
+      "seconds": 3.53
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "Florile dalbe",
       "baieti": "Florile dalbe",
-      "seconds": 4.2
+      "seconds": 3.53
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "Noaptea pe la cântători",
       "baieti": null,
-      "seconds": 4.2
+      "seconds": 3.53
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 4.2
+      "seconds": 3.53
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "Și ei vin mereu, mereu",
       "baieti": null,
-      "seconds": 4.2
+      "seconds": 3.53
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "Florile dalbe",
       "baieti": "Florile dalbe",
-      "seconds": 4.2
+      "seconds": 3.53
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "Și-l aduc pe Dumnezeu",
       "baieti": null,
-      "seconds": 4.2
+      "seconds": 3.53
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 4.2
+      "seconds": 3.53
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "Dumnezeu adevărat",
       "baieti": null,
-      "seconds": 4.2
+      "seconds": 3.53
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "Florile dalbe",
       "baieti": "Florile dalbe",
-      "seconds": 4.2
+      "seconds": 3.53
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "Soare-n raze luminat",
       "baieti": null,
-      "seconds": 4.2
+      "seconds": 3.53
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 4.2
+      "seconds": 3.53
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "Iată vin colindători",
       "baieti": null,
-      "seconds": 4.2
+      "seconds": 3.53
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "Florile dalbe",
       "baieti": "Florile dalbe",
-      "seconds": 4.2
+      "seconds": 3.53
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "Noaptea pe la cântători",
       "baieti": null,
-      "seconds": 4.2
+      "seconds": 3.53
     },
     {
       "fundal": "Colinde, colinde",
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 4.2
+      "seconds": 3.53
+    },
+    {
+      "fundal": "⏸ Final",
+      "fete": "⏸ Final",
+      "baieti": "⏸ Final",
+      "seconds": 17.3
     }
   ]
 };
