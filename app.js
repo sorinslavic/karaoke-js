@@ -109,8 +109,8 @@ const formatTime = (s) =>
   Math.floor(s / 60) + ":" + String(Math.round(s % 60)).padStart(2, "0");
 
 function updateLabels() {
-  $("line-label").textContent = Number(lineSlider.value).toFixed(1);
-  $("prep-label").textContent = prepSlider.value;
+  $("line-label").textContent = Number(config.defaultLineSeconds ?? lineSlider.value).toFixed(1);
+  $("prep-label").textContent = Number(prepSlider.value).toFixed(1).replace(/\.0$/, "");
   $("total-label").textContent = formatTime(totalSeconds());
 }
 
@@ -203,25 +203,68 @@ function tick(now) {
   render(elapsed);
   rafId = requestAnimationFrame(tick);
 }
+// ---------- Negativ audio (optional, din config.audio) ----------
+// config.audio poate fi numele unei variabile globale cu data-URI
+// (ex. "OCE_AUDIO" din audio-o-ce-veste.js) sau direct un URL/data-URI.
+// Audio-ul include intro-ul de pregatire, deci porneste odata cu Play,
+// de la 0, si tine pasul cu textul la pauza/restart.
+let audioEl = null;
+function audioSrc() {
+  if (!config.audio) return null;
+  return window[config.audio] || config.audio;
+}
+function ensureAudio() {
+  const src = audioSrc();
+  if (!src) return null;
+  if (!audioEl || audioEl.dataset.srcKey !== config.audio) {
+    if (audioEl) audioEl.pause();
+    audioEl = new Audio(src);
+    audioEl.dataset.srcKey = config.audio;
+    audioEl.preload = "auto";
+  }
+  return audioEl;
+}
+function stopAudio() {
+  if (!audioEl) return;
+  audioEl.pause();
+  try { audioEl.currentTime = 0; } catch {}
+}
+
 function play() {
-  if (state === "paused") startedAt = performance.now() - pausedElapsed * 1000;
-  else { buildColumns(); startedAt = performance.now(); }
+  const audio = ensureAudio();
+  if (state === "paused") {
+    startedAt = performance.now() - pausedElapsed * 1000;
+    if (audio) {
+      try { audio.currentTime = pausedElapsed; } catch {}
+      audio.play().catch(() => {});
+    }
+  } else {
+    buildColumns();
+    startedAt = performance.now();
+    if (audio) {
+      try { audio.currentTime = 0; } catch {}
+      audio.play().catch(() => {});
+    }
+  }
   state = "playing";
   playBtn.textContent = "⏸ Pauză";
   rafId = requestAnimationFrame(tick);
 }
 function pause() {
   pausedElapsed = (performance.now() - startedAt) / 1000;
+  if (audioEl) audioEl.pause();
   state = "paused";
   playBtn.textContent = "▶ Continuă";
   cancelAnimationFrame(rafId);
 }
 function stop(next) {
+  if (next === "done" && audioEl) audioEl.pause();
   state = next;
   playBtn.textContent = "▶ Pornește";
   cancelAnimationFrame(rafId);
 }
 function restart() {
+  stopAudio();
   stop("idle");
   countdownEl.textContent = "";
   overlay.hidden = true;
