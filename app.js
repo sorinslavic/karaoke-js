@@ -287,7 +287,7 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde, colinde, colinde",
       "fete": "Iată vin colindători",
       "baieti": null,
-      "seconds": 3.62
+      "seconds": 3.82
     },
     {
       "fundal": "Colinde, colinde",
@@ -311,7 +311,7 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde, colinde, colinde",
       "fete": "Și ei vin mereu, mereu",
       "baieti": null,
-      "seconds": 3.62
+      "seconds": 3.82
     },
     {
       "fundal": "Colinde, colinde",
@@ -335,7 +335,7 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde, colinde, colinde",
       "fete": "Dumnezeu adevărat",
       "baieti": null,
-      "seconds": 3.62
+      "seconds": 3.82
     },
     {
       "fundal": "Colinde, colinde",
@@ -359,7 +359,7 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde, colinde, colinde",
       "fete": "Iată vin colindători",
       "baieti": null,
-      "seconds": 3.62
+      "seconds": 3.82
     },
     {
       "fundal": "Colinde, colinde",
