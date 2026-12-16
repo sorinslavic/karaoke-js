@@ -64,27 +64,193 @@ const SAMPLE2 = {
   "audio": "OCE_AUDIO",
   "defaultLineSeconds": 6,
   "tracks": [
-    { "id": "baieti", "name": "BĂIEȚI", "color": "#50afff" },
-    { "id": "fete", "name": "FETE", "color": "#ff6eaf" }
+    {
+      "id": "baieti",
+      "name": "BĂIEȚI",
+      "color": "#50afff"
+    },
+    {
+      "id": "fete",
+      "name": "FETE",
+      "color": "#ff6eaf"
+    }
   ],
   "rows": [
-    { "baieti": "O, ce veste minunată", "fete": null , "seconds": 6.15 },
-    { "baieti": null, "fete": "În Betleem ni s-arată" , "seconds": 6.9 },
-    { "baieti": "Astăzi s-a născut", "fete": null , "seconds": 3 },
-    { "baieti": null, "fete": "Cel făr' de-nceput" , "seconds": 3.15 },
-    { "baieti": "Cum au zis prorocii", "fete": "Cum au zis prorocii" , "seconds": 6.1 },
-    { "baieti": "⏸ Pauză", "fete": "⏸ Pauză", "seconds": 5 },
-    { "baieti": "Că la Betleem Maria", "fete": null , "seconds": 6.15 },
-    { "baieti": null, "fete": "Săvârșind călătoria" , "seconds": 6.9 },
-    { "baieti": "Într-un mic sălaș", "fete": null , "seconds": 3 },
-    { "baieti": null, "fete": "Lângă-acel oraș" , "seconds": 3.15 },
-    { "baieti": "A născut pe Mesia", "fete": "A născut pe Mesia" , "seconds": 6.1 },
-    { "baieti": "⏸ Pauză", "fete": "⏸ Pauză", "seconds": 5 },
-    { "baieti": "Pe Fiul în al Său nume", "fete": null , "seconds": 6.15 },
-    { "baieti": null, "fete": "Tatăl L-a trimis în lume" , "seconds": 6.9 },
-    { "baieti": "Să se nască", "fete": null , "seconds": 3 },
-    { "baieti": null, "fete": "Și să crească" , "seconds": 3.15 },
-    { "baieti": "Să ne mântuiască", "fete": "Să ne mântuiască" , "seconds": 6.1 }
+    {
+      "baieti": "O, ce veste minunată!",
+      "fete": null,
+      "seconds": 6.15
+    },
+    {
+      "baieti": "În Betleem ni se-arată",
+      "fete": null,
+      "seconds": 6.9
+    },
+    {
+      "baieti": "Că a născut prunc,",
+      "fete": "Că a născut prunc,",
+      "seconds": 3
+    },
+    {
+      "baieti": "Prunc din Duhul Sfânt,",
+      "fete": "Prunc din Duhul Sfânt,",
+      "seconds": 3.15
+    },
+    {
+      "baieti": "Fecioara Maria",
+      "fete": "Fecioara Maria",
+      "seconds": 6.1
+    },
+    {
+      "baieti": "Că a născut prunc,",
+      "fete": "Că a născut prunc,",
+      "seconds": 3
+    },
+    {
+      "baieti": "Prunc din Duhul Sfânt,",
+      "fete": "Prunc din Duhul Sfânt,",
+      "seconds": 3.15
+    },
+    {
+      "baieti": "Fecioara Maria",
+      "fete": "Fecioara Maria",
+      "seconds": 6.1
+    },
+    {
+      "baieti": "Că la Betleem Maria",
+      "fete": "Că la Betleem Maria",
+      "seconds": 6.15
+    },
+    {
+      "baieti": "Săvârșind călătoria,",
+      "fete": "Săvârșind călătoria,",
+      "seconds": 6.9
+    },
+    {
+      "baieti": "În sărac sălaș,",
+      "fete": null,
+      "seconds": 3
+    },
+    {
+      "baieti": "Lângă-acel oraș,",
+      "fete": null,
+      "seconds": 3.15
+    },
+    {
+      "baieti": "Naște pe Mesia.",
+      "fete": null,
+      "seconds": 6.1
+    },
+    {
+      "baieti": "În sărac sălaș,",
+      "fete": "În sărac sălaș,",
+      "seconds": 3
+    },
+    {
+      "baieti": "Lângă-acel oraș,",
+      "fete": "Lângă-acel oraș,",
+      "seconds": 3.15
+    },
+    {
+      "baieti": "Naște pe Mesia.",
+      "fete": "Naște pe Mesia.",
+      "seconds": 6.1
+    },
+    {
+      "baieti": "⏸ Pauză",
+      "fete": "⏸ Pauză",
+      "seconds": 11.65
+    },
+    {
+      "baieti": "Pe Fiul în al Său nume,",
+      "fete": "Pe Fiul în al Său nume,",
+      "seconds": 6.15
+    },
+    {
+      "baieti": "Tatăl L-a trimis în lume,",
+      "fete": "Tatăl L-a trimis în lume,",
+      "seconds": 6.9
+    },
+    {
+      "baieti": null,
+      "fete": "Să se nască",
+      "seconds": 3
+    },
+    {
+      "baieti": null,
+      "fete": "Și să crească,",
+      "seconds": 3.15
+    },
+    {
+      "baieti": null,
+      "fete": "Să ne mântuiască.",
+      "seconds": 6.1
+    },
+    {
+      "baieti": "Să se nască",
+      "fete": "Să se nască",
+      "seconds": 3
+    },
+    {
+      "baieti": "Și să crească,",
+      "fete": "Și să crească,",
+      "seconds": 3.15
+    },
+    {
+      "baieti": "Să ne mântuiască.",
+      "fete": "Să ne mântuiască.",
+      "seconds": 6.1
+    },
+    {
+      "baieti": "⏸ Pauză",
+      "fete": "⏸ Pauză",
+      "seconds": 2.7
+    },
+    {
+      "baieti": null,
+      "fete": "E Isus Păstorul mare",
+      "seconds": 6.15
+    },
+    {
+      "baieti": null,
+      "fete": "Turmă ca El nimeni n-are",
+      "seconds": 6.9
+    },
+    {
+      "baieti": null,
+      "fete": "Noi îl lăudăm",
+      "seconds": 3
+    },
+    {
+      "baieti": null,
+      "fete": "Și ne închinăm",
+      "seconds": 3.15
+    },
+    {
+      "baieti": null,
+      "fete": "Cu credință tare.",
+      "seconds": 6.1
+    },
+    {
+      "baieti": "Noi îl lăudăm",
+      "fete": "Noi îl lăudăm",
+      "seconds": 3
+    },
+    {
+      "baieti": "Și ne închinăm",
+      "fete": "Și ne închinăm",
+      "seconds": 3.15
+    },
+    {
+      "baieti": "Cu credință tare.",
+      "fete": "Cu credință tare.",
+      "seconds": 6.1
+    },
+    {
+      "baieti": "⏸ Final",
+      "fete": "⏸ Final",
+      "seconds": 16.86
+    }
   ]
 };
 
