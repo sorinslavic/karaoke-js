@@ -61,7 +61,7 @@ const SAMPLE = {
 const SAMPLE2 = {
   "name": "O, ce veste minunată",
   "prepSeconds": 5,
-  "defaultLineSeconds": 2.6,
+  "defaultLineSeconds": 6,
   "tracks": [
     { "id": "baieti", "name": "BĂIEȚI", "color": "#50afff" },
     { "id": "fete", "name": "FETE", "color": "#ff6eaf" }
@@ -69,19 +69,19 @@ const SAMPLE2 = {
   "rows": [
     { "baieti": "O, ce veste minunată", "fete": null },
     { "baieti": null, "fete": "În Betleem ni s-arată" },
-    { "baieti": "Astăzi s-a născut", "fete": null, "seconds": 1.6 },
-    { "baieti": null, "fete": "Cel făr' de-nceput", "seconds": 1.6 },
-    { "baieti": "Cum au zis prorocii", "fete": "Cum au zis prorocii", "seconds": 2.2 },
+    { "baieti": "Astăzi s-a născut", "fete": null, "seconds": 4.5 },
+    { "baieti": null, "fete": "Cel făr' de-nceput", "seconds": 4.5 },
+    { "baieti": "Cum au zis prorocii", "fete": "Cum au zis prorocii", "seconds": 5.5 },
     { "baieti": "Că la Betleem Maria", "fete": null },
     { "baieti": null, "fete": "Săvârșind călătoria" },
-    { "baieti": "Într-un mic sălaș", "fete": null, "seconds": 1.6 },
-    { "baieti": null, "fete": "Lângă-acel oraș", "seconds": 1.6 },
-    { "baieti": "A născut pe Mesia", "fete": "A născut pe Mesia", "seconds": 2.2 },
+    { "baieti": "Într-un mic sălaș", "fete": null, "seconds": 4.5 },
+    { "baieti": null, "fete": "Lângă-acel oraș", "seconds": 4.5 },
+    { "baieti": "A născut pe Mesia", "fete": "A născut pe Mesia", "seconds": 5.5 },
     { "baieti": "Pe Fiul în al Său nume", "fete": null },
     { "baieti": null, "fete": "Tatăl L-a trimis în lume" },
-    { "baieti": "Să se nască", "fete": null, "seconds": 1.6 },
-    { "baieti": null, "fete": "Și să crească", "seconds": 1.6 },
-    { "baieti": "Să ne mântuiască", "fete": "Să ne mântuiască", "seconds": 2.2 }
+    { "baieti": "Să se nască", "fete": null, "seconds": 4.5 },
+    { "baieti": null, "fete": "Și să crească", "seconds": 4.5 },
+    { "baieti": "Să ne mântuiască", "fete": "Să ne mântuiască", "seconds": 5.5 }
   ]
 };
 
