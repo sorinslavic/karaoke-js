@@ -87,33 +87,33 @@ const SAMPLE2 = {
       "seconds": 6.9
     },
     {
-      "baieti": "Că a născut prunc,",
-      "fete": "Că a născut prunc,",
+      "baieti": "Astăzi s-a născut",
+      "fete": "Astăzi s-a născut",
       "seconds": 3
     },
     {
-      "baieti": "Prunc din Duhul Sfânt,",
-      "fete": "Prunc din Duhul Sfânt,",
+      "baieti": "Cel făr' de-nceput",
+      "fete": "Cel făr' de-nceput",
       "seconds": 3.15
     },
     {
-      "baieti": "Fecioara Maria",
-      "fete": "Fecioara Maria",
+      "baieti": "Cum au zis proorocii.",
+      "fete": "Cum au zis proorocii.",
       "seconds": 6.1
     },
     {
-      "baieti": "Că a născut prunc,",
-      "fete": "Că a născut prunc,",
+      "baieti": "Astăzi s-a născut",
+      "fete": "Astăzi s-a născut",
       "seconds": 3
     },
     {
-      "baieti": "Prunc din Duhul Sfânt,",
-      "fete": "Prunc din Duhul Sfânt,",
+      "baieti": "Cel făr' de-nceput",
+      "fete": "Cel făr' de-nceput",
       "seconds": 3.15
     },
     {
-      "baieti": "Fecioara Maria",
-      "fete": "Fecioara Maria",
+      "baieti": "Cum au zis proorocii.",
+      "fete": "Cum au zis proorocii.",
       "seconds": 6.1
     },
     {
@@ -127,7 +127,7 @@ const SAMPLE2 = {
       "seconds": 6.9
     },
     {
-      "baieti": "În sărac sălaș,",
+      "baieti": "Într-un mic sălaș,",
       "fete": null,
       "seconds": 3
     },
@@ -137,13 +137,13 @@ const SAMPLE2 = {
       "seconds": 3.15
     },
     {
-      "baieti": "Naște pe Mesia.",
+      "baieti": "S-a născut Mesia.",
       "fete": null,
       "seconds": 6.1
     },
     {
-      "baieti": "În sărac sălaș,",
-      "fete": "În sărac sălaș,",
+      "baieti": "Într-un mic sălaș,",
+      "fete": "Într-un mic sălaș,",
       "seconds": 3
     },
     {
@@ -152,8 +152,8 @@ const SAMPLE2 = {
       "seconds": 3.15
     },
     {
-      "baieti": "Naște pe Mesia.",
-      "fete": "Naște pe Mesia.",
+      "baieti": "S-a născut Mesia.",
+      "fete": "S-a născut Mesia.",
       "seconds": 6.1
     },
     {
@@ -178,7 +178,7 @@ const SAMPLE2 = {
     },
     {
       "baieti": null,
-      "fete": "Și să crească,",
+      "fete": "și să crească,",
       "seconds": 3.15
     },
     {
@@ -192,8 +192,8 @@ const SAMPLE2 = {
       "seconds": 3
     },
     {
-      "baieti": "Și să crească,",
-      "fete": "Și să crească,",
+      "baieti": "și să crească,",
+      "fete": "și să crească,",
       "seconds": 3.15
     },
     {
@@ -207,38 +207,38 @@ const SAMPLE2 = {
       "seconds": 2.7
     },
     {
-      "baieti": null,
-      "fete": "E Isus Păstorul mare",
+      "baieti": "E Iisus Păstorul mare",
+      "fete": "E Iisus Păstorul mare",
       "seconds": 6.15
     },
     {
-      "baieti": null,
+      "baieti": "Turmă ca El nimeni n-are",
       "fete": "Turmă ca El nimeni n-are",
       "seconds": 6.9
     },
     {
-      "baieti": null,
-      "fete": "Noi îl lăudăm",
+      "baieti": "Noi Îl lăudăm",
+      "fete": "Noi Îl lăudăm",
       "seconds": 3
     },
     {
-      "baieti": null,
-      "fete": "Și ne închinăm",
+      "baieti": "și ne închinăm",
+      "fete": "și ne închinăm",
       "seconds": 3.15
     },
     {
-      "baieti": null,
+      "baieti": "Cu credință tare.",
       "fete": "Cu credință tare.",
       "seconds": 6.1
     },
     {
-      "baieti": "Noi îl lăudăm",
-      "fete": "Noi îl lăudăm",
+      "baieti": "Noi Îl lăudăm",
+      "fete": "Noi Îl lăudăm",
       "seconds": 3
     },
     {
       "baieti": null,
-      "fete": "Și ne închinăm",
+      "fete": "și ne închinăm",
       "seconds": 3.15
     },
     {
