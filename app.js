@@ -284,7 +284,7 @@ const SAMPLE3 = {
       "seconds": 4
     },
     {
-      "fundal": "Colinde, colinde, colinde, colinde, colinde",
+      "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde",
       "fete": "Iată vin colindători",
       "baieti": null,
       "seconds": 3.41
@@ -302,13 +302,13 @@ const SAMPLE3 = {
       "seconds": 2.53
     },
     {
-      "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde",
+      "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde, colinde",
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
       "seconds": 3.96
     },
     {
-      "fundal": "Colinde, colinde, colinde, colinde, colinde",
+      "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde",
       "fete": "Și ei vin mereu, mereu",
       "baieti": null,
       "seconds": 3.41
@@ -326,13 +326,13 @@ const SAMPLE3 = {
       "seconds": 2.53
     },
     {
-      "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde",
+      "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde, colinde",
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
       "seconds": 3.96
     },
     {
-      "fundal": "Colinde, colinde, colinde, colinde, colinde",
+      "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde",
       "fete": "Dumnezeu adevărat",
       "baieti": null,
       "seconds": 3.41
@@ -350,13 +350,13 @@ const SAMPLE3 = {
       "seconds": 2.53
     },
     {
-      "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde",
+      "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde, colinde",
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
       "seconds": 3.96
     },
     {
-      "fundal": "Colinde, colinde, colinde, colinde, colinde",
+      "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde",
       "fete": "Iată vin colindători",
       "baieti": null,
       "seconds": 3.41
@@ -374,7 +374,7 @@ const SAMPLE3 = {
       "seconds": 2.53
     },
     {
-      "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde",
+      "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde, colinde",
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
       "seconds": 3.96
