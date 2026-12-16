@@ -256,7 +256,7 @@ const SAMPLE2 = {
 
 const SAMPLE3 = {
   "name": "Iată vin colindători",
-  "prepSeconds": 3.3,
+  "prepSeconds": 3.6,
   "audio": "IATA_AUDIO",
   "defaultLineSeconds": 4.2,
   "tracks": [
