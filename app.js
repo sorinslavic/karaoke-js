@@ -256,7 +256,7 @@ const SAMPLE2 = {
 
 const SAMPLE3 = {
   "name": "Iată vin colindători",
-  "prepSeconds": 8,
+  "prepSeconds": 7,
   "audio": "IATA_AUDIO",
   "defaultLineSeconds": 2.94,
   "tracks": [
@@ -383,7 +383,7 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde, colinde, colinde",
       "fete": null,
       "baieti": null,
-      "seconds": 6.12
+      "seconds": 7.12
     },
     {
       "fundal": "⏸ Final",
