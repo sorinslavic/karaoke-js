@@ -60,7 +60,7 @@ const SAMPLE = {
 
 const SAMPLE2 = {
   "name": "O, ce veste minunată",
-  "prepSeconds": 8.2,
+  "prepSeconds": 14.05,
   "audio": "OCE_AUDIO",
   "defaultLineSeconds": 6,
   "tracks": [
