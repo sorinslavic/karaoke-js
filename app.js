@@ -99,7 +99,7 @@ const SAMPLE2 = {
     {
       "baieti": "Cum au zis proorocii.",
       "fete": "Cum au zis proorocii.",
-      "seconds": 6.1
+      "seconds": 5.9
     },
     {
       "baieti": "Astăzi s-a născut",
@@ -114,7 +114,7 @@ const SAMPLE2 = {
     {
       "baieti": "Cum au zis proorocii.",
       "fete": "Cum au zis proorocii.",
-      "seconds": 6.1
+      "seconds": 5.9
     },
     {
       "baieti": "Că la Betleem Maria",
@@ -461,7 +461,10 @@ function buildColumns() {
       const durLabel = document.createElement("small");
       durLabel.className = "dur-label";
       durLabel.textContent = dur.toFixed(2) + "s";
-      el.append(fill, zones, span, durLabel);
+      const idLabel = document.createElement("small");
+      idLabel.className = "row-id";
+      idLabel.textContent = "r" + (rowIdx + 1);
+      el.append(fill, zones, idLabel, span, durLabel);
       trackEl.appendChild(el);
       return el;
     });
@@ -489,8 +492,12 @@ function positionRows(idx, progress) {
   }
 }
 
+function formatTimer(sec) {
+  const m = Math.floor(sec / 60), rest = sec - m * 60;
+  return m + ":" + rest.toFixed(3).padStart(6, "0");
+}
 function render(elapsed) {
-  if (timerEl) timerEl.textContent = elapsed.toFixed(3) + "s";
+  if (timerEl) timerEl.textContent = formatTimer(elapsed);
   const prep = Number(prepSlider.value);
   if (elapsed < prep) {
     const remain = Math.ceil(prep - elapsed);
