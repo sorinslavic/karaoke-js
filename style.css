@@ -343,6 +343,12 @@ button, .file-btn {
 #timer { font-variant-numeric: tabular-nums; font-weight: 700; color: #ffd75e; background: rgba(0,0,0,.35); padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
 .row { position: relative; }
 .row .zones { position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
-  background-image: linear-gradient(to right, transparent calc(100% - 2px), rgba(255,255,255,.55) calc(100% - 2px));
+  background-image: linear-gradient(to right, transparent calc(100% - 2px), rgba(255,255,255,.14) calc(100% - 2px));
   background-repeat: repeat-x; }
 .row .dur-label { position: absolute; right: 6px; bottom: 2px; font-size: 11px; opacity: .75; font-variant-numeric: tabular-nums; }
+
+/* tema mai calda, mai putin neon */
+body { background: radial-gradient(1200px 700px at 20% -10%, #3a2b5c 0%, transparent 60%), radial-gradient(1000px 600px at 90% 110%, #173a4d 0%, transparent 55%), linear-gradient(160deg, #141126, #0d1526 60%, #101a2e); }
+.column { background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.10); backdrop-filter: blur(6px); }
+.row.current { box-shadow: 0 6px 24px rgba(0,0,0,.35), inset 0 0 0 1px rgba(255,255,255,.12); }
+.row .dur-label { opacity: .45; }
