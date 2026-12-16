@@ -323,3 +323,19 @@ button, .file-btn {
   #sample-select { max-width: 128px; font-size: 11px; padding: 6px 6px; }
   #topbar h1 { font-size: 14px; }
 }
+
+#line-number {
+  width: 62px;
+  padding: 7px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,215,94,.55);
+  background: rgba(13,18,44,.85);
+  color: #ffe9a8;
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+}
+@media (max-width: 700px) {
+  #line-number { width: 52px; font-size: 12px; padding: 6px 4px; }
+  #controls input[type="range"] { width: 58px; }
+}

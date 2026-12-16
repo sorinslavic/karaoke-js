@@ -94,14 +94,14 @@ const $ = (id) => document.getElementById(id);
 const stage = $("stage"), countdownEl = $("countdown");
 const overlay = $("countdown-overlay"), overlayNum = $("countdown-number"), overlayDots = $("countdown-dots");
 const playBtn = $("btn-play"), editor = $("editor");
-const lineSlider = $("line-seconds"), prepSlider = $("prep");
+const lineSlider = $("line-seconds"), prepSlider = $("prep"), lineNumber = $("line-number");
 
 // ---------- Player ----------
 let state = "idle"; // idle | playing | paused | done
 let rafId = null, startedAt = 0, pausedElapsed = 0;
 let columns = [];
 
-const rowSeconds = (row) => row.seconds ?? Number(lineSlider.value);
+const rowSeconds = (row) => row.seconds ?? config.defaultLineSeconds;
 const totalSeconds = () =>
   Number(prepSlider.value) + config.rows.reduce((s, r) => s + rowSeconds(r), 0);
 const formatTime = (s) =>
@@ -229,7 +229,8 @@ function restart() {
 }
 function applyConfig(cfg) {
   config = structuredClone(cfg);
-  lineSlider.value = config.defaultLineSeconds ?? 2.2;
+  lineSlider.value = Math.min(8, config.defaultLineSeconds ?? 1.9);
+  lineNumber.value = config.defaultLineSeconds ?? 1.9;
   prepSlider.value = config.prepSeconds ?? 5;
   $("config-name").value = config.name ?? "";
   updateLabels();
@@ -243,10 +244,15 @@ $("btn-fullscreen").addEventListener("click", () => {
   if (document.fullscreenElement) document.exitFullscreen();
   else document.documentElement.requestFullscreen();
 });
-lineSlider.addEventListener("input", () => {
-  config.defaultLineSeconds = Number(lineSlider.value);
+function setLineSeconds(value) {
+  const v = Math.min(15, Math.max(0.5, Number(value) || 1.9));
+  lineSlider.value = Math.min(8, v);
+  lineNumber.value = v;
+  config.defaultLineSeconds = v;
   updateLabels();
-});
+}
+lineSlider.addEventListener("input", () => setLineSeconds(lineSlider.value));
+lineNumber.addEventListener("input", () => setLineSeconds(lineNumber.value));
 prepSlider.addEventListener("input", () => {
   config.prepSeconds = Number(prepSlider.value);
   updateLabels();
