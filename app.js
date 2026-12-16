@@ -232,17 +232,17 @@ const SAMPLE2 = {
       "seconds": 6.1
     },
     {
-      "baieti": null,
+      "baieti": "Noi îl lăudăm",
       "fete": "Noi îl lăudăm",
       "seconds": 3
     },
     {
-      "baieti": "Și ne închinăm",
+      "baieti": null,
       "fete": "Și ne închinăm",
       "seconds": 3.15
     },
     {
-      "baieti": "Cu credință tare.",
+      "baieti": null,
       "fete": "Cu credință tare.",
       "seconds": 6.1
     },
