@@ -256,7 +256,7 @@ const SAMPLE2 = {
 
 const SAMPLE3 = {
   "name": "Iată vin colindători",
-  "prepSeconds": 7.7,
+  "prepSeconds": 8,
   "audio": "IATA_AUDIO",
   "defaultLineSeconds": 2.94,
   "tracks": [
@@ -281,7 +281,7 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde, colinde, colinde",
       "fete": null,
       "baieti": null,
-      "seconds": 3.6
+      "seconds": 4
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde",
@@ -293,7 +293,7 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde",
       "fete": "Florile dalbe",
       "baieti": "Florile dalbe",
-      "seconds": 1.4
+      "seconds": 1.7
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde",
@@ -305,7 +305,7 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde, colinde",
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 4.21
+      "seconds": 3.91
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde",
@@ -317,7 +317,7 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde",
       "fete": "Florile dalbe",
       "baieti": "Florile dalbe",
-      "seconds": 1.4
+      "seconds": 1.7
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde",
@@ -329,7 +329,7 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde, colinde",
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 4.21
+      "seconds": 3.91
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde",
@@ -341,7 +341,7 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde",
       "fete": "Florile dalbe",
       "baieti": "Florile dalbe",
-      "seconds": 1.4
+      "seconds": 1.7
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde",
@@ -353,7 +353,7 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde, colinde",
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 4.21
+      "seconds": 3.91
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde",
@@ -365,7 +365,7 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde",
       "fete": "Florile dalbe",
       "baieti": "Florile dalbe",
-      "seconds": 1.4
+      "seconds": 1.7
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde",
@@ -377,13 +377,13 @@ const SAMPLE3 = {
       "fundal": "Colinde, colinde, colinde, colinde, colinde, colinde, colinde",
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 4.21
+      "seconds": 3.91
     },
     {
       "fundal": "Colinde, colinde, colinde, colinde",
       "fete": null,
       "baieti": null,
-      "seconds": 4
+      "seconds": 3.32
     },
     {
       "fundal": "⏸ Final",
