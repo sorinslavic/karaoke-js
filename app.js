@@ -400,7 +400,7 @@ let config = structuredClone(SAMPLE);
 
 // ---------- Elemente ----------
 const $ = (id) => document.getElementById(id);
-const stage = $("stage"), countdownEl = $("countdown");
+const stage = $("stage"), countdownEl = $("countdown"), timerEl = $("timer");
 const overlay = $("countdown-overlay"), overlayNum = $("countdown-number"), overlayDots = $("countdown-dots");
 const playBtn = $("btn-play"), editor = $("editor");
 const lineSlider = $("line-seconds"), prepSlider = $("prep"), lineNumber = $("line-number");
@@ -448,7 +448,14 @@ function buildColumns() {
       if (!text) el.classList.add("rest");
       const fill = document.createElement("div");
       fill.className = "fill";
-      el.append(fill, span);
+      const dur = rowSeconds(row);
+      const zones = document.createElement("div");
+      zones.className = "zones";
+      zones.style.backgroundSize = `${100 / dur}% 100%`;
+      const durLabel = document.createElement("small");
+      durLabel.className = "dur-label";
+      durLabel.textContent = dur.toFixed(2) + "s";
+      el.append(fill, zones, span, durLabel);
       trackEl.appendChild(el);
       return el;
     });
@@ -477,6 +484,7 @@ function positionRows(idx, progress) {
 }
 
 function render(elapsed) {
+  if (timerEl) timerEl.textContent = elapsed.toFixed(3) + "s";
   const prep = Number(prepSlider.value);
   if (elapsed < prep) {
     const remain = Math.ceil(prep - elapsed);
