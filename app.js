@@ -232,7 +232,7 @@ const SAMPLE2 = {
       "seconds": 6.1
     },
     {
-      "baieti": "Noi îl lăudăm",
+      "baieti": null,
       "fete": "Noi îl lăudăm",
       "seconds": 3
     },
