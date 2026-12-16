@@ -254,7 +254,135 @@ const SAMPLE2 = {
   ]
 };
 
-const SAMPLES = [SAMPLE, SAMPLE2];
+const SAMPLE3 = {
+  "name": "Iată vin colindători",
+  "prepSeconds": 3.3,
+  "audio": "IATA_AUDIO",
+  "defaultLineSeconds": 4.2,
+  "tracks": [
+    {
+      "id": "fundal",
+      "name": "FUNDAL",
+      "color": "#f5c542"
+    },
+    {
+      "id": "fete",
+      "name": "FETE",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "baieti",
+      "name": "BĂIEȚI",
+      "color": "#50afff"
+    }
+  ],
+  "rows": [
+    {
+      "fundal": "Colinde, colinde, colinde, colinde",
+      "fete": null,
+      "baieti": null,
+      "seconds": 4.4
+    },
+    {
+      "fundal": "Colinde, colinde",
+      "fete": "Iată vin colindători",
+      "baieti": null,
+      "seconds": 4.2
+    },
+    {
+      "fundal": "Colinde, colinde",
+      "fete": "Florile dalbe",
+      "baieti": "Florile dalbe",
+      "seconds": 4.2
+    },
+    {
+      "fundal": "Colinde, colinde",
+      "fete": "Noaptea pe la cântători",
+      "baieti": null,
+      "seconds": 4.2
+    },
+    {
+      "fundal": "Colinde, colinde",
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 4.2
+    },
+    {
+      "fundal": "Colinde, colinde",
+      "fete": "Și ei vin mereu, mereu",
+      "baieti": null,
+      "seconds": 4.2
+    },
+    {
+      "fundal": "Colinde, colinde",
+      "fete": "Florile dalbe",
+      "baieti": "Florile dalbe",
+      "seconds": 4.2
+    },
+    {
+      "fundal": "Colinde, colinde",
+      "fete": "Și-l aduc pe Dumnezeu",
+      "baieti": null,
+      "seconds": 4.2
+    },
+    {
+      "fundal": "Colinde, colinde",
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 4.2
+    },
+    {
+      "fundal": "Colinde, colinde",
+      "fete": "Dumnezeu adevărat",
+      "baieti": null,
+      "seconds": 4.2
+    },
+    {
+      "fundal": "Colinde, colinde",
+      "fete": "Florile dalbe",
+      "baieti": "Florile dalbe",
+      "seconds": 4.2
+    },
+    {
+      "fundal": "Colinde, colinde",
+      "fete": "Soare-n raze luminat",
+      "baieti": null,
+      "seconds": 4.2
+    },
+    {
+      "fundal": "Colinde, colinde",
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 4.2
+    },
+    {
+      "fundal": "Colinde, colinde",
+      "fete": "Iată vin colindători",
+      "baieti": null,
+      "seconds": 4.2
+    },
+    {
+      "fundal": "Colinde, colinde",
+      "fete": "Florile dalbe",
+      "baieti": "Florile dalbe",
+      "seconds": 4.2
+    },
+    {
+      "fundal": "Colinde, colinde",
+      "fete": "Noaptea pe la cântători",
+      "baieti": null,
+      "seconds": 4.2
+    },
+    {
+      "fundal": "Colinde, colinde",
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 4.2
+    }
+  ]
+};
+
+const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3];
 const STORAGE_KEY = "karaoke-js-configs";
 let config = structuredClone(SAMPLE);
 
