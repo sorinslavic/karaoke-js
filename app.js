@@ -1283,7 +1283,2210 @@ const SAMPLE7 = {
   ]
 };
 
-const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3, SAMPLE4, SAMPLE5, SAMPLE6, SAMPLE7];
+const SAMPLE8 = {
+  "name": "Leru-i ler",
+  "prepSeconds": 3.2,
+  "defaultLineSeconds": 6.5,
+  "audio": "LERUI_LER_AUDIO",
+  "tracks": [
+    {
+      "id": "fete",
+      "name": "FETE",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "baieti",
+      "name": "BĂIEȚI",
+      "color": "#50afff"
+    }
+  ],
+  "rows": [
+    {
+      "fete": "Noi umblăm să colindăm",
+      "baieti": null,
+      "seconds": 6.5
+    },
+    {
+      "fete": "Oi da, Leru-i ler",
+      "baieti": "Oi da, Leru-i ler",
+      "seconds": 6.5
+    },
+    {
+      "fete": "Pe Hristos să-L lăudăm",
+      "baieti": null,
+      "seconds": 6.5
+    },
+    {
+      "fete": null,
+      "baieti": "S-om umbla din casă-n casă",
+      "seconds": 6.5
+    },
+    {
+      "fete": "Oi da, Leru-i ler",
+      "baieti": "Oi da, Leru-i ler",
+      "seconds": 6.5
+    },
+    {
+      "fete": null,
+      "baieti": "Doar la cei care ne lasă",
+      "seconds": 6.5
+    },
+    {
+      "fete": "Că la toți le-om spune iară",
+      "baieti": null,
+      "seconds": 6.5
+    },
+    {
+      "fete": "Oi da, Leru-i ler",
+      "baieti": "Oi da, Leru-i ler",
+      "seconds": 6.5
+    },
+    {
+      "fete": "Ce odată se-ntâmplară",
+      "baieti": null,
+      "seconds": 6.5
+    },
+    {
+      "fete": null,
+      "baieti": "Colo-n țara evreiască",
+      "seconds": 6.5
+    },
+    {
+      "fete": "Oi da, Leru-i ler",
+      "baieti": "Oi da, Leru-i ler",
+      "seconds": 6.5
+    },
+    {
+      "fete": null,
+      "baieti": "Maria-apucă să nască",
+      "seconds": 6.5
+    },
+    {
+      "fete": "În sălașul vitelor",
+      "baieti": null,
+      "seconds": 6.5
+    },
+    {
+      "fete": "Oi da, Leru-i ler",
+      "baieti": "Oi da, Leru-i ler",
+      "seconds": 6.5
+    },
+    {
+      "fete": "Jos în ieslea boilor",
+      "baieti": null,
+      "seconds": 6.5
+    },
+    {
+      "fete": null,
+      "baieti": "Pruncul Sfânt ce Îl născură",
+      "seconds": 6.5
+    },
+    {
+      "fete": "Oi da, Leru-i ler",
+      "baieti": "Oi da, Leru-i ler",
+      "seconds": 6.5
+    },
+    {
+      "fete": null,
+      "baieti": "Făr' oleacă de căldură",
+      "seconds": 6.5
+    },
+    {
+      "fete": "Da-i Feciorul Cerului",
+      "baieti": null,
+      "seconds": 6.5
+    },
+    {
+      "fete": "Oi da, Leru-i ler",
+      "baieti": "Oi da, Leru-i ler",
+      "seconds": 6.5
+    },
+    {
+      "fete": "Și Domnul Pământului",
+      "baieti": null,
+      "seconds": 6.5
+    },
+    {
+      "fete": null,
+      "baieti": "Astă seară toți să cânte",
+      "seconds": 6.5
+    },
+    {
+      "fete": "Oi da, Leru-i ler",
+      "baieti": "Oi da, Leru-i ler",
+      "seconds": 6.5
+    },
+    {
+      "fete": null,
+      "baieti": "Lui Hristos și Maicii Sfinte",
+      "seconds": 6.5
+    },
+    {
+      "fete": "Care bine o voitu",
+      "baieti": null,
+      "seconds": 6.5
+    },
+    {
+      "fete": "Oi da, Leru-i ler",
+      "baieti": "Oi da, Leru-i ler",
+      "seconds": 6.5
+    },
+    {
+      "fete": "Și pe noi ne mântuitu",
+      "baieti": null,
+      "seconds": 6.5
+    },
+    {
+      "fete": null,
+      "baieti": "Să fii, gazdă, sănătoasă",
+      "seconds": 6.5
+    },
+    {
+      "fete": "Oi da, Leru-i ler",
+      "baieti": "Oi da, Leru-i ler",
+      "seconds": 6.5
+    },
+    {
+      "fete": null,
+      "baieti": "Ne-om duce la altă casă",
+      "seconds": 6.5
+    },
+    {
+      "fete": "Dumnezeu să-l primească",
+      "baieti": "Dumnezeu să-l primească",
+      "seconds": 6.5
+    },
+    {
+      "fete": "⏸ Final",
+      "baieti": "⏸ Final",
+      "seconds": 8.51
+    }
+  ]
+};
+
+const SAMPLE9 = {
+  "name": "Împodobește, mamă, bradul",
+  "prepSeconds": 15,
+  "defaultLineSeconds": 7.5,
+  "audio": "IMPODOBESTE_AUDIO",
+  "tracks": [
+    {
+      "id": "fete",
+      "name": "FETE",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "baieti",
+      "name": "BĂIEȚI",
+      "color": "#50afff"
+    }
+  ],
+  "rows": [
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 9.3
+    },
+    {
+      "fete": "Împodobește, mamă, bradul și nu te întrista",
+      "baieti": "Împodobește, mamă, bradul și nu te întrista",
+      "seconds": 7.5
+    },
+    {
+      "fete": "Asta e seara de Crăciun, este seara ta",
+      "baieti": "Asta e seara de Crăciun, este seara ta",
+      "seconds": 7.5
+    },
+    {
+      "fete": "Împodobește bradul, tată, că ne așteaptă-n prag",
+      "baieti": "Împodobește bradul, tată, că ne așteaptă-n prag",
+      "seconds": 7.5
+    },
+    {
+      "fete": "Colindători la noi acasă, hai să-i primim cu drag",
+      "baieti": "Colindători la noi acasă, hai să-i primim cu drag",
+      "seconds": 7.5
+    },
+    {
+      "fete": "E masa încărcată de nuci, mere și colăcei",
+      "baieti": null,
+      "seconds": 7.5
+    },
+    {
+      "fete": "Fii veselă, mamă, la ușă-s clopoței",
+      "baieti": null,
+      "seconds": 7.5
+    },
+    {
+      "fete": "Și cerul cu stele azi cântă: „E vremea colindelor”",
+      "baieti": null,
+      "seconds": 7.5
+    },
+    {
+      "fete": "Hai, tată, nu plânge, e seara tuturor",
+      "baieti": null,
+      "seconds": 7.5
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 2.3
+    },
+    {
+      "fete": "Împodobește, mamă, bradul și nu te întrista",
+      "baieti": "Împodobește, mamă, bradul și nu te întrista",
+      "seconds": 7.5
+    },
+    {
+      "fete": "Asta e seara de Crăciun, este seara ta",
+      "baieti": "Asta e seara de Crăciun, este seara ta",
+      "seconds": 7.5
+    },
+    {
+      "fete": "Împodobește bradul, tată, că ne așteaptă-n prag",
+      "baieti": "Împodobește bradul, tată, că ne așteaptă-n prag",
+      "seconds": 7.5
+    },
+    {
+      "fete": "Colindători la noi acasă, hai să-i primim cu drag",
+      "baieti": "Colindători la noi acasă, hai să-i primim cu drag",
+      "seconds": 7.5
+    },
+    {
+      "fete": null,
+      "baieti": "Tu, mamă, mă iartă de toate câte ți-am greșit",
+      "seconds": 7.5
+    },
+    {
+      "fete": null,
+      "baieti": "Hai, strânge-mă-n brațe și spune-mi: „Bun venit!”",
+      "seconds": 7.5
+    },
+    {
+      "fete": null,
+      "baieti": "E noaptea când Domnul va sta cu noi la masă iar",
+      "seconds": 7.5
+    },
+    {
+      "fete": null,
+      "baieti": "Hai, tată, nu plânge, e seara tuturor",
+      "seconds": 7.5
+    },
+    {
+      "fete": "Împodobește, mamă, bradul și nu te întrista",
+      "baieti": "Împodobește, mamă, bradul și nu te întrista",
+      "seconds": 7.5
+    },
+    {
+      "fete": "Asta e seara de Crăciun, este seara ta",
+      "baieti": "Asta e seara de Crăciun, este seara ta",
+      "seconds": 7.5
+    },
+    {
+      "fete": "Împodobește bradul, tată, că ne așteaptă-n prag",
+      "baieti": "Împodobește bradul, tată, că ne așteaptă-n prag",
+      "seconds": 7.5
+    },
+    {
+      "fete": "Colindători la noi acasă, hai să-i primim cu drag",
+      "baieti": "Colindători la noi acasă, hai să-i primim cu drag",
+      "seconds": 7.5
+    },
+    {
+      "fete": "Împodobește, mamă, bradul și nu te întrista",
+      "baieti": "Împodobește, mamă, bradul și nu te întrista",
+      "seconds": 7.5
+    },
+    {
+      "fete": "Împodobește bradul, tată, că ne așteaptă-n prag",
+      "baieti": "Împodobește bradul, tată, că ne așteaptă-n prag",
+      "seconds": 7.5
+    },
+    {
+      "fete": "⏸ Final",
+      "baieti": "⏸ Final",
+      "seconds": 7.35
+    }
+  ]
+};
+
+const SAMPLE10 = {
+  "name": "Manea de Crăciun — Eu sunt Moș Crăciun",
+  "prepSeconds": 3.5,
+  "defaultLineSeconds": 2.83,
+  "audio": "MANEA_AUDIO",
+  "tracks": [
+    {
+      "id": "fete",
+      "name": "FETE",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "baieti",
+      "name": "BĂIEȚI",
+      "color": "#50afff"
+    }
+  ],
+  "rows": [
+    {
+      "fete": null,
+      "baieti": "Lasă, vin americanii,",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Că noi stăm bine cu banii!",
+      "baieti": null,
+      "seconds": 2.83
+    },
+    {
+      "fete": "Merry Christmas! 🎄",
+      "baieti": "Merry Christmas! 🎄",
+      "seconds": 1.52
+    },
+    {
+      "fete": "Moș Crăciun s-a răsturnat,",
+      "baieti": null,
+      "seconds": 2.83
+    },
+    {
+      "fete": null,
+      "baieti": "Sania i-a derapat,",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Mie sacul mi-a adus,",
+      "baieti": null,
+      "seconds": 2.83
+    },
+    {
+      "fete": null,
+      "baieti": "Anul ăsta sunt pe plus!",
+      "seconds": 2.83
+    },
+    {
+      "fete": null,
+      "baieti": "Moș Crăciun s-a răsturnat,",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Sania i-a derapat,",
+      "baieti": null,
+      "seconds": 2.83
+    },
+    {
+      "fete": null,
+      "baieti": "Mie sacul mi-a adus,",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Anul ăsta sunt pe plus!",
+      "baieti": null,
+      "seconds": 2.83
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Eu sunt Moș Crăciun, știți că sunt jupân,",
+      "baieti": "Eu sunt Moș Crăciun, știți că sunt jupân,",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Și sunt cel mai bun!",
+      "baieti": "Și sunt cel mai bun!",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Eu sunt Moș Crăciun, iar am dat un tun,",
+      "baieti": "Eu sunt Moș Crăciun, iar am dat un tun,",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Am sacul cu bani și dau la dușmani!",
+      "baieti": "Am sacul cu bani și dau la dușmani!",
+      "seconds": 2.83
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 5.64
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 5.64
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 5.64
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 5.64
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 5.64
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 5.64
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 5.64
+    },
+    {
+      "fete": "Moș Crăciun, la săraci,",
+      "baieti": null,
+      "seconds": 2.83
+    },
+    {
+      "fete": null,
+      "baieti": "Și lor le-a adus un sac,",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Le-a adus sacul cu pietre,",
+      "baieti": null,
+      "seconds": 2.83
+    },
+    {
+      "fete": null,
+      "baieti": "Mie mi-a adus pachete.",
+      "seconds": 2.83
+    },
+    {
+      "fete": null,
+      "baieti": "Moș Crăciun, la săraci,",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Și lor le-a adus un sac,",
+      "baieti": null,
+      "seconds": 2.83
+    },
+    {
+      "fete": null,
+      "baieti": "Lor, sacul cu datorii,",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Și la mine trag banii!",
+      "baieti": null,
+      "seconds": 2.83
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Eu sunt Moș Crăciun, știți că sunt jupân,",
+      "baieti": "Eu sunt Moș Crăciun, știți că sunt jupân,",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Și sunt cel mai bun!",
+      "baieti": "Și sunt cel mai bun!",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Eu sunt Moș Crăciun, iar am dat un tun,",
+      "baieti": "Eu sunt Moș Crăciun, iar am dat un tun,",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Am sacul cu bani și dau la dușmani!",
+      "baieti": "Am sacul cu bani și dau la dușmani!",
+      "seconds": 2.83
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 5.67
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 5.67
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 5.67
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 5.67
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 5.67
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 5.67
+    },
+    {
+      "fete": "Eu sunt Moș Crăciun, știți că sunt jupân,",
+      "baieti": "Eu sunt Moș Crăciun, știți că sunt jupân,",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Și sunt cel mai bun!",
+      "baieti": "Și sunt cel mai bun!",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Eu sunt Moș Crăciun, iar am dat un tun,",
+      "baieti": "Eu sunt Moș Crăciun, iar am dat un tun,",
+      "seconds": 2.83
+    },
+    {
+      "fete": "Am sacul cu bani și dau la dușmani!",
+      "baieti": "Am sacul cu bani și dau la dușmani!",
+      "seconds": 2.83
+    },
+    {
+      "fete": "⏸ Final",
+      "baieti": "⏸ Final",
+      "seconds": 4.49
+    }
+  ]
+};
+
+const SAMPLE11 = {
+  "name": "Sculați, gazde, nu dormiți",
+  "prepSeconds": 11.5,
+  "defaultLineSeconds": 5.7,
+  "audio": "SCULATI_AUDIO",
+  "tracks": [
+    {
+      "id": "fete",
+      "name": "FETE",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "baieti",
+      "name": "BĂIEȚI",
+      "color": "#50afff"
+    }
+  ],
+  "rows": [
+    {
+      "fete": "Sculați, gazde, nu dormiți,",
+      "baieti": null,
+      "seconds": 5.7
+    },
+    {
+      "fete": null,
+      "baieti": "Sculați, gazde, nu dormiți,",
+      "seconds": 5.7
+    },
+    {
+      "fete": null,
+      "baieti": "Și voi afară ieșiți,",
+      "seconds": 5.7
+    },
+    {
+      "fete": "Și voi afară ieșiți,",
+      "baieti": null,
+      "seconds": 5.7
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 2.6
+    },
+    {
+      "fete": "Vă uitați la răsărit,",
+      "baieti": null,
+      "seconds": 5.7
+    },
+    {
+      "fete": null,
+      "baieti": "Vă uitați la răsărit,",
+      "seconds": 5.7
+    },
+    {
+      "fete": null,
+      "baieti": "Steaua mândră ce-a ieșit,",
+      "seconds": 5.7
+    },
+    {
+      "fete": "Steaua mândră ce-a ieșit,",
+      "baieti": null,
+      "seconds": 5.7
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 3.2
+    },
+    {
+      "fete": "Lângă stea, lumină mare,",
+      "baieti": null,
+      "seconds": 5.7
+    },
+    {
+      "fete": null,
+      "baieti": "Lângă stea, lumină mare,",
+      "seconds": 5.8
+    },
+    {
+      "fete": null,
+      "baieti": "Amândouă țin o cale,",
+      "seconds": 5.8
+    },
+    {
+      "fete": "Amândouă țin o cale,",
+      "baieti": null,
+      "seconds": 5.7
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 4.6
+    },
+    {
+      "fete": "Amândouă se-ntrebară,",
+      "baieti": null,
+      "seconds": 5.8
+    },
+    {
+      "fete": null,
+      "baieti": "Amândouă se-ntrebară,",
+      "seconds": 4.6
+    },
+    {
+      "fete": null,
+      "baieti": "Oare ce veste-i în țară?",
+      "seconds": 5.7
+    },
+    {
+      "fete": "Oare ce veste-i în țară?",
+      "baieti": null,
+      "seconds": 5.7
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 2.7
+    },
+    {
+      "fete": "Veste bună este iară,",
+      "baieti": null,
+      "seconds": 5.8
+    },
+    {
+      "fete": null,
+      "baieti": "Veste bună este iară,",
+      "seconds": 5.7
+    },
+    {
+      "fete": null,
+      "baieti": "A născut Sfânta Fecioară,",
+      "seconds": 5.8
+    },
+    {
+      "fete": "A născut Sfânta Fecioară,",
+      "baieti": null,
+      "seconds": 5.7
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 2.7
+    },
+    {
+      "fete": "Și-a născut pe fân uscat,",
+      "baieti": null,
+      "seconds": 5.8
+    },
+    {
+      "fete": null,
+      "baieti": "Și-a născut pe fân uscat,",
+      "seconds": 6.7
+    },
+    {
+      "fete": null,
+      "baieti": "Pe Iisus adevărat,",
+      "seconds": 6.7
+    },
+    {
+      "fete": "Pe Iisus adevărat,",
+      "baieti": null,
+      "seconds": 6.7
+    },
+    {
+      "fete": "Care ne-a răscumpărat,",
+      "baieti": null,
+      "seconds": 5.8
+    },
+    {
+      "fete": null,
+      "baieti": "Care ne-a răscumpărat,",
+      "seconds": 6.8
+    },
+    {
+      "fete": null,
+      "baieti": "Cine este împărat?",
+      "seconds": 5.8
+    },
+    {
+      "fete": "Cine este împărat?",
+      "baieti": null,
+      "seconds": 5.7
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 4.7
+    },
+    {
+      "fete": "Împăratul cerului,",
+      "baieti": "Împăratul cerului,",
+      "seconds": 5.7
+    },
+    {
+      "fete": "Împăratul cerului,",
+      "baieti": "Împăratul cerului,",
+      "seconds": 5.7
+    },
+    {
+      "fete": "Și cuvântul Tatălui,",
+      "baieti": "Și cuvântul Tatălui,",
+      "seconds": 5.7
+    },
+    {
+      "fete": "Și cuvântul Tatălui,",
+      "baieti": "Și cuvântul Tatălui,",
+      "seconds": 5.7
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 9.8
+    },
+    {
+      "fete": "⏸ Final",
+      "baieti": "⏸ Final",
+      "seconds": 5.52
+    }
+  ]
+};
+
+const SAMPLE12 = {
+  "name": "Trei păstori",
+  "prepSeconds": 15,
+  "defaultLineSeconds": 3.5,
+  "audio": "TREI_PASTORI_AUDIO",
+  "tracks": [
+    {
+      "id": "fete",
+      "name": "FETE",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "baieti",
+      "name": "BĂIEȚI",
+      "color": "#50afff"
+    }
+  ],
+  "rows": [
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 3.7
+    },
+    {
+      "fete": "Trei păstori se întâlniră,",
+      "baieti": null,
+      "seconds": 4.2
+    },
+    {
+      "fete": null,
+      "baieti": "Trei păstori se întâlniră,",
+      "seconds": 3.5
+    },
+    {
+      "fete": "Raza soarelui,",
+      "baieti": "Raza soarelui,",
+      "seconds": 2.45
+    },
+    {
+      "fete": "floarea soarelui,",
+      "baieti": "floarea soarelui,",
+      "seconds": 2.5
+    },
+    {
+      "fete": "Și așa se sfătuiră.",
+      "baieti": "Și așa se sfătuiră.",
+      "seconds": 5.15
+    },
+    {
+      "fete": null,
+      "baieti": "Haideți, fraților, să mergem,",
+      "seconds": 4.1
+    },
+    {
+      "fete": "Haideți, fraților, să mergem,",
+      "baieti": null,
+      "seconds": 3.5
+    },
+    {
+      "fete": "Raza soarelui,",
+      "baieti": "Raza soarelui,",
+      "seconds": 2.5
+    },
+    {
+      "fete": "floarea soarelui,",
+      "baieti": "floarea soarelui,",
+      "seconds": 2.45
+    },
+    {
+      "fete": "Floricele să culegem.",
+      "baieti": "Floricele să culegem.",
+      "seconds": 3.3
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 21.15
+    },
+    {
+      "fete": "Și să facem o cunună,",
+      "baieti": null,
+      "seconds": 4.1
+    },
+    {
+      "fete": null,
+      "baieti": "Și să facem o cunună,",
+      "seconds": 3.5
+    },
+    {
+      "fete": "Raza soarelui,",
+      "baieti": "Raza soarelui,",
+      "seconds": 2.45
+    },
+    {
+      "fete": "floarea soarelui,",
+      "baieti": "floarea soarelui,",
+      "seconds": 2.75
+    },
+    {
+      "fete": "S-o-mpletim cu voie bună.",
+      "baieti": "S-o-mpletim cu voie bună.",
+      "seconds": 5.1
+    },
+    {
+      "fete": null,
+      "baieti": "Și s-o ducem lui Hristos,",
+      "seconds": 3.7
+    },
+    {
+      "fete": "Și s-o ducem lui Hristos,",
+      "baieti": null,
+      "seconds": 3.4
+    },
+    {
+      "fete": "Raza soarelui,",
+      "baieti": "Raza soarelui,",
+      "seconds": 2.4
+    },
+    {
+      "fete": "floarea soarelui,",
+      "baieti": "floarea soarelui,",
+      "seconds": 2.6
+    },
+    {
+      "fete": "Să ne fie de folos.",
+      "baieti": "Să ne fie de folos.",
+      "seconds": 5.3
+    },
+    {
+      "fete": "⏸ Final",
+      "baieti": "⏸ Final",
+      "seconds": 4.98
+    }
+  ]
+};
+
+const SAMPLE13 = {
+  "name": "Moș Crăciun cu plete dalbe",
+  "prepSeconds": 8.93,
+  "defaultLineSeconds": 4.5,
+  "audio": "MOS_CRACIUN_AUDIO",
+  "tracks": [
+    {
+      "id": "fete",
+      "name": "FETE",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "baieti",
+      "name": "BĂIEȚI",
+      "color": "#50afff"
+    }
+  ],
+  "rows": [
+    {
+      "fete": "Moș Crăciun cu plete dalbe",
+      "baieti": null,
+      "seconds": 4.5
+    },
+    {
+      "fete": null,
+      "baieti": "A sosit de prin nămeți,",
+      "seconds": 4.5
+    },
+    {
+      "fete": "Și aduce daruri multe",
+      "baieti": null,
+      "seconds": 4.5
+    },
+    {
+      "fete": null,
+      "baieti": "La fetițe și băieți.",
+      "seconds": 4.5
+    },
+    {
+      "fete": "Moș Crăciun,",
+      "baieti": "Moș Crăciun,",
+      "seconds": 2.25
+    },
+    {
+      "fete": "Moș Crăciun!",
+      "baieti": "Moș Crăciun!",
+      "seconds": 2.25
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 4.42
+    },
+    {
+      "fete": null,
+      "baieti": "Din bătrâni se povestește",
+      "seconds": 4.5
+    },
+    {
+      "fete": "Că-n toți anii negreșit",
+      "baieti": null,
+      "seconds": 4.5
+    },
+    {
+      "fete": null,
+      "baieti": "Moș Crăciun, pribeag, sosește,",
+      "seconds": 4.48
+    },
+    {
+      "fete": "Niciodată n-a lipsit.",
+      "baieti": null,
+      "seconds": 4.47
+    },
+    {
+      "fete": "Moș Crăciun,",
+      "baieti": "Moș Crăciun,",
+      "seconds": 2.25
+    },
+    {
+      "fete": "Moș Crăciun!",
+      "baieti": "Moș Crăciun!",
+      "seconds": 2.25
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 4.5
+    },
+    {
+      "fete": "Moș Crăciun cu plete dalbe,",
+      "baieti": null,
+      "seconds": 4.48
+    },
+    {
+      "fete": null,
+      "baieti": "Încotro vrei s-o apuci?",
+      "seconds": 4.5
+    },
+    {
+      "fete": "Ți-aș cânta florile dalbe,",
+      "baieti": null,
+      "seconds": 4.47
+    },
+    {
+      "fete": null,
+      "baieti": "De la noi să nu te duci!",
+      "seconds": 4.5
+    },
+    {
+      "fete": "Moș Crăciun,",
+      "baieti": "Moș Crăciun,",
+      "seconds": 2.24
+    },
+    {
+      "fete": "Moș Crăciun!",
+      "baieti": "Moș Crăciun!",
+      "seconds": 2.24
+    },
+    {
+      "fete": "⏸ Final",
+      "baieti": "⏸ Final",
+      "seconds": 6.74
+    }
+  ]
+};
+
+const SAMPLE14 = {
+  "name": "Feliz Navidad",
+  "prepSeconds": 12.4,
+  "defaultLineSeconds": 3.2,
+  "audio": "FELIZ_AUDIO",
+  "tracks": [
+    {
+      "id": "fete",
+      "name": "FETE",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "baieti",
+      "name": "BĂIEȚI",
+      "color": "#50afff"
+    }
+  ],
+  "rows": [
+    {
+      "fete": "Feliz Navidad",
+      "baieti": null,
+      "seconds": 3.2
+    },
+    {
+      "fete": null,
+      "baieti": "Feliz Navidad",
+      "seconds": 3.4
+    },
+    {
+      "fete": "Feliz Navidad",
+      "baieti": "Feliz Navidad",
+      "seconds": 1.8
+    },
+    {
+      "fete": "Próspero año y felicidad",
+      "baieti": "Próspero año y felicidad",
+      "seconds": 2.2
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 2.6
+    },
+    {
+      "fete": null,
+      "baieti": "Feliz Navidad",
+      "seconds": 3.2
+    },
+    {
+      "fete": "Feliz Navidad",
+      "baieti": null,
+      "seconds": 3.2
+    },
+    {
+      "fete": "Feliz Navidad",
+      "baieti": "Feliz Navidad",
+      "seconds": 1.8
+    },
+    {
+      "fete": "Próspero año y felicidad",
+      "baieti": "Próspero año y felicidad",
+      "seconds": 2.2
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 2.4
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 3.2
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 3.2
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 2.4
+    },
+    {
+      "fete": "From the bottom of my heart",
+      "baieti": "From the bottom of my heart",
+      "seconds": 2.6
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 1.6
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 3.2
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 3.2
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 2.6
+    },
+    {
+      "fete": "From the bottom of my heart",
+      "baieti": "From the bottom of my heart",
+      "seconds": 2.4
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 1.6
+    },
+    {
+      "fete": "Feliz Navidad",
+      "baieti": null,
+      "seconds": 3.2
+    },
+    {
+      "fete": null,
+      "baieti": "Feliz Navidad",
+      "seconds": 3.4
+    },
+    {
+      "fete": "Feliz Navidad",
+      "baieti": "Feliz Navidad",
+      "seconds": 1.6
+    },
+    {
+      "fete": "Próspero año y felicidad",
+      "baieti": "Próspero año y felicidad",
+      "seconds": 2.4
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 2.4
+    },
+    {
+      "fete": null,
+      "baieti": "Feliz Navidad",
+      "seconds": 3.2
+    },
+    {
+      "fete": "Feliz Navidad",
+      "baieti": null,
+      "seconds": 3.2
+    },
+    {
+      "fete": "Feliz Navidad",
+      "baieti": "Feliz Navidad",
+      "seconds": 1.8
+    },
+    {
+      "fete": "Próspero año y felicidad",
+      "baieti": "Próspero año y felicidad",
+      "seconds": 2.2
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 2.2
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 3.2
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 3.4
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 2.4
+    },
+    {
+      "fete": "From the bottom of my heart",
+      "baieti": "From the bottom of my heart",
+      "seconds": 2.4
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 1.4
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 3.4
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 3.2
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 2.4
+    },
+    {
+      "fete": "From the bottom of my heart",
+      "baieti": "From the bottom of my heart",
+      "seconds": 2.6
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 1.6
+    },
+    {
+      "fete": "Feliz Navidad",
+      "baieti": null,
+      "seconds": 3.2
+    },
+    {
+      "fete": null,
+      "baieti": "Feliz Navidad",
+      "seconds": 3.2
+    },
+    {
+      "fete": "Feliz Navidad",
+      "baieti": "Feliz Navidad",
+      "seconds": 1.8
+    },
+    {
+      "fete": "Próspero año y felicidad",
+      "baieti": "Próspero año y felicidad",
+      "seconds": 2.2
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 2.4
+    },
+    {
+      "fete": null,
+      "baieti": "Feliz Navidad",
+      "seconds": 3.2
+    },
+    {
+      "fete": "Feliz Navidad",
+      "baieti": null,
+      "seconds": 3.2
+    },
+    {
+      "fete": "Feliz Navidad",
+      "baieti": "Feliz Navidad",
+      "seconds": 1.8
+    },
+    {
+      "fete": "Próspero año y felicidad",
+      "baieti": "Próspero año y felicidad",
+      "seconds": 2.2
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 2.4
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 3.2
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 3.2
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 2.6
+    },
+    {
+      "fete": "From the bottom of my heart",
+      "baieti": "From the bottom of my heart",
+      "seconds": 2.4
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 1.2
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 3.2
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 3.4
+    },
+    {
+      "fete": "I wanna wish you a Merry Christmas",
+      "baieti": "I wanna wish you a Merry Christmas",
+      "seconds": 2.4
+    },
+    {
+      "fete": "From the bottom of my heart",
+      "baieti": "From the bottom of my heart",
+      "seconds": 2.4
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 1.6
+    },
+    {
+      "fete": "Feliz Navidad",
+      "baieti": "Feliz Navidad",
+      "seconds": 3.2
+    },
+    {
+      "fete": "Feliz Navidad",
+      "baieti": "Feliz Navidad",
+      "seconds": 3.2
+    },
+    {
+      "fete": "Feliz Navidad",
+      "baieti": "Feliz Navidad",
+      "seconds": 1.8
+    },
+    {
+      "fete": "Próspero año y felicidad",
+      "baieti": "Próspero año y felicidad",
+      "seconds": 2.2
+    },
+    {
+      "fete": "⏸ Final",
+      "baieti": "⏸ Final",
+      "seconds": 3.72
+    }
+  ]
+};
+
+const SAMPLE15 = {
+  "name": "Un 2 și 3 de 0",
+  "prepSeconds": 10,
+  "defaultLineSeconds": 1.41,
+  "audio": "BUG_MAFIA_AUDIO",
+  "tracks": [
+    {
+      "id": "fete",
+      "name": "FETE",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "baieti",
+      "name": "BĂIEȚI",
+      "color": "#50afff"
+    }
+  ],
+  "rows": [
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 8.4
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 8.4
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 8.5
+    },
+    {
+      "fete": null,
+      "baieti": "Caddy mă numesc,",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "din sud-est, București",
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "Vin s-atac primul loc în top,",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "să-mi iau banu'",
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "E anu' 2000,",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "târfele să dea din fese",
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "Băieții care știu",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "șampanie să verse",
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "Cineva mă-ntreba",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "dacă-mi place viața mea",
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "I-am răspuns că vine-a doua,",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "după mama",
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "Fraierii se-agită",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "prea mult timp",
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "Direct din cartier",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "m-am întors cu un hit",
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "Umblu-ncet și sigur",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "ca un Cadillac",
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "O rățușcă stă pe lac,",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "o împusc în cap",
+      "seconds": 1.56
+    },
+    {
+      "fete": "„Vino la mine, că vin la tine,",
+      "baieti": "„Vino la mine, că vin la tine,",
+      "seconds": 1.26
+    },
+    {
+      "fete": "că e căldură mare",
+      "baieti": "că e căldură mare",
+      "seconds": 1.56
+    },
+    {
+      "fete": "Vino la soare, vino la mare,",
+      "baieti": "Vino la soare, vino la mare,",
+      "seconds": 1.26
+    },
+    {
+      "fete": "să ți-o trag între picioare”",
+      "baieti": "să ți-o trag între picioare”",
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "Înțelegi? Astea le aud",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "zi de zi",
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "Dar Caddy este aici",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "să te scape, dacă știi",
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "E 2000, îți reamintesc,",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "dau pentru mileniul trei",
+      "seconds": 1.56
+    },
+    {
+      "fete": "Vino mai în față",
+      "baieti": "Vino mai în față",
+      "seconds": 1.26
+    },
+    {
+      "fete": "să producem niște lei",
+      "baieti": "să producem niște lei",
+      "seconds": 1.56
+    },
+    {
+      "fete": "Nu e nimic pe",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": null,
+      "baieti": "lumea asta la fel",
+      "seconds": 1.41
+    },
+    {
+      "fete": "Ca viața pe",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": null,
+      "baieti": "care-o am în cartier",
+      "seconds": 1.41
+    },
+    {
+      "fete": "Străzile mi-arată",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": null,
+      "baieti": "tot ce trebuie să știu",
+      "seconds": 1.41
+    },
+    {
+      "fete": "Am 2000 de motive",
+      "baieti": "Am 2000 de motive",
+      "seconds": 1.41
+    },
+    {
+      "fete": "ca să fiu cum vrea să fiu",
+      "baieti": "ca să fiu cum vrea să fiu",
+      "seconds": 1.41
+    },
+    {
+      "fete": null,
+      "baieti": "Nu e nimic pe",
+      "seconds": 1.41
+    },
+    {
+      "fete": "lumea asta la fel",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": null,
+      "baieti": "Ca viața pe",
+      "seconds": 1.41
+    },
+    {
+      "fete": "care-o am în cartier",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": null,
+      "baieti": "Străzile mi-arată",
+      "seconds": 1.41
+    },
+    {
+      "fete": "tot ce trebuie să știu",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": "Am 2000 de motive",
+      "baieti": "Am 2000 de motive",
+      "seconds": 1.41
+    },
+    {
+      "fete": "ca să fiu cum vrea să fiu",
+      "baieti": "ca să fiu cum vrea să fiu",
+      "seconds": 1.41
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 0.4
+    },
+    {
+      "fete": "Stai așa, pun",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "microfonu-n felul meu",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": "Dă, frate, tobele cumva",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "ca să zic și eu mai greu",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": "Același tempo, alt ritm",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "să-ți facă varză boxele",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": "Întotdeauna pentru",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "totdeauna este numele",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": "Runda a șaptea, știi și tu,",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "mâncătorii se țin de coaie",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": "Veteranii înțeleg mai bine",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "versul lui Tataee",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": "Băieții de miezul nopții",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "arestează microfonul",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": "Și târfele pe tocuri",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "dau întotdeauna tonul",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": "Știi că nimic nu e la fel",
+      "baieti": "Știi că nimic nu e la fel",
+      "seconds": 1.26
+    },
+    {
+      "fete": "ca un joint prea plin",
+      "baieti": "ca un joint prea plin",
+      "seconds": 1.56
+    },
+    {
+      "fete": "Doar B.U.G. Mafia în fața ta",
+      "baieti": "Doar B.U.G. Mafia în fața ta",
+      "seconds": 2.82
+    },
+    {
+      "fete": "Țin să precizez",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "ce contează pentru mine",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": "Familia, tovarășii, fanii,",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "banii și cu anii",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": "Vreau tot sau nimic,",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "la fel ca fenta lui Dobrin",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": "Acum întrec adversarul",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "cu V8-ul și îi spun",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": "Fă niște poze cu Mafia,",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "poate așa",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": "O să te fută femeia ta",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "cum face campioana mea",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": "Nu uita, când eu zic un-doi,",
+      "baieti": "Nu uita, când eu zic un-doi,",
+      "seconds": 1.26
+    },
+    {
+      "fete": "băieții sar",
+      "baieti": "băieții sar",
+      "seconds": 1.56
+    },
+    {
+      "fete": "Și tu te-ntrebi de ce ai doar hârtii",
+      "baieti": "Și tu te-ntrebi de ce ai doar hârtii",
+      "seconds": 1.26
+    },
+    {
+      "fete": "cu trei de zero-n buzunar",
+      "baieti": "cu trei de zero-n buzunar",
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "Nu e nimic pe",
+      "seconds": 1.41
+    },
+    {
+      "fete": "lumea asta la fel",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": null,
+      "baieti": "Ca viața pe",
+      "seconds": 1.41
+    },
+    {
+      "fete": "care-o am în cartier",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": null,
+      "baieti": "Străzile mi-arată",
+      "seconds": 1.41
+    },
+    {
+      "fete": "tot ce trebuie să știu",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": "Am 2000 de motive",
+      "baieti": "Am 2000 de motive",
+      "seconds": 1.41
+    },
+    {
+      "fete": "ca să fiu cum vrea să fiu",
+      "baieti": "ca să fiu cum vrea să fiu",
+      "seconds": 1.41
+    },
+    {
+      "fete": "Nu e nimic pe",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": null,
+      "baieti": "lumea asta la fel",
+      "seconds": 1.41
+    },
+    {
+      "fete": "Ca viața pe",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": null,
+      "baieti": "care-o am în cartier",
+      "seconds": 1.41
+    },
+    {
+      "fete": "Străzile mi-arată",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": null,
+      "baieti": "tot ce trebuie să știu",
+      "seconds": 1.41
+    },
+    {
+      "fete": "Am 2000 de motive",
+      "baieti": "Am 2000 de motive",
+      "seconds": 1.41
+    },
+    {
+      "fete": "ca să fiu cum vrea să fiu",
+      "baieti": "ca să fiu cum vrea să fiu",
+      "seconds": 1.41
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 5.85
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 5.85
+    },
+    {
+      "fete": null,
+      "baieti": "Fac versuri, nu doar rime,",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "să-ți intre-n cap bine",
+      "seconds": 1.56
+    },
+    {
+      "fete": "Întâmplările noastre",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "în cuvinte pentru tine",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "E anu' 2000,",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "cartieru' meu e tot aici",
+      "seconds": 1.56
+    },
+    {
+      "fete": "Poți să intri,",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "dar ai grijă ce zici",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "Foarte important de știut:",
+      "seconds": 2.82
+    },
+    {
+      "fete": "Nimeni nu te-ascultă",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "dacă n-ai nimic de spus",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": "Mai important e că:",
+      "baieti": "Mai important e că:",
+      "seconds": 2.82
+    },
+    {
+      "fete": "În 2000 s-a întors Mafia",
+      "baieti": "În 2000 s-a întors Mafia",
+      "seconds": 2.82
+    },
+    {
+      "fete": null,
+      "baieti": "Microfonul se îmbibă de talent,",
+      "seconds": 2.82
+    },
+    {
+      "fete": "T.H.C., TBC",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "și supradoză sentiment",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "Nu trebuie să ceri,",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "îți dau exact ce vrei",
+      "seconds": 1.56
+    },
+    {
+      "fete": "Eu, Tataee, Caddy,",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "toți băieții mei",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "Mulțumesc Dumnezeului meu,",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "care-o fi",
+      "seconds": 1.56
+    },
+    {
+      "fete": "Și mulțumesc Dumnezeului meu,",
+      "baieti": null,
+      "seconds": 1.26
+    },
+    {
+      "fete": "Eazy-E",
+      "baieti": null,
+      "seconds": 1.56
+    },
+    {
+      "fete": null,
+      "baieti": "Am început să pun pe foaie",
+      "seconds": 1.26
+    },
+    {
+      "fete": null,
+      "baieti": "tot ce simt, tot ce fac",
+      "seconds": 1.56
+    },
+    {
+      "fete": "România a-nceput",
+      "baieti": "România a-nceput",
+      "seconds": 1.26
+    },
+    {
+      "fete": "să dea din cap pe hip-hop",
+      "baieti": "să dea din cap pe hip-hop",
+      "seconds": 1.56
+    },
+    {
+      "fete": "Nu e nimic pe",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": null,
+      "baieti": "lumea asta la fel",
+      "seconds": 1.41
+    },
+    {
+      "fete": "Ca viața pe",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": null,
+      "baieti": "care-o am în cartier",
+      "seconds": 1.41
+    },
+    {
+      "fete": "Străzile mi-arată",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": null,
+      "baieti": "tot ce trebuie să știu",
+      "seconds": 1.41
+    },
+    {
+      "fete": "Am 2000 de motive",
+      "baieti": "Am 2000 de motive",
+      "seconds": 1.41
+    },
+    {
+      "fete": "ca să fiu cum vrea să fiu",
+      "baieti": "ca să fiu cum vrea să fiu",
+      "seconds": 1.41
+    },
+    {
+      "fete": null,
+      "baieti": "Nu e nimic pe",
+      "seconds": 1.41
+    },
+    {
+      "fete": "lumea asta la fel",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": null,
+      "baieti": "Ca viața pe",
+      "seconds": 1.41
+    },
+    {
+      "fete": "care-o am în cartier",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": null,
+      "baieti": "Străzile mi-arată",
+      "seconds": 1.41
+    },
+    {
+      "fete": "tot ce trebuie să știu",
+      "baieti": null,
+      "seconds": 1.41
+    },
+    {
+      "fete": "Am 2000 de motive",
+      "baieti": "Am 2000 de motive",
+      "seconds": 1.41
+    },
+    {
+      "fete": "ca să fiu cum vrea să fiu",
+      "baieti": "ca să fiu cum vrea să fiu",
+      "seconds": 1.41
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 10
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 10
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 10
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 10
+    },
+    {
+      "fete": "⏸ Final",
+      "baieti": "⏸ Final",
+      "seconds": 6.081
+    }
+  ]
+};
+
+const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3, SAMPLE4, SAMPLE5, SAMPLE6, SAMPLE7, SAMPLE8, SAMPLE9, SAMPLE10, SAMPLE11, SAMPLE12, SAMPLE13, SAMPLE14, SAMPLE15];
 const STORAGE_KEY = "karaoke-js-configs";
 let config = structuredClone(SAMPLE);
 
