@@ -640,62 +640,62 @@ const SAMPLE5 = {
     },
     {
       "fete": "Magi cum zăriră,",
-      "baieti": null,
+      "baieti": "Magi cum zăriră,",
       "seconds": 2.92
     },
     {
       "fete": "Steaua și porniră,",
-      "baieti": null,
+      "baieti": "Steaua și porniră,",
       "seconds": 2.92
     },
     {
       "fete": "Mergând după rază,",
-      "baieti": null,
+      "baieti": "Mergând după rază,",
       "seconds": 2.92
     },
     {
       "fete": "Pe Hristos să-L vază.",
+      "baieti": "Pe Hristos să-L vază.",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Și dacă porniră,",
+      "baieti": null,
+      "seconds": 2.92
+    },
+    {
+      "fete": "Îndată-L găsiră,",
+      "baieti": null,
+      "seconds": 2.92
+    },
+    {
+      "fete": "La Dânsul intrară,",
+      "baieti": null,
+      "seconds": 2.92
+    },
+    {
+      "fete": "Și se închinară.",
       "baieti": null,
       "seconds": 2.92
     },
     {
       "fete": null,
-      "baieti": "Și dacă porniră,",
+      "baieti": "Cu daruri gătite,",
       "seconds": 2.92
     },
     {
       "fete": null,
-      "baieti": "Îndată-L găsiră,",
+      "baieti": "Lui Hristos menite,",
       "seconds": 2.92
     },
     {
       "fete": null,
-      "baieti": "La Dânsul intrară,",
+      "baieti": "Lui fiecare,",
       "seconds": 2.92
     },
     {
       "fete": null,
-      "baieti": "Și se închinară.",
-      "seconds": 2.92
-    },
-    {
-      "fete": "Cu daruri gătite,",
-      "baieti": null,
-      "seconds": 2.92
-    },
-    {
-      "fete": "Lui Hristos menite,",
-      "baieti": null,
-      "seconds": 2.92
-    },
-    {
-      "fete": "Lui fiecare,",
-      "baieti": null,
-      "seconds": 2.92
-    },
-    {
-      "fete": "Bucurie mare.",
-      "baieti": null,
+      "baieti": "Bucurie mare.",
       "seconds": 2.92
     },
     {
@@ -735,41 +735,41 @@ const SAMPLE5 = {
     },
     {
       "fete": "Steaua sus răsare",
-      "baieti": "Steaua sus răsare",
+      "baieti": null,
       "seconds": 2.92
     },
     {
       "fete": "Ca o taină mare,",
-      "baieti": "Ca o taină mare,",
+      "baieti": null,
       "seconds": 2.92
     },
     {
       "fete": "Steaua strălucește,",
-      "baieti": "Steaua strălucește,",
+      "baieti": null,
       "seconds": 2.92
     },
     {
       "fete": "Și lumii vestește,",
-      "baieti": "Și lumii vestește,",
+      "baieti": null,
       "seconds": 2.92
     },
     {
-      "fete": "Că astăzi Curata,",
+      "fete": null,
       "baieti": "Că astăzi Curata,",
       "seconds": 2.92
     },
     {
-      "fete": "Prea nevinovata,",
+      "fete": null,
       "baieti": "Prea nevinovata,",
       "seconds": 2.92
     },
     {
-      "fete": "Fecioara Maria,",
+      "fete": null,
       "baieti": "Fecioara Maria,",
       "seconds": 2.92
     },
     {
-      "fete": "Naște pe Mesia.",
+      "fete": null,
       "baieti": "Naște pe Mesia.",
       "seconds": 2.92
     },
@@ -795,41 +795,41 @@ const SAMPLE5 = {
     },
     {
       "fete": "Și dacă porniră,",
-      "baieti": "Și dacă porniră,",
+      "baieti": null,
       "seconds": 2.92
     },
     {
       "fete": "Îndată-L găsiră,",
-      "baieti": "Îndată-L găsiră,",
+      "baieti": null,
       "seconds": 2.92
     },
     {
       "fete": "La Dânsul intrară,",
-      "baieti": "La Dânsul intrară,",
+      "baieti": null,
       "seconds": 2.92
     },
     {
       "fete": "Și se închinară.",
-      "baieti": "Și se închinară.",
+      "baieti": null,
       "seconds": 2.92
     },
     {
-      "fete": "Cu daruri gătite,",
+      "fete": null,
       "baieti": "Cu daruri gătite,",
       "seconds": 2.92
     },
     {
-      "fete": "Lui Hristos menite,",
+      "fete": null,
       "baieti": "Lui Hristos menite,",
       "seconds": 2.92
     },
     {
-      "fete": "Lui fiecare,",
+      "fete": null,
       "baieti": "Lui fiecare,",
       "seconds": 2.92
     },
     {
-      "fete": "Bucurie mare.",
+      "fete": null,
       "baieti": "Bucurie mare.",
       "seconds": 2.92
     },
