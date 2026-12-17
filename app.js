@@ -394,7 +394,484 @@ const SAMPLE3 = {
   ]
 };
 
-const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3];
+const SAMPLE4 = {
+  "name": "Jingle Bells",
+  "prepSeconds": 7,
+  "defaultLineSeconds": 2.61,
+  "audio": "JINGLE_AUDIO",
+  "tracks": [
+    {
+      "id": "fete",
+      "name": "FETE",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "baieti",
+      "name": "BĂIEȚI",
+      "color": "#50afff"
+    }
+  ],
+  "rows": [
+    {
+      "fete": "Dashing through the snow",
+      "baieti": null,
+      "seconds": 2.61
+    },
+    {
+      "fete": "In a one-horse open sleigh",
+      "baieti": null,
+      "seconds": 2.61
+    },
+    {
+      "fete": "Over the fields we go",
+      "baieti": null,
+      "seconds": 2.61
+    },
+    {
+      "fete": "Laughing all the way",
+      "baieti": null,
+      "seconds": 2.61
+    },
+    {
+      "fete": "Bells on bobtails ring",
+      "baieti": null,
+      "seconds": 2.61
+    },
+    {
+      "fete": "Making spirits bright",
+      "baieti": null,
+      "seconds": 2.61
+    },
+    {
+      "fete": "What fun it is to ride and sing",
+      "baieti": "What fun it is to ride and sing",
+      "seconds": 2.61
+    },
+    {
+      "fete": "A sleighing song tonight, oh!",
+      "baieti": "A sleighing song tonight, oh!",
+      "seconds": 2.61
+    },
+    {
+      "fete": "Jingle bells, jingle bells",
+      "baieti": null,
+      "seconds": 2.61
+    },
+    {
+      "fete": "Jingle all the way",
+      "baieti": null,
+      "seconds": 2.61
+    },
+    {
+      "fete": null,
+      "baieti": "Oh, what fun it is to ride",
+      "seconds": 2.61
+    },
+    {
+      "fete": null,
+      "baieti": "In a one-horse open sleigh, hey!",
+      "seconds": 2.61
+    },
+    {
+      "fete": "Jingle bells, jingle bells",
+      "baieti": "Jingle bells, jingle bells",
+      "seconds": 2.61
+    },
+    {
+      "fete": "Jingle all the way",
+      "baieti": "Jingle all the way",
+      "seconds": 2.61
+    },
+    {
+      "fete": "Oh, what fun it is to ride",
+      "baieti": "Oh, what fun it is to ride",
+      "seconds": 2.61
+    },
+    {
+      "fete": "In a one-horse open sleigh",
+      "baieti": "In a one-horse open sleigh",
+      "seconds": 2.61
+    },
+    {
+      "fete": "Dashing through the snow",
+      "baieti": null,
+      "seconds": 2.61
+    },
+    {
+      "fete": "In a one-horse open sleigh",
+      "baieti": null,
+      "seconds": 2.61
+    },
+    {
+      "fete": "Over the fields we go",
+      "baieti": null,
+      "seconds": 2.61
+    },
+    {
+      "fete": "Laughing all the way",
+      "baieti": null,
+      "seconds": 2.61
+    },
+    {
+      "fete": "Bells on bobtails ring",
+      "baieti": null,
+      "seconds": 2.61
+    },
+    {
+      "fete": "Making spirits bright",
+      "baieti": null,
+      "seconds": 2.61
+    },
+    {
+      "fete": "What fun it is to ride and sing",
+      "baieti": "What fun it is to ride and sing",
+      "seconds": 2.61
+    },
+    {
+      "fete": "A sleighing song tonight, oh!",
+      "baieti": "A sleighing song tonight, oh!",
+      "seconds": 2.61
+    },
+    {
+      "fete": "Jingle bells, jingle bells",
+      "baieti": null,
+      "seconds": 2.61
+    },
+    {
+      "fete": "Jingle all the way",
+      "baieti": null,
+      "seconds": 2.61
+    },
+    {
+      "fete": null,
+      "baieti": "Oh, what fun it is to ride",
+      "seconds": 2.61
+    },
+    {
+      "fete": null,
+      "baieti": "In a one-horse open sleigh, hey!",
+      "seconds": 2.61
+    },
+    {
+      "fete": "Jingle bells, jingle bells",
+      "baieti": "Jingle bells, jingle bells",
+      "seconds": 2.61
+    },
+    {
+      "fete": "Jingle all the way",
+      "baieti": "Jingle all the way",
+      "seconds": 2.61
+    },
+    {
+      "fete": "Oh, what fun it is to ride",
+      "baieti": "Oh, what fun it is to ride",
+      "seconds": 2.61
+    },
+    {
+      "fete": "In a one-horse open sleigh",
+      "baieti": "In a one-horse open sleigh",
+      "seconds": 2.61
+    },
+    {
+      "fete": "⏸ Final",
+      "baieti": "⏸ Final",
+      "seconds": 7.68
+    }
+  ]
+};
+
+const SAMPLE5 = {
+  "name": "Steaua sus răsare",
+  "prepSeconds": 0,
+  "defaultLineSeconds": 2.92,
+  "audio": "STEAUA_AUDIO",
+  "tracks": [
+    {
+      "id": "fete",
+      "name": "FETE",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "baieti",
+      "name": "BĂIEȚI",
+      "color": "#50afff"
+    }
+  ],
+  "rows": [
+    {
+      "fete": "Steaua sus răsare",
+      "baieti": null,
+      "seconds": 2.92
+    },
+    {
+      "fete": "Ca o taină mare,",
+      "baieti": null,
+      "seconds": 2.92
+    },
+    {
+      "fete": "Steaua strălucește,",
+      "baieti": null,
+      "seconds": 2.92
+    },
+    {
+      "fete": "Și lumii vestește,",
+      "baieti": null,
+      "seconds": 2.92
+    },
+    {
+      "fete": null,
+      "baieti": "Că astăzi Curata,",
+      "seconds": 2.92
+    },
+    {
+      "fete": null,
+      "baieti": "Prea nevinovata,",
+      "seconds": 2.92
+    },
+    {
+      "fete": null,
+      "baieti": "Fecioara Maria,",
+      "seconds": 2.92
+    },
+    {
+      "fete": null,
+      "baieti": "Naște pe Mesia.",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Magi cum zăriră,",
+      "baieti": null,
+      "seconds": 2.92
+    },
+    {
+      "fete": "Steaua și porniră,",
+      "baieti": null,
+      "seconds": 2.92
+    },
+    {
+      "fete": "Mergând după rază,",
+      "baieti": null,
+      "seconds": 2.92
+    },
+    {
+      "fete": "Pe Hristos să-L vază.",
+      "baieti": null,
+      "seconds": 2.92
+    },
+    {
+      "fete": null,
+      "baieti": "Și dacă porniră,",
+      "seconds": 2.92
+    },
+    {
+      "fete": null,
+      "baieti": "Îndată-L găsiră,",
+      "seconds": 2.92
+    },
+    {
+      "fete": null,
+      "baieti": "La Dânsul intrară,",
+      "seconds": 2.92
+    },
+    {
+      "fete": null,
+      "baieti": "Și se închinară.",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Cu daruri gătite,",
+      "baieti": null,
+      "seconds": 2.92
+    },
+    {
+      "fete": "Lui Hristos menite,",
+      "baieti": null,
+      "seconds": 2.92
+    },
+    {
+      "fete": "Lui fiecare,",
+      "baieti": null,
+      "seconds": 2.92
+    },
+    {
+      "fete": "Bucurie mare.",
+      "baieti": null,
+      "seconds": 2.92
+    },
+    {
+      "fete": "Care bucurie",
+      "baieti": "Care bucurie",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Și aici să fie,",
+      "baieti": "Și aici să fie,",
+      "seconds": 2.92
+    },
+    {
+      "fete": "De la tinerețe",
+      "baieti": "De la tinerețe",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Pân' la bătrânețe!",
+      "baieti": "Pân' la bătrânețe!",
+      "seconds": 2.92
+    },
+    {
+      "fete": "De la tinerețe",
+      "baieti": "De la tinerețe",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Pân' la bătrânețe!",
+      "baieti": "Pân' la bătrânețe!",
+      "seconds": 2.92
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 4.04
+    },
+    {
+      "fete": "Steaua sus răsare",
+      "baieti": "Steaua sus răsare",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Ca o taină mare,",
+      "baieti": "Ca o taină mare,",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Steaua strălucește,",
+      "baieti": "Steaua strălucește,",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Și lumii vestește,",
+      "baieti": "Și lumii vestește,",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Că astăzi Curata,",
+      "baieti": "Că astăzi Curata,",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Prea nevinovata,",
+      "baieti": "Prea nevinovata,",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Fecioara Maria,",
+      "baieti": "Fecioara Maria,",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Naște pe Mesia.",
+      "baieti": "Naște pe Mesia.",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Magi cum zăriră,",
+      "baieti": "Magi cum zăriră,",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Steaua și porniră,",
+      "baieti": "Steaua și porniră,",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Mergând după rază,",
+      "baieti": "Mergând după rază,",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Pe Hristos să-L vază.",
+      "baieti": "Pe Hristos să-L vază.",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Și dacă porniră,",
+      "baieti": "Și dacă porniră,",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Îndată-L găsiră,",
+      "baieti": "Îndată-L găsiră,",
+      "seconds": 2.92
+    },
+    {
+      "fete": "La Dânsul intrară,",
+      "baieti": "La Dânsul intrară,",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Și se închinară.",
+      "baieti": "Și se închinară.",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Cu daruri gătite,",
+      "baieti": "Cu daruri gătite,",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Lui Hristos menite,",
+      "baieti": "Lui Hristos menite,",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Lui fiecare,",
+      "baieti": "Lui fiecare,",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Bucurie mare.",
+      "baieti": "Bucurie mare.",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Care bucurie",
+      "baieti": "Care bucurie",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Și aici să fie,",
+      "baieti": "Și aici să fie,",
+      "seconds": 2.92
+    },
+    {
+      "fete": "De la tinerețe",
+      "baieti": "De la tinerețe",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Pân' la bătrânețe!",
+      "baieti": "Pân' la bătrânețe!",
+      "seconds": 2.92
+    },
+    {
+      "fete": "De la tinerețe",
+      "baieti": "De la tinerețe",
+      "seconds": 2.92
+    },
+    {
+      "fete": "Pân' la bătrânețe!",
+      "baieti": "Pân' la bătrânețe!",
+      "seconds": 2.92
+    },
+    {
+      "fete": "⏸ Final",
+      "baieti": "⏸ Final",
+      "seconds": 5.76
+    }
+  ]
+};
+
+const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3, SAMPLE4, SAMPLE5];
 const STORAGE_KEY = "karaoke-js-configs";
 let config = structuredClone(SAMPLE);
 
