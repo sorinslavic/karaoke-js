@@ -601,132 +601,132 @@ const SAMPLE5 = {
     {
       "fete": "Steaua sus răsare",
       "baieti": null,
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Ca o taină mare,",
       "baieti": null,
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Steaua strălucește,",
       "baieti": null,
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Și lumii vestește,",
       "baieti": null,
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": null,
       "baieti": "Că astăzi Curata,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": null,
       "baieti": "Prea nevinovata,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": null,
       "baieti": "Fecioara Maria,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": null,
       "baieti": "Naște pe Mesia.",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Magi cum zăriră,",
       "baieti": "Magi cum zăriră,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Steaua și porniră,",
       "baieti": "Steaua și porniră,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Mergând după rază,",
       "baieti": "Mergând după rază,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Pe Hristos să-L vază.",
       "baieti": "Pe Hristos să-L vază.",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Și dacă porniră,",
       "baieti": null,
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Îndată-L găsiră,",
       "baieti": null,
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "La Dânsul intrară,",
       "baieti": null,
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Și se închinară.",
       "baieti": null,
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": null,
       "baieti": "Cu daruri gătite,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": null,
       "baieti": "Lui Hristos menite,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": null,
       "baieti": "Lui fiecare,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": null,
       "baieti": "Bucurie mare.",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Care bucurie",
       "baieti": "Care bucurie",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Și aici să fie,",
       "baieti": "Și aici să fie,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "De la tinerețe",
       "baieti": "De la tinerețe",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Pân' la bătrânețe!",
       "baieti": "Pân' la bătrânețe!",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "De la tinerețe",
       "baieti": "De la tinerețe",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Pân' la bătrânețe!",
       "baieti": "Pân' la bătrânețe!",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "⏸ Pauză",
@@ -736,142 +736,554 @@ const SAMPLE5 = {
     {
       "fete": null,
       "baieti": "Steaua sus răsare",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": null,
       "baieti": "Ca o taină mare,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": null,
       "baieti": "Steaua strălucește,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": null,
       "baieti": "Și lumii vestește,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Că astăzi Curata,",
       "baieti": null,
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Prea nevinovata,",
       "baieti": null,
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Fecioara Maria,",
       "baieti": null,
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Naște pe Mesia.",
       "baieti": null,
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Magi cum zăriră,",
       "baieti": "Magi cum zăriră,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Steaua și porniră,",
       "baieti": "Steaua și porniră,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Mergând după rază,",
       "baieti": "Mergând după rază,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Pe Hristos să-L vază.",
       "baieti": "Pe Hristos să-L vază.",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": null,
       "baieti": "Și dacă porniră,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": null,
       "baieti": "Îndată-L găsiră,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": null,
       "baieti": "La Dânsul intrară,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": null,
       "baieti": "Și se închinară.",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Cu daruri gătite,",
       "baieti": null,
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Lui Hristos menite,",
       "baieti": null,
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Lui fiecare,",
       "baieti": null,
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Bucurie mare.",
       "baieti": null,
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Care bucurie",
       "baieti": "Care bucurie",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Și aici să fie,",
       "baieti": "Și aici să fie,",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "De la tinerețe",
       "baieti": "De la tinerețe",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Pân' la bătrânețe!",
       "baieti": "Pân' la bătrânețe!",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "De la tinerețe",
       "baieti": "De la tinerețe",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "Pân' la bătrânețe!",
       "baieti": "Pân' la bătrânețe!",
-      "seconds": 2.92
+      "seconds": 2.85
     },
     {
       "fete": "⏸ Final",
       "baieti": "⏸ Final",
-      "seconds": 5.76
+      "seconds": 9.4
     }
   ]
 };
 
-const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3, SAMPLE4, SAMPLE5];
+const SAMPLE6 = {
+  "name": "Last Christmas",
+  "prepSeconds": 14,
+  "defaultLineSeconds": 4.49,
+  "audio": "LAST_CHRISTMAS_AUDIO",
+  "tracks": [
+    {
+      "id": "fete",
+      "name": "FETE",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "baieti",
+      "name": "BĂIEȚI",
+      "color": "#50afff"
+    }
+  ],
+  "rows": [
+    {
+      "fete": "⏸ Intro",
+      "baieti": "⏸ Intro",
+      "seconds": 3.94
+    },
+    {
+      "fete": "Last Christmas, I gave you my heart",
+      "baieti": null,
+      "seconds": 4.49
+    },
+    {
+      "fete": null,
+      "baieti": "But the very next day you gave it away",
+      "seconds": 4.49
+    },
+    {
+      "fete": "This year, to save me from tears",
+      "baieti": null,
+      "seconds": 4.49
+    },
+    {
+      "fete": "I'll give it to someone special",
+      "baieti": "I'll give it to someone special",
+      "seconds": 4.49
+    },
+    {
+      "fete": null,
+      "baieti": "Last Christmas, I gave you my heart",
+      "seconds": 4.49
+    },
+    {
+      "fete": "But the very next day you gave it away",
+      "baieti": null,
+      "seconds": 4.49
+    },
+    {
+      "fete": null,
+      "baieti": "This year, to save me from tears",
+      "seconds": 4.49
+    },
+    {
+      "fete": "I'll give it to someone special",
+      "baieti": "I'll give it to someone special",
+      "seconds": 4.49
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 8.97
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 8.97
+    },
+    {
+      "fete": "Once bitten and twice shy",
+      "baieti": null,
+      "seconds": 4.49
+    },
+    {
+      "fete": "I keep my distance, but you still catch my eye",
+      "baieti": null,
+      "seconds": 4.49
+    },
+    {
+      "fete": "Tell me, baby, do you recognize me?",
+      "baieti": null,
+      "seconds": 4.49
+    },
+    {
+      "fete": "Well, it's been a year, it doesn't surprise me",
+      "baieti": null,
+      "seconds": 4.49
+    },
+    {
+      "fete": "I wrapped it up and sent it",
+      "baieti": null,
+      "seconds": 4.49
+    },
+    {
+      "fete": null,
+      "baieti": "With a note saying",
+      "seconds": 4.49
+    },
+    {
+      "fete": null,
+      "baieti": "\"I love you\", I meant it",
+      "seconds": 4.49
+    },
+    {
+      "fete": null,
+      "baieti": "Now I know what a fool I've been",
+      "seconds": 4.49
+    },
+    {
+      "fete": null,
+      "baieti": "But if you kissed me now",
+      "seconds": 4.49
+    },
+    {
+      "fete": null,
+      "baieti": "I know you'd fool me again",
+      "seconds": 4.49
+    },
+    {
+      "fete": "Last Christmas, I gave you my heart",
+      "baieti": "Last Christmas, I gave you my heart",
+      "seconds": 4.49
+    },
+    {
+      "fete": "But the very next day you gave it away",
+      "baieti": "But the very next day you gave it away",
+      "seconds": 4.49
+    },
+    {
+      "fete": "This year, to save me from tears",
+      "baieti": "This year, to save me from tears",
+      "seconds": 4.49
+    },
+    {
+      "fete": "I'll give it to someone special",
+      "baieti": "I'll give it to someone special",
+      "seconds": 4.49
+    },
+    {
+      "fete": "Last Christmas, I gave you my heart",
+      "baieti": "Last Christmas, I gave you my heart",
+      "seconds": 4.49
+    },
+    {
+      "fete": "But the very next day you gave it away",
+      "baieti": "But the very next day you gave it away",
+      "seconds": 4.49
+    },
+    {
+      "fete": "This year, to save me from tears",
+      "baieti": "This year, to save me from tears",
+      "seconds": 4.49
+    },
+    {
+      "fete": "I'll give it to someone special",
+      "baieti": "I'll give it to someone special",
+      "seconds": 4.49
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 4.49
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 4.49
+    },
+    {
+      "fete": null,
+      "baieti": "A crowded room, friends with tired eyes",
+      "seconds": 4.49
+    },
+    {
+      "fete": null,
+      "baieti": "I'm hiding from you and your soul of ice",
+      "seconds": 4.49
+    },
+    {
+      "fete": "My God, I thought you were someone to rely on",
+      "baieti": null,
+      "seconds": 4.49
+    },
+    {
+      "fete": "Me? I guess I was a shoulder to cry on",
+      "baieti": null,
+      "seconds": 4.49
+    },
+    {
+      "fete": "A face on a lover with a fire in his heart",
+      "baieti": "A face on a lover with a fire in his heart",
+      "seconds": 4.49
+    },
+    {
+      "fete": "A man under cover but you tore me apart",
+      "baieti": "A man under cover but you tore me apart",
+      "seconds": 4.49
+    },
+    {
+      "fete": "Now I've found a real love",
+      "baieti": "Now I've found a real love",
+      "seconds": 4.49
+    },
+    {
+      "fete": "You'll never fool me again",
+      "baieti": "You'll never fool me again",
+      "seconds": 4.49
+    },
+    {
+      "fete": "Last Christmas, I gave you my heart",
+      "baieti": "Last Christmas, I gave you my heart",
+      "seconds": 4.49
+    },
+    {
+      "fete": "But the very next day you gave it away",
+      "baieti": "But the very next day you gave it away",
+      "seconds": 4.49
+    },
+    {
+      "fete": "This year, to save me from tears",
+      "baieti": "This year, to save me from tears",
+      "seconds": 4.49
+    },
+    {
+      "fete": "I'll give it to someone special",
+      "baieti": "I'll give it to someone special",
+      "seconds": 4.49
+    },
+    {
+      "fete": "Last Christmas, I gave you my heart",
+      "baieti": "Last Christmas, I gave you my heart",
+      "seconds": 4.49
+    },
+    {
+      "fete": "But the very next day you gave it away",
+      "baieti": "But the very next day you gave it away",
+      "seconds": 4.49
+    },
+    {
+      "fete": "This year, to save me from tears",
+      "baieti": "This year, to save me from tears",
+      "seconds": 4.49
+    },
+    {
+      "fete": "I'll give it to someone special",
+      "baieti": "I'll give it to someone special",
+      "seconds": 4.49
+    },
+    {
+      "fete": "A face on a lover with a fire in his heart",
+      "baieti": null,
+      "seconds": 4.49
+    },
+    {
+      "fete": null,
+      "baieti": "A man under cover but you tore him apart",
+      "seconds": 4.49
+    },
+    {
+      "fete": "Next year",
+      "baieti": "Next year",
+      "seconds": 4.49
+    },
+    {
+      "fete": "I'll give it to someone",
+      "baieti": "I'll give it to someone",
+      "seconds": 4.49
+    },
+    {
+      "fete": "Special",
+      "baieti": "Special",
+      "seconds": 4.49
+    },
+    {
+      "fete": "Someone",
+      "baieti": "Someone",
+      "seconds": 4.49
+    },
+    {
+      "fete": "⏸ Final",
+      "baieti": "⏸ Final",
+      "seconds": 18.07
+    }
+  ]
+};
+
+const SAMPLE7 = {
+  "name": "Deschide ușa, creștine",
+  "prepSeconds": 6,
+  "defaultLineSeconds": 6,
+  "audio": "DESCHIDE_USA_AUDIO",
+  "tracks": [
+    {
+      "id": "fete",
+      "name": "FETE",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "baieti",
+      "name": "BĂIEȚI",
+      "color": "#50afff"
+    }
+  ],
+  "rows": [
+    {
+      "fete": "Deschide ușa, creștine",
+      "baieti": null,
+      "seconds": 6
+    },
+    {
+      "fete": null,
+      "baieti": "Deschide ușa, creștine",
+      "seconds": 6
+    },
+    {
+      "fete": "Că venim din nou la tine",
+      "baieti": "Că venim din nou la tine",
+      "seconds": 6
+    },
+    {
+      "fete": "La mulți ani, mulți ani cu bine",
+      "baieti": "La mulți ani, mulți ani cu bine",
+      "seconds": 6
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 12
+    },
+    {
+      "fete": null,
+      "baieti": "Drumu-i lung și-am obosit",
+      "seconds": 6
+    },
+    {
+      "fete": "Drumu-i lung și-am obosit",
+      "baieti": null,
+      "seconds": 6
+    },
+    {
+      "fete": "De departe am venit",
+      "baieti": "De departe am venit",
+      "seconds": 6
+    },
+    {
+      "fete": "La mulți ani, mulți ani cu bine",
+      "baieti": "La mulți ani, mulți ani cu bine",
+      "seconds": 6
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 12
+    },
+    {
+      "fete": "Noi la Viflaim am fost",
+      "baieti": null,
+      "seconds": 6
+    },
+    {
+      "fete": null,
+      "baieti": "Noi la Viflaim am fost",
+      "seconds": 6
+    },
+    {
+      "fete": "Unde s-a născut Hristos",
+      "baieti": "Unde s-a născut Hristos",
+      "seconds": 6
+    },
+    {
+      "fete": "La mulți ani, mulți ani cu bine",
+      "baieti": "La mulți ani, mulți ani cu bine",
+      "seconds": 6
+    },
+    {
+      "fete": "⏸ Pauză",
+      "baieti": "⏸ Pauză",
+      "seconds": 12
+    },
+    {
+      "fete": null,
+      "baieti": "Și-am văzut și pe-a Sa mamă",
+      "seconds": 6
+    },
+    {
+      "fete": "Și-am văzut și pe-a Sa mamă",
+      "baieti": null,
+      "seconds": 6
+    },
+    {
+      "fete": "Pe care Maria o cheamă",
+      "baieti": "Pe care Maria o cheamă",
+      "seconds": 6
+    },
+    {
+      "fete": "La mulți ani, mulți ani cu bine",
+      "baieti": "La mulți ani, mulți ani cu bine",
+      "seconds": 6
+    },
+    {
+      "fete": "⏸ Final",
+      "baieti": "⏸ Final",
+      "seconds": 8.05
+    }
+  ]
+};
+
+const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3, SAMPLE4, SAMPLE5, SAMPLE6, SAMPLE7];
 const STORAGE_KEY = "karaoke-js-configs";
 let config = structuredClone(SAMPLE);
 
