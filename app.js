@@ -389,7 +389,7 @@ const SAMPLE3 = {
       "fundal": "⏸ Final",
       "fete": "⏸ Final",
       "baieti": "⏸ Final",
-      "seconds": 13.88
+      "seconds": 11.57
     }
   ]
 };
@@ -3630,9 +3630,41 @@ function tick(now) {
 // Audio-ul include intro-ul de pregatire, deci porneste odata cu Play,
 // de la 0, si tine pasul cu textul la pauza/restart.
 let audioEl = null;
+// Audio-urile se incarca lenes, doar melodia aleasa (nu toate 14 deodata).
+const AUDIO_FILES = {
+  OCE_AUDIO: "audio-o-ce-veste.js?v=12",
+  IATA_AUDIO: "audio-iata.js?v=24",
+  JINGLE_AUDIO: "audio-jingle.js?v=34",
+  STEAUA_AUDIO: "audio-steaua.js?v=35",
+  LAST_CHRISTMAS_AUDIO: "audio-last-christmas.js?v=37",
+  DESCHIDE_USA_AUDIO: "audio-deschide-usa.js?v=37",
+  LERUI_LER_AUDIO: "audio-lerui-ler.js?v=38",
+  IMPODOBESTE_AUDIO: "audio-impodobeste-bradul.js?v=38",
+  MANEA_AUDIO: "audio-manea-craciun.js?v=38",
+  SCULATI_AUDIO: "audio-sculati-gazde.js?v=38",
+  TREI_PASTORI_AUDIO: "audio-trei-pastori.js?v=38",
+  MOS_CRACIUN_AUDIO: "audio-mos-craciun.js?v=38",
+  FELIZ_AUDIO: "audio-feliz-navidad.js?v=38",
+  BUG_MAFIA_AUDIO: "audio-bug-mafia.js?v=38",
+};
+const audioLoads = {};
+function loadAudioFile(key) {
+  if (!key || window[key] || !AUDIO_FILES[key]) return Promise.resolve();
+  if (!audioLoads[key]) {
+    audioLoads[key] = new Promise((resolve) => {
+      const el = document.createElement("script");
+      el.src = AUDIO_FILES[key];
+      el.onload = resolve;
+      el.onerror = resolve;
+      document.head.appendChild(el);
+    });
+  }
+  return audioLoads[key];
+}
 function audioSrc() {
   if (!config.audio) return null;
-  return window[config.audio] || config.audio;
+  if (window[config.audio]) return window[config.audio];
+  return AUDIO_FILES[config.audio] ? null : config.audio;
 }
 function ensureAudio() {
   const src = audioSrc();
@@ -3656,8 +3688,9 @@ function rowStartTime(idx) {
   for (let i = 0; i < idx; i++) t += rowSeconds(config.rows[i]);
   return t;
 }
-function seekTo(seconds) {
+async function seekTo(seconds) {
   const target = Math.min(totalSeconds(), Math.max(0, seconds));
+  await loadAudioFile(config.audio);
   const audio = ensureAudio();
   if (state === "playing") {
     startedAt = performance.now() - target * 1000;
@@ -3670,7 +3703,13 @@ function seekTo(seconds) {
     render(target);
   }
 }
-function play() {
+async function play() {
+  const key = config.audio;
+  if (key && AUDIO_FILES[key] && !window[key]) {
+    playBtn.textContent = "⏳ Se încarcă melodia…";
+    await loadAudioFile(key);
+    if (config.audio !== key) { playBtn.textContent = "▶ Pornește"; return; }
+  }
   const audio = ensureAudio();
   if (state === "paused") {
     startedAt = performance.now() - pausedElapsed * 1000;
@@ -3720,6 +3759,7 @@ function applyConfig(cfg) {
   updateLabels();
   buildEditor();
   restart();
+  loadAudioFile(config.audio);
 }
 
 playBtn.addEventListener("click", () => (state === "playing" ? pause() : play()));
