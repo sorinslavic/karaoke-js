@@ -3486,7 +3486,213 @@ const SAMPLE15 = {
   ]
 };
 
-const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3, SAMPLE4, SAMPLE5, SAMPLE6, SAMPLE7, SAMPLE8, SAMPLE9, SAMPLE10, SAMPLE11, SAMPLE12, SAMPLE13, SAMPLE14, SAMPLE15];
+const SAMPLE16 = {
+  "name": "Colindăm, colindăm iarna",
+  "prepSeconds": 12.0,
+  "defaultLineSeconds": 5.0,
+  "audio": "COLINDAM_AUDIO",
+  "tracks": [
+    {
+      "id": "fete",
+      "name": "FETE",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "baieti",
+      "name": "BĂIEȚI",
+      "color": "#50afff"
+    }
+  ],
+  "rows": [
+    {
+      "fete": "Sculați-vă gazde mari",
+      "baieti": null,
+      "seconds": 4.9
+    },
+    {
+      "fete": "În sara de Crăciun",
+      "baieti": null,
+      "seconds": 4.9
+    },
+    {
+      "fete": null,
+      "baieti": "Sculați voi români plugari",
+      "seconds": 5.1
+    },
+    {
+      "fete": null,
+      "baieti": "În sara de Crăciun",
+      "seconds": 5.1
+    },
+    {
+      "fete": "Că vă vin colindători",
+      "baieti": null,
+      "seconds": 5.5
+    },
+    {
+      "fete": "În sara de Crăciun",
+      "baieti": null,
+      "seconds": 5.5
+    },
+    {
+      "fete": null,
+      "baieti": "Noaptea pe la cântători",
+      "seconds": 5.2
+    },
+    {
+      "fete": null,
+      "baieti": "În sara de Crăciun",
+      "seconds": 5.2
+    },
+    {
+      "fete": "Colindăm, colindăm iarna",
+      "baieti": "Colindăm, colindăm iarna",
+      "seconds": 4.7
+    },
+    {
+      "fete": "Pe la uși, pe la ferești",
+      "baieti": "Pe la uși, pe la ferești",
+      "seconds": 4.7
+    },
+    {
+      "fete": "Colindăm, colindăm iarna",
+      "baieti": "Colindăm, colindăm iarna",
+      "seconds": 3.85
+    },
+    {
+      "fete": "Cu colinde românești",
+      "baieti": "Cu colinde românești",
+      "seconds": 3.85
+    },
+    {
+      "fete": null,
+      "baieti": "Drumu-i greu și-am obosit",
+      "seconds": 5.3
+    },
+    {
+      "fete": null,
+      "baieti": "În sara de Crăciun",
+      "seconds": 5.3
+    },
+    {
+      "fete": "De departe am venit",
+      "baieti": null,
+      "seconds": 5.85
+    },
+    {
+      "fete": "În sara de Crăciun",
+      "baieti": null,
+      "seconds": 5.85
+    },
+    {
+      "fete": "Colindăm, colindăm iarna",
+      "baieti": "Colindăm, colindăm iarna",
+      "seconds": 3.6
+    },
+    {
+      "fete": "Pe la uși, pe la ferești",
+      "baieti": "Pe la uși, pe la ferești",
+      "seconds": 3.6
+    },
+    {
+      "fete": "Colindăm, colindăm iarna",
+      "baieti": "Colindăm, colindăm iarna",
+      "seconds": 4.1
+    },
+    {
+      "fete": "Cu colinde românești",
+      "baieti": "Cu colinde românești",
+      "seconds": 4.1
+    },
+    {
+      "fete": "Și colinda nu-i mai multă",
+      "baieti": null,
+      "seconds": 5.3
+    },
+    {
+      "fete": "În sara de Crăciun",
+      "baieti": null,
+      "seconds": 5.3
+    },
+    {
+      "fete": null,
+      "baieti": "Să trăiască cine-o ascultă",
+      "seconds": 5.4
+    },
+    {
+      "fete": null,
+      "baieti": "În sara de Crăciun",
+      "seconds": 5.4
+    },
+    {
+      "fete": "Colindăm, colindăm iarna",
+      "baieti": "Colindăm, colindăm iarna",
+      "seconds": 4.1
+    },
+    {
+      "fete": "Pe la uși, pe la ferești",
+      "baieti": "Pe la uși, pe la ferești",
+      "seconds": 4.1
+    },
+    {
+      "fete": "Colindăm, colindăm iarna",
+      "baieti": "Colindăm, colindăm iarna",
+      "seconds": 4.2
+    },
+    {
+      "fete": "Cu colinde românești",
+      "baieti": "Cu colinde românești",
+      "seconds": 4.2
+    },
+    {
+      "fete": "Colindăm, colindăm iarna",
+      "baieti": "Colindăm, colindăm iarna",
+      "seconds": 3.95
+    },
+    {
+      "fete": "Pe la uși, pe la ferești",
+      "baieti": "Pe la uși, pe la ferești",
+      "seconds": 3.95
+    },
+    {
+      "fete": "Colindăm, colindăm iarna",
+      "baieti": "Colindăm, colindăm iarna",
+      "seconds": 3.95
+    },
+    {
+      "fete": "Cu colinde românești",
+      "baieti": "Cu colinde românești",
+      "seconds": 3.95
+    },
+    {
+      "fete": "Colindăm, colindăm",
+      "baieti": "Colindăm, colindăm",
+      "seconds": 4.1
+    },
+    {
+      "fete": "Colindăm, colindăm",
+      "baieti": "Colindăm, colindăm",
+      "seconds": 4.0
+    },
+    {
+      "fete": "Colindăm, colindăm",
+      "baieti": "Colindăm, colindăm",
+      "seconds": 4.1
+    },
+    {
+      "fete": "Colindăm, colindăm",
+      "baieti": "Colindăm, colindăm",
+      "seconds": 4.6
+    },
+    {
+      "fete": "⏸ Final",
+      "baieti": "⏸ Final",
+      "seconds": 3.55
+    }
+  ]
+};
+
+const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3, SAMPLE4, SAMPLE5, SAMPLE6, SAMPLE7, SAMPLE8, SAMPLE9, SAMPLE10, SAMPLE11, SAMPLE12, SAMPLE13, SAMPLE14, SAMPLE15, SAMPLE16];
 const STORAGE_KEY = "karaoke-js-configs";
 let config = structuredClone(SAMPLE);
 
@@ -3646,6 +3852,7 @@ const AUDIO_FILES = {
   MOS_CRACIUN_AUDIO: "audio-mos-craciun.js?v=38",
   FELIZ_AUDIO: "audio-feliz-navidad.js?v=38",
   BUG_MAFIA_AUDIO: "audio-bug-mafia.js?v=38",
+  COLINDAM_AUDIO: "audio-colindam.js?v=40",
 };
 const audioLoads = {};
 function loadAudioFile(key) {
