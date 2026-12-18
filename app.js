@@ -5195,12 +5195,12 @@ function restart() {
   render(0);
 }
 // Experiență uniformă: maxim 10s de "get ready" (countdown mare), apoi
-// o singură pauză "Pauză / dans" cu exact secundele rămase până la voce.
+// o singură pauză "Wait & Dance" cu exact secundele rămase până la voce.
 // Pauzele din mijlocul melodiei primesc același titlu, nu rămân goale.
 function normalizePauses(cfg) {
   const trackIds = cfg.tracks.map((t) => t.id);
-  const isPause = (row) => trackIds.every((id) => !row[id] || /pauz/i.test(row[id]));
-  const pauseRow = (seconds) => Object.fromEntries([...trackIds.map((id) => [id, "⏸ Pauză / dans"]), ["seconds", Math.round(seconds * 100) / 100]]);
+  const isPause = (row) => trackIds.every((id) => !row[id] || /pauz|wait & dance|intro/i.test(row[id]));
+  const pauseRow = (seconds) => Object.fromEntries([...trackIds.map((id) => [id, "💃 Wait & Dance"]), ["seconds", Math.round(seconds * 100) / 100]]);
   let excess = Math.max(0, (cfg.prepSeconds ?? 0) - 10);
   cfg.prepSeconds = Math.min(10, cfg.prepSeconds ?? 0);
   while (cfg.rows.length && isPause(cfg.rows[0])) {
@@ -5209,6 +5209,13 @@ function normalizePauses(cfg) {
   }
   if (excess > 0.05) cfg.rows.unshift(pauseRow(excess));
   cfg.rows = cfg.rows.map((row) => isPause(row) ? pauseRow(row.seconds ?? cfg.defaultLineSeconds ?? 1.9) : row);
+  // Pauzele consecutive (ex. două "Pauză" la Last Christmas) devin una singură.
+  cfg.rows = cfg.rows.reduce((acc, row) => {
+    const prev = acc[acc.length - 1];
+    if (prev && isPause(prev) && isPause(row)) prev.seconds = Math.round((prev.seconds + row.seconds) * 100) / 100;
+    else acc.push(row);
+    return acc;
+  }, []);
   return cfg;
 }
 function applyConfig(cfg) {
