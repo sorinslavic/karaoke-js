@@ -6181,7 +6181,906 @@ const SAMPLE22 = {
   ]
 };
 
-const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3, SAMPLE4, SAMPLE5, SAMPLE6, SAMPLE7, SAMPLE8, SAMPLE9, SAMPLE10, SAMPLE11, SAMPLE12, SAMPLE13, SAMPLE14, SAMPLE15, SAMPLE16, SAMPLE17, SAMPLE18, SAMPLE19, SAMPLE20, SAMPLE21, SAMPLE22];
+
+const SAMPLE23 = {
+  "name": "Dai Dai",
+  "prepSeconds": 0.09,
+  "defaultLineSeconds": 2,
+  "audio": "DAI_DAI_AUDIO",
+  "tracks": [
+    {
+      "id": "shakira",
+      "name": "SHAKIRA",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "burna",
+      "name": "BURNA BOY",
+      "color": "#50afff"
+    },
+    {
+      "id": "cor",
+      "name": "COR",
+      "color": "#ffc857"
+    }
+  ],
+  "rows": [
+    {
+      "shakira": "Oh-eh, oh-eh (oh-eh)",
+      "burna": null,
+      "cor": "Oh-eh, oh-eh (oh-eh)",
+      "seconds": 1.82
+    },
+    {
+      "shakira": "Eh, oh-eh (oh-eh)",
+      "burna": null,
+      "cor": "Eh, oh-eh (oh-eh)",
+      "seconds": 1.71
+    },
+    {
+      "shakira": "Oh-eh, oh-eh (oh-eh)",
+      "burna": null,
+      "cor": "Oh-eh, oh-eh (oh-eh)",
+      "seconds": 2.18
+    },
+    {
+      "shakira": "Eh, oh-eh",
+      "burna": null,
+      "cor": "Eh, oh-eh",
+      "seconds": 1.53
+    },
+    {
+      "shakira": "You knew from the day you were born",
+      "burna": null,
+      "cor": null,
+      "seconds": 4.42
+    },
+    {
+      "shakira": "That here in this place you belong",
+      "burna": null,
+      "cor": null,
+      "seconds": 4.05
+    },
+    {
+      "shakira": "You've been this brave all along",
+      "burna": null,
+      "cor": null,
+      "seconds": 4.03
+    },
+    {
+      "shakira": "What broke you once made you strong",
+      "burna": null,
+      "cor": null,
+      "seconds": 3.99
+    },
+    {
+      "shakira": "Dai dai, ikou, dale, allez, let's go",
+      "burna": "Dai dai, ikou, dale, allez, let's go",
+      "cor": "Dai dai, ikou, dale, allez, let's go",
+      "seconds": 4.53
+    },
+    {
+      "shakira": "Dai dai, ikou, dale, allez, let's go",
+      "burna": "Dai dai, ikou, dale, allez, let's go",
+      "cor": "Dai dai, ikou, dale, allez, let's go",
+      "seconds": 4.55
+    },
+    {
+      "shakira": "Dai dai, ikou, dale, allez, let's go",
+      "burna": "Dai dai, ikou, dale, allez, let's go",
+      "cor": "Dai dai, ikou, dale, allez, let's go",
+      "seconds": 4.5
+    },
+    {
+      "shakira": "Dai dai, ikou, dale, allez, let's go",
+      "burna": "Dai dai, ikou, dale, allez, let's go",
+      "cor": "Dai dai, ikou, dale, allez, let's go",
+      "seconds": 2.82
+    },
+    {
+      "shakira": null,
+      "burna": "Come follow your desire",
+      "cor": null,
+      "seconds": 2.54
+    },
+    {
+      "shakira": null,
+      "burna": "Where there's a will, there's a way",
+      "cor": null,
+      "seconds": 1.74
+    },
+    {
+      "shakira": null,
+      "burna": "You are the owner of that fire",
+      "cor": null,
+      "seconds": 2.49
+    },
+    {
+      "shakira": null,
+      "burna": "No one can take it away",
+      "cor": null,
+      "seconds": 1.76
+    },
+    {
+      "shakira": null,
+      "burna": "Sweat and blood to write your story",
+      "cor": null,
+      "seconds": 2.03
+    },
+    {
+      "shakira": null,
+      "burna": "That is how you paved the way",
+      "cor": null,
+      "seconds": 2.01
+    },
+    {
+      "shakira": null,
+      "burna": "You're about to reach the glory",
+      "cor": null,
+      "seconds": 2.16
+    },
+    {
+      "shakira": null,
+      "burna": "Only one step away",
+      "cor": null,
+      "seconds": 1.89
+    },
+    {
+      "shakira": "All the highs and lows",
+      "burna": "All the highs and lows",
+      "cor": null,
+      "seconds": 2
+    },
+    {
+      "shakira": "All the tears and the pain",
+      "burna": "All the tears and the pain",
+      "cor": null,
+      "seconds": 1.9
+    },
+    {
+      "shakira": "You've been there through it all",
+      "burna": "You've been there through it all",
+      "cor": null,
+      "seconds": 2
+    },
+    {
+      "shakira": "Been through it all, just do it again",
+      "burna": "Been through it all, just do it again",
+      "cor": null,
+      "seconds": 2.05
+    },
+    {
+      "shakira": "Now you got to believe (I believe)",
+      "burna": "Now you got to believe (I believe)",
+      "cor": null,
+      "seconds": 2.95
+    },
+    {
+      "shakira": "'Cause you know what it takes",
+      "burna": "'Cause you know what it takes",
+      "cor": null,
+      "seconds": 1.77
+    },
+    {
+      "shakira": "To be living my dream",
+      "burna": "To be living my dream",
+      "cor": null,
+      "seconds": 1.96
+    },
+    {
+      "shakira": "At the top of your game",
+      "burna": "At the top of your game",
+      "cor": null,
+      "seconds": 2.05
+    },
+    {
+      "shakira": "Feel it, got everything you needed",
+      "burna": "Feel it, got everything you needed",
+      "cor": null,
+      "seconds": 3.4
+    },
+    {
+      "shakira": "Now bring it like you mean it",
+      "burna": "Now bring it like you mean it",
+      "cor": null,
+      "seconds": 2.22
+    },
+    {
+      "shakira": "Just like you mean it",
+      "burna": "Just like you mean it",
+      "cor": null,
+      "seconds": 2.73
+    },
+    {
+      "shakira": "Dale, no olvides lo que vales",
+      "burna": null,
+      "cor": null,
+      "seconds": 3.5
+    },
+    {
+      "shakira": "Juega como tú sabes",
+      "burna": null,
+      "cor": null,
+      "seconds": 2.12
+    },
+    {
+      "shakira": "Como tú sabes",
+      "burna": null,
+      "cor": null,
+      "seconds": 3.19
+    },
+    {
+      "shakira": "Energy's contagious, you know",
+      "burna": null,
+      "cor": null,
+      "seconds": 2.14
+    },
+    {
+      "shakira": "And it never fails, no, no",
+      "burna": null,
+      "cor": null,
+      "seconds": 1.7
+    },
+    {
+      "shakira": "No one's getting tired, I know",
+      "burna": null,
+      "cor": null,
+      "seconds": 2.26
+    },
+    {
+      "shakira": "'Cause you got that fire, ayo",
+      "burna": null,
+      "cor": null,
+      "seconds": 1.8
+    },
+    {
+      "shakira": "Dream a little higher",
+      "burna": null,
+      "cor": null,
+      "seconds": 1.72
+    },
+    {
+      "shakira": "Let's go, let's go, let's go",
+      "burna": null,
+      "cor": null,
+      "seconds": 5.2
+    },
+    {
+      "shakira": "Ayo",
+      "burna": null,
+      "cor": "Ayo",
+      "seconds": 4.46
+    },
+    {
+      "shakira": "Ayo",
+      "burna": null,
+      "cor": "Ayo",
+      "seconds": 2.87
+    },
+    {
+      "shakira": null,
+      "burna": "We've taken all that our hearts can hold",
+      "cor": null,
+      "seconds": 4.53
+    },
+    {
+      "shakira": null,
+      "burna": "And we can't hold on to the past no more",
+      "cor": null,
+      "seconds": 3.56
+    },
+    {
+      "shakira": null,
+      "burna": "From the dirt and the tears, we make gold",
+      "cor": null,
+      "seconds": 4.13
+    },
+    {
+      "shakira": null,
+      "burna": "We are more than flesh and bones",
+      "cor": null,
+      "seconds": 2.7
+    },
+    {
+      "shakira": "All the highs and lows (highs and lows)",
+      "burna": "All the highs and lows (highs and lows)",
+      "cor": null,
+      "seconds": 1.94
+    },
+    {
+      "shakira": "All the tears and the pain",
+      "burna": "All the tears and the pain",
+      "cor": null,
+      "seconds": 1.88
+    },
+    {
+      "shakira": "You've been there through it all",
+      "burna": "You've been there through it all",
+      "cor": null,
+      "seconds": 1.79
+    },
+    {
+      "shakira": "Been through it all, just do it again",
+      "burna": "Been through it all, just do it again",
+      "cor": null,
+      "seconds": 2.41
+    },
+    {
+      "shakira": "Now you got to believe (I believe)",
+      "burna": "Now you got to believe (I believe)",
+      "cor": null,
+      "seconds": 2.39
+    },
+    {
+      "shakira": "'Cause you know what it takes",
+      "burna": "'Cause you know what it takes",
+      "cor": null,
+      "seconds": 1.86
+    },
+    {
+      "shakira": "To be living my dream",
+      "burna": "To be living my dream",
+      "cor": null,
+      "seconds": 1.99
+    },
+    {
+      "shakira": "At the top of your game",
+      "burna": "At the top of your game",
+      "cor": null,
+      "seconds": 2.04
+    },
+    {
+      "shakira": "Feel it, got everything you needed",
+      "burna": "Feel it, got everything you needed",
+      "cor": null,
+      "seconds": 3.49
+    },
+    {
+      "shakira": "Now bring it like you mean it",
+      "burna": "Now bring it like you mean it",
+      "cor": null,
+      "seconds": 2.44
+    },
+    {
+      "shakira": "Just like you mean it",
+      "burna": "Just like you mean it",
+      "cor": null,
+      "seconds": 2.87
+    },
+    {
+      "shakira": "Dale, no olvides lo que vales",
+      "burna": null,
+      "cor": null,
+      "seconds": 2.94
+    },
+    {
+      "shakira": "Juega como tú sabes",
+      "burna": null,
+      "cor": null,
+      "seconds": 2.43
+    },
+    {
+      "shakira": "Como tú sabes",
+      "burna": null,
+      "cor": null,
+      "seconds": 2.86
+    },
+    {
+      "shakira": "Pelé, Maradona, Maldini, Romario",
+      "burna": "Pelé, Maradona, Maldini, Romario",
+      "cor": null,
+      "seconds": 2.15
+    },
+    {
+      "shakira": "Cristiano, Ronaldo",
+      "burna": "Cristiano, Ronaldo",
+      "cor": "Cristiano, Ronaldo",
+      "seconds": 2.05
+    },
+    {
+      "shakira": "El Pibe, Iniesta, Beckham y Kaká",
+      "burna": "El Pibe, Iniesta, Beckham y Kaká",
+      "cor": "El Pibe, Iniesta, Beckham y Kaká",
+      "seconds": 2.27
+    },
+    {
+      "shakira": "Messi, Mbappé, Salah",
+      "burna": "Messi, Mbappé, Salah",
+      "cor": "Messi, Mbappé, Salah",
+      "seconds": 1.98
+    },
+    {
+      "shakira": "Brazil, Uruguay, Argentina, Colombia",
+      "burna": "Brazil, Uruguay, Argentina, Colombia",
+      "cor": "Brazil, Uruguay, Argentina, Colombia",
+      "seconds": 2.34
+    },
+    {
+      "shakira": "US, England, Germany, France",
+      "burna": "US, England, Germany, France",
+      "cor": "US, England, Germany, France",
+      "seconds": 1.7
+    },
+    {
+      "shakira": "South Africa, España, Mexico, Japan",
+      "burna": "South Africa, España, Mexico, Japan",
+      "cor": "South Africa, España, Mexico, Japan",
+      "seconds": 2.08
+    },
+    {
+      "shakira": "Korea, Netherlands",
+      "burna": "Korea, Netherlands",
+      "cor": "Korea, Netherlands",
+      "seconds": 2.11
+    },
+    {
+      "shakira": "Oh-eh, oh-eh (oh-eh)",
+      "burna": "Oh-eh, oh-eh (oh-eh)",
+      "cor": "Oh-eh, oh-eh (oh-eh)",
+      "seconds": 2.2
+    },
+    {
+      "shakira": "Eh, oh-eh (oh-eh)",
+      "burna": "Eh, oh-eh (oh-eh)",
+      "cor": "Eh, oh-eh (oh-eh)",
+      "seconds": 1.89
+    },
+    {
+      "shakira": "Oh-eh, oh-eh (oh-eh)",
+      "burna": "Oh-eh, oh-eh (oh-eh)",
+      "cor": "Oh-eh, oh-eh (oh-eh)",
+      "seconds": 1.91
+    },
+    {
+      "shakira": "Eh, oh-eh",
+      "burna": "Eh, oh-eh",
+      "cor": "Eh, oh-eh",
+      "seconds": 1.76
+    },
+    {
+      "shakira": "Knew from the day you were born",
+      "burna": "Knew from the day you were born",
+      "cor": null,
+      "seconds": 4.27
+    },
+    {
+      "shakira": "Here in this place you belong",
+      "burna": "Here in this place you belong",
+      "cor": null,
+      "seconds": 3.84
+    },
+    {
+      "shakira": "You've been this brave all along",
+      "burna": "You've been this brave all along",
+      "cor": null,
+      "seconds": 4.42
+    },
+    {
+      "shakira": "What broke you once made you strong",
+      "burna": "What broke you once made you strong",
+      "cor": null,
+      "seconds": 3.89
+    },
+    {
+      "shakira": "Dai dai, ikou, dale, allez, let's go",
+      "burna": "Dai dai, ikou, dale, allez, let's go",
+      "cor": "Dai dai, ikou, dale, allez, let's go",
+      "seconds": 4.24
+    },
+    {
+      "shakira": "Dai dai, ikou, dale, allez, let's go",
+      "burna": "Dai dai, ikou, dale, allez, let's go",
+      "cor": "Dai dai, ikou, dale, allez, let's go",
+      "seconds": 4.45
+    },
+    {
+      "shakira": "Dai dai, ikou, dale, allez, let's go",
+      "burna": "Dai dai, ikou, dale, allez, let's go",
+      "cor": "Dai dai, ikou, dale, allez, let's go",
+      "seconds": 4.09
+    },
+    {
+      "shakira": "Dai dai, ikou, dale, allez, let's go",
+      "burna": "Dai dai, ikou, dale, allez, let's go",
+      "cor": "Dai dai, ikou, dale, allez, let's go",
+      "seconds": 3.72
+    },
+    {
+      "shakira": "⏸ Final",
+      "burna": "⏸ Final",
+      "cor": "⏸ Final",
+      "seconds": 5.08
+    }
+  ]
+};
+
+const SAMPLE24 = {
+  "name": "Haaland (Ha Ha Ha)",
+  "prepSeconds": 7.37,
+  "defaultLineSeconds": 1.9,
+  "audio": "HAALAND_AUDIO",
+  "tracks": [
+    {
+      "id": "grup1",
+      "name": "GRUP 1",
+      "color": "#50afff"
+    },
+    {
+      "id": "grup2",
+      "name": "GRUP 2",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "cor",
+      "name": "COR",
+      "color": "#ffc857"
+    }
+  ],
+  "rows": [
+    {
+      "grup1": "Haaland, Haaland",
+      "grup2": null,
+      "cor": null,
+      "seconds": 1.78
+    },
+    {
+      "grup1": null,
+      "grup2": "He's a blue, just like his dad",
+      "cor": null,
+      "seconds": 1.72
+    },
+    {
+      "grup1": null,
+      "grup2": "Now he's at the Etihad",
+      "cor": null,
+      "seconds": 1.72
+    },
+    {
+      "grup1": "Ha-Ha-Ha-Haaland, hey",
+      "grup2": "Ha-Ha-Ha-Haaland, hey",
+      "cor": "Ha-Ha-Ha-Haaland, hey",
+      "seconds": 1.94
+    },
+    {
+      "grup1": "Haaland, Haaland",
+      "grup2": null,
+      "cor": null,
+      "seconds": 1.98
+    },
+    {
+      "grup1": null,
+      "grup2": "Came to us from Germany",
+      "cor": null,
+      "seconds": 1.57
+    },
+    {
+      "grup1": null,
+      "grup2": "He's here to win the Champions League",
+      "cor": null,
+      "seconds": 1.9
+    },
+    {
+      "grup1": "Ha-Ha-Ha-Haaland, hey",
+      "grup2": "Ha-Ha-Ha-Haaland, hey",
+      "cor": "Ha-Ha-Ha-Haaland, hey",
+      "seconds": 1.86
+    },
+    {
+      "grup1": null,
+      "grup2": "Haaland, Haaland",
+      "cor": null,
+      "seconds": 1.91
+    },
+    {
+      "grup1": null,
+      "grup2": "Yorkshire born, Norwegian lad",
+      "cor": null,
+      "seconds": 1.71
+    },
+    {
+      "grup1": null,
+      "grup2": "Roy Keane tried to kill his dad",
+      "cor": null,
+      "seconds": 1.83
+    },
+    {
+      "grup1": "Ha-Ha-Ha-Haaland, hey",
+      "grup2": "Ha-Ha-Ha-Haaland, hey",
+      "cor": "Ha-Ha-Ha-Haaland, hey",
+      "seconds": 4.91
+    },
+    {
+      "grup1": null,
+      "grup2": null,
+      "cor": null,
+      "seconds": 4.22
+    },
+    {
+      "grup1": "Haaland, Haaland",
+      "grup2": null,
+      "cor": null,
+      "seconds": 1.8
+    },
+    {
+      "grup1": null,
+      "grup2": "He's a blue, just like his dad",
+      "cor": null,
+      "seconds": 1.82
+    },
+    {
+      "grup1": null,
+      "grup2": "Now he's at the Etihad",
+      "cor": null,
+      "seconds": 1.73
+    },
+    {
+      "grup1": "Ha-Ha-Ha-Haaland, hey",
+      "grup2": "Ha-Ha-Ha-Haaland, hey",
+      "cor": "Ha-Ha-Ha-Haaland, hey",
+      "seconds": 1.86
+    },
+    {
+      "grup1": "Haaland, Haaland",
+      "grup2": null,
+      "cor": null,
+      "seconds": 1.81
+    },
+    {
+      "grup1": "Came to us from Germany",
+      "grup2": null,
+      "cor": null,
+      "seconds": 1.58
+    },
+    {
+      "grup1": null,
+      "grup2": "He's here to win the Champions League",
+      "cor": null,
+      "seconds": 2.07
+    },
+    {
+      "grup1": "Ha-Ha-Ha-Haaland, hey",
+      "grup2": "Ha-Ha-Ha-Haaland, hey",
+      "cor": "Ha-Ha-Ha-Haaland, hey",
+      "seconds": 1.69
+    },
+    {
+      "grup1": "Haaland, Haaland",
+      "grup2": null,
+      "cor": null,
+      "seconds": 1.82
+    },
+    {
+      "grup1": null,
+      "grup2": "Yorkshire born, Norwegian lad",
+      "cor": null,
+      "seconds": 1.93
+    },
+    {
+      "grup1": null,
+      "grup2": "Roy Keane tried to kill his dad",
+      "cor": null,
+      "seconds": 1.78
+    },
+    {
+      "grup1": "Ha-Ha-Ha-Haaland, hey, hey, hey, hey, hey",
+      "grup2": "Ha-Ha-Ha-Haaland, hey, hey, hey, hey, hey",
+      "cor": "Ha-Ha-Ha-Haaland, hey, hey, hey, hey, hey",
+      "seconds": 3.73
+    },
+    {
+      "grup1": "Hey, hey, hey, hey",
+      "grup2": "Hey, hey, hey, hey",
+      "cor": "Hey, hey, hey, hey",
+      "seconds": 6.99
+    },
+    {
+      "grup1": null,
+      "grup2": null,
+      "cor": null,
+      "seconds": 15.11
+    },
+    {
+      "grup1": "Haaland, Haaland, Haaland",
+      "grup2": null,
+      "cor": null,
+      "seconds": 6.45
+    },
+    {
+      "grup1": "Hey, Haaland, Haaland, Haaland",
+      "grup2": "Hey, Haaland, Haaland, Haaland",
+      "cor": "Hey, Haaland, Haaland, Haaland",
+      "seconds": 5.2
+    },
+    {
+      "grup1": null,
+      "grup2": null,
+      "cor": null,
+      "seconds": 2.03
+    },
+    {
+      "grup1": "Hey, hey, hey, hey, hey (hey, hey, hey, hey, hey, hey, hey)",
+      "grup2": "Hey, hey, hey, hey, hey (hey, hey, hey, hey, hey, hey, hey)",
+      "cor": "Hey, hey, hey, hey, hey (hey, hey, hey, hey, hey, hey, hey)",
+      "seconds": 7.64
+    },
+    {
+      "grup1": "Hey, Haaland, Haaland, Haaland",
+      "grup2": "Hey, Haaland, Haaland, Haaland",
+      "cor": "Hey, Haaland, Haaland, Haaland",
+      "seconds": 7.07
+    },
+    {
+      "grup1": "Hey, hey, hey, hey, hey, hey, hey, hey",
+      "grup2": "Hey, hey, hey, hey, hey, hey, hey, hey",
+      "cor": "Hey, hey, hey, hey, hey, hey, hey, hey",
+      "seconds": 6.5
+    },
+    {
+      "grup1": null,
+      "grup2": null,
+      "cor": null,
+      "seconds": 4.71
+    },
+    {
+      "grup1": "Haaland, Haaland",
+      "grup2": null,
+      "cor": null,
+      "seconds": 1.93
+    },
+    {
+      "grup1": null,
+      "grup2": "He's a blue, just like his dad",
+      "cor": null,
+      "seconds": 1.66
+    },
+    {
+      "grup1": null,
+      "grup2": "Now he's at the Etihad",
+      "cor": null,
+      "seconds": 1.83
+    },
+    {
+      "grup1": "Ha-Ha-Ha-Haaland, hey",
+      "grup2": "Ha-Ha-Ha-Haaland, hey",
+      "cor": "Ha-Ha-Ha-Haaland, hey",
+      "seconds": 1.85
+    },
+    {
+      "grup1": null,
+      "grup2": "Haaland, Haaland",
+      "cor": null,
+      "seconds": 1.79
+    },
+    {
+      "grup1": null,
+      "grup2": "Came to us from Germany",
+      "cor": null,
+      "seconds": 1.71
+    },
+    {
+      "grup1": null,
+      "grup2": "He's here to win the Champions League",
+      "cor": null,
+      "seconds": 2.02
+    },
+    {
+      "grup1": "Ha-Ha-Ha-Haaland, hey",
+      "grup2": "Ha-Ha-Ha-Haaland, hey",
+      "cor": "Ha-Ha-Ha-Haaland, hey",
+      "seconds": 1.8
+    },
+    {
+      "grup1": "Haaland, Haaland",
+      "grup2": null,
+      "cor": null,
+      "seconds": 1.76
+    },
+    {
+      "grup1": null,
+      "grup2": "Yorkshire born, Norwegian lad",
+      "cor": null,
+      "seconds": 1.84
+    },
+    {
+      "grup1": null,
+      "grup2": "Roy Keane tried to kill his dad",
+      "cor": null,
+      "seconds": 1.9
+    },
+    {
+      "grup1": "Ha-Ha-Ha-Haaland, hey",
+      "grup2": "Ha-Ha-Ha-Haaland, hey",
+      "cor": "Ha-Ha-Ha-Haaland, hey",
+      "seconds": 4.12
+    },
+    {
+      "grup1": null,
+      "grup2": null,
+      "cor": null,
+      "seconds": 4.98
+    },
+    {
+      "grup1": "Haaland, Haaland",
+      "grup2": null,
+      "cor": null,
+      "seconds": 1.75
+    },
+    {
+      "grup1": "He's a blue, just like his dad",
+      "grup2": null,
+      "cor": null,
+      "seconds": 1.8
+    },
+    {
+      "grup1": null,
+      "grup2": "Now he's at the Etihad",
+      "cor": null,
+      "seconds": 1.85
+    },
+    {
+      "grup1": "Ha-Ha-Ha-Haaland, hey",
+      "grup2": "Ha-Ha-Ha-Haaland, hey",
+      "cor": "Ha-Ha-Ha-Haaland, hey",
+      "seconds": 1.88
+    },
+    {
+      "grup1": "Haaland, Haaland",
+      "grup2": null,
+      "cor": null,
+      "seconds": 1.76
+    },
+    {
+      "grup1": null,
+      "grup2": "Came to us from Germany",
+      "cor": null,
+      "seconds": 1.65
+    },
+    {
+      "grup1": null,
+      "grup2": "He's here to win the Champions League",
+      "cor": null,
+      "seconds": 1.95
+    },
+    {
+      "grup1": "Ha-Ha-Ha-Haaland, hey",
+      "grup2": "Ha-Ha-Ha-Haaland, hey",
+      "cor": "Ha-Ha-Ha-Haaland, hey",
+      "seconds": 1.84
+    },
+    {
+      "grup1": null,
+      "grup2": "Haaland, Haaland",
+      "cor": null,
+      "seconds": 1.75
+    },
+    {
+      "grup1": null,
+      "grup2": "Yorkshire born, Norwegian lad",
+      "cor": null,
+      "seconds": 1.66
+    },
+    {
+      "grup1": null,
+      "grup2": "Roy Keane tried to kill his dad",
+      "cor": null,
+      "seconds": 1.86
+    },
+    {
+      "grup1": "Ha-Ha-Ha-Haaland, hey, hey, hey, hey, hey, hey, hey, hey",
+      "grup2": "Ha-Ha-Ha-Haaland, hey, hey, hey, hey, hey, hey, hey, hey",
+      "cor": "Ha-Ha-Ha-Haaland, hey, hey, hey, hey, hey, hey, hey, hey",
+      "seconds": 8.04
+    },
+    {
+      "grup1": null,
+      "grup2": null,
+      "cor": null,
+      "seconds": 7.2
+    }
+  ]
+};
+
+const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3, SAMPLE4, SAMPLE5, SAMPLE6, SAMPLE7, SAMPLE8, SAMPLE9, SAMPLE10, SAMPLE11, SAMPLE12, SAMPLE13, SAMPLE14, SAMPLE15, SAMPLE16, SAMPLE17, SAMPLE18, SAMPLE19, SAMPLE20, SAMPLE21, SAMPLE22, SAMPLE23, SAMPLE24];
 
 // Catalog: tagurile sunt neexclusive. O melodie poate fi, de exemplu,
 // simultan pop + colind + baladă + muzică românească.
@@ -6223,6 +7122,8 @@ const CATALOG_META = [
   {artist:"Village People",duration:227.71,icon:"🕺",source:"https://www.youtube.com/watch?v=wwQCD7Youiw",score:4.6,quality:"negativ curat",tags:["pop","international","petrecere"]},
   {artist:"Bloodhound Gang",duration:291.9,icon:"🔥",source:"https://www.youtube.com/watch?v=XaScSjmfW40",score:4.5,quality:"instrumental curat",tags:["rock","international","petrecere"],nsfw:true},
   {artist:"Baha Men",duration:214.11,icon:"🐶",source:"https://www.youtube.com/watch?v=lLW_NzoIsr8",score:4.6,quality:"negativ curat",tags:["pop","international","petrecere","anii-2000"]},
+  {artist:"Shakira & Burna Boy",duration:223.52,icon:"⚽",source:"https://www.youtube.com/watch?v=BYGM0INmDRI",score:4.7,quality:"karaoke oficial curat",tags:["pop","international","petrecere"]},
+  {artist:"CTID · suporteri Man City",duration:185.92,icon:"🏟️",source:"https://www.youtube.com/watch?v=yFfhzUCXuGo",score:4.3,quality:"karaoke curat, ghid de cor slab",tags:["pop","international","petrecere"]},
 ];
 const STORAGE_KEY = "karaoke-js-configs";
 let config = structuredClone(SAMPLE);
@@ -6390,6 +7291,8 @@ const AUDIO_FILES = {
   YMCA_AUDIO: "audio-ymca.js?v=49",
   ROOF_AUDIO: "audio-roof.js?v=49",
   DOGS_AUDIO: "audio-dogs.js?v=49",
+  DAI_DAI_AUDIO: "audio-dai-dai.js?v=50",
+  HAALAND_AUDIO: "audio-haaland.js?v=50",
 };
 const audioLoads = {};
 function loadAudioFile(key) {
