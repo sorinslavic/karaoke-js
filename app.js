@@ -62,6 +62,7 @@ const SAMPLE2 = {
   "name": "O, ce veste minunată",
   "prepSeconds": 14.05,
   "audio": "OCE_AUDIO",
+  "voiceAudio": "OCE_VOICE_AUDIO",
   "defaultLineSeconds": 6,
   "tracks": [
     {
@@ -585,6 +586,7 @@ const SAMPLE5 = {
   "prepSeconds": 0,
   "defaultLineSeconds": 2.92,
   "audio": "STEAUA_AUDIO",
+  "voiceAudio": "STEAUA_VOICE_AUDIO",
   "tracks": [
     {
       "id": "fete",
@@ -1469,6 +1471,7 @@ const SAMPLE9 = {
   "prepSeconds": 15,
   "defaultLineSeconds": 7.5,
   "audio": "IMPODOBESTE_AUDIO",
+  "voiceAudio": "IMPODOBESTE_VOICE_AUDIO",
   "tracks": [
     {
       "id": "fete",
@@ -1615,6 +1618,7 @@ const SAMPLE10 = {
   "prepSeconds": 3.5,
   "defaultLineSeconds": 2.83,
   "audio": "MANEA_AUDIO",
+  "voiceAudio": "MANEA_VOICE_AUDIO",
   "tracks": [
     {
       "id": "fete",
@@ -1871,6 +1875,7 @@ const SAMPLE11 = {
   "prepSeconds": 11.5,
   "defaultLineSeconds": 5.7,
   "audio": "SCULATI_AUDIO",
+  "voiceAudio": "SCULATI_VOICE_AUDIO",
   "tracks": [
     {
       "id": "fete",
@@ -2092,6 +2097,7 @@ const SAMPLE12 = {
   "prepSeconds": 15,
   "defaultLineSeconds": 3.5,
   "audio": "TREI_PASTORI_AUDIO",
+  "voiceAudio": "TREI_PASTORI_VOICE_AUDIO",
   "tracks": [
     {
       "id": "fete",
@@ -3491,6 +3497,7 @@ const SAMPLE16 = {
   "prepSeconds": 12.0,
   "defaultLineSeconds": 5.0,
   "audio": "COLINDAM_AUDIO",
+  "voiceAudio": "COLINDAM_VOICE_AUDIO",
   "tracks": [
     {
       "id": "fete",
@@ -3697,6 +3704,7 @@ const SAMPLE17 = {
   "prepSeconds": 30.7,
   "defaultLineSeconds": 2.58,
   "audio": "ANDRE_AUDIO",
+  "voiceAudio": "ANDRE_VOICE_AUDIO",
   "tracks": [
     {
       "id": "andreea-b",
@@ -7299,6 +7307,14 @@ const AUDIO_FILES = {
   HAALAND_AUDIO: "audio-haaland.js?v=50",
   DAI_DAI_VOICE_AUDIO: "audio-dai-dai-voice.js?v=51",
   HAALAND_VOICE_AUDIO: "audio-haaland-voice.js?v=51",
+  OCE_VOICE_AUDIO: "audio-o-ce-veste-voice.js?v=52",
+  STEAUA_VOICE_AUDIO: "audio-steaua-voice.js?v=52",
+  IMPODOBESTE_VOICE_AUDIO: "audio-impodobeste-voice.js?v=52",
+  SCULATI_VOICE_AUDIO: "audio-sculati-voice.js?v=52",
+  TREI_PASTORI_VOICE_AUDIO: "audio-trei-pastori-voice.js?v=52",
+  COLINDAM_VOICE_AUDIO: "audio-colindam-voice.js?v=52",
+  MANEA_VOICE_AUDIO: "audio-manea-voice.js?v=52",
+  ANDRE_VOICE_AUDIO: "audio-andre-voice.js?v=52",
 };
 const audioLoads = {};
 function loadAudioFile(key) {
