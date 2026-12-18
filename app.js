@@ -731,142 +731,142 @@ const SAMPLE5 = {
     {
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 4.04
+      "seconds": 5.9
     },
     {
       "fete": null,
       "baieti": "Steaua sus răsare",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": null,
       "baieti": "Ca o taină mare,",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": null,
       "baieti": "Steaua strălucește,",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": null,
       "baieti": "Și lumii vestește,",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "Că astăzi Curata,",
       "baieti": null,
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "Prea nevinovata,",
       "baieti": null,
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "Fecioara Maria,",
       "baieti": null,
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "Naște pe Mesia.",
       "baieti": null,
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "Magi cum zăriră,",
       "baieti": "Magi cum zăriră,",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "Steaua și porniră,",
       "baieti": "Steaua și porniră,",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "Mergând după rază,",
       "baieti": "Mergând după rază,",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "Pe Hristos să-L vază.",
       "baieti": "Pe Hristos să-L vază.",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": null,
       "baieti": "Și dacă porniră,",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": null,
       "baieti": "Îndată-L găsiră,",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": null,
       "baieti": "La Dânsul intrară,",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": null,
       "baieti": "Și se închinară.",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "Cu daruri gătite,",
       "baieti": null,
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "Lui Hristos menite,",
       "baieti": null,
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "Lui fiecare,",
       "baieti": null,
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "Bucurie mare.",
       "baieti": null,
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "Care bucurie",
       "baieti": "Care bucurie",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "Și aici să fie,",
       "baieti": "Și aici să fie,",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "De la tinerețe",
       "baieti": "De la tinerețe",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "Pân' la bătrânețe!",
       "baieti": "Pân' la bătrânețe!",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "De la tinerețe",
       "baieti": "De la tinerețe",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "Pân' la bătrânețe!",
       "baieti": "Pân' la bătrânețe!",
-      "seconds": 2.85
+      "seconds": 2.9
     },
     {
       "fete": "⏸ Final",
       "baieti": "⏸ Final",
-      "seconds": 9.4
+      "seconds": 6.24
     }
   ]
 };
@@ -1285,7 +1285,7 @@ const SAMPLE7 = {
 
 const SAMPLE8 = {
   "name": "Leru-i ler",
-  "prepSeconds": 3.2,
+  "prepSeconds": 5.8,
   "defaultLineSeconds": 6.5,
   "audio": "LERUI_LER_AUDIO",
   "tracks": [
@@ -1459,7 +1459,7 @@ const SAMPLE8 = {
     {
       "fete": "⏸ Final",
       "baieti": "⏸ Final",
-      "seconds": 8.51
+      "seconds": 5.91
     }
   ]
 };
@@ -2052,7 +2052,7 @@ const SAMPLE11 = {
     {
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 4.7
+      "seconds": 3
     },
     {
       "fete": "Împăratul cerului,",
@@ -2082,7 +2082,7 @@ const SAMPLE11 = {
     {
       "fete": "⏸ Final",
       "baieti": "⏸ Final",
-      "seconds": 5.52
+      "seconds": 7.22
     }
   ]
 };
@@ -2716,757 +2716,757 @@ const SAMPLE15 = {
     {
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 8.4
+      "seconds": 8.368
     },
     {
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 8.4
+      "seconds": 8.368
     },
     {
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 8.5
+      "seconds": 8.468
     },
     {
       "fete": null,
       "baieti": "Caddy mă numesc,",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "din sud-est, București",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "Vin s-atac primul loc în top,",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "să-mi iau banu'",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "E anu' 2000,",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "târfele să dea din fese",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "Băieții care știu",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "șampanie să verse",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "Cineva mă-ntreba",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "dacă-mi place viața mea",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "I-am răspuns că vine-a doua,",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "după mama",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "Fraierii se-agită",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "prea mult timp",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "Direct din cartier",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "m-am întors cu un hit",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "Umblu-ncet și sigur",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "ca un Cadillac",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "O rățușcă stă pe lac,",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "o împusc în cap",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "„Vino la mine, că vin la tine,",
       "baieti": "„Vino la mine, că vin la tine,",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "că e căldură mare",
       "baieti": "că e căldură mare",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Vino la soare, vino la mare,",
       "baieti": "Vino la soare, vino la mare,",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "să ți-o trag între picioare”",
       "baieti": "să ți-o trag între picioare”",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "Înțelegi? Astea le aud",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "zi de zi",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "Dar Caddy este aici",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "să te scape, dacă știi",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "E 2000, îți reamintesc,",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "dau pentru mileniul trei",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Vino mai în față",
       "baieti": "Vino mai în față",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "să producem niște lei",
       "baieti": "să producem niște lei",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Nu e nimic pe",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": null,
       "baieti": "lumea asta la fel",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "Ca viața pe",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": null,
       "baieti": "care-o am în cartier",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "Străzile mi-arată",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": null,
       "baieti": "tot ce trebuie să știu",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "Am 2000 de motive",
       "baieti": "Am 2000 de motive",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "ca să fiu cum vrea să fiu",
       "baieti": "ca să fiu cum vrea să fiu",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": null,
       "baieti": "Nu e nimic pe",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "lumea asta la fel",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": null,
       "baieti": "Ca viața pe",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "care-o am în cartier",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": null,
       "baieti": "Străzile mi-arată",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "tot ce trebuie să știu",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "Am 2000 de motive",
       "baieti": "Am 2000 de motive",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "ca să fiu cum vrea să fiu",
       "baieti": "ca să fiu cum vrea să fiu",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 0.4
+      "seconds": 0.398
     },
     {
       "fete": "Stai așa, pun",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "microfonu-n felul meu",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Dă, frate, tobele cumva",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "ca să zic și eu mai greu",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Același tempo, alt ritm",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "să-ți facă varză boxele",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Întotdeauna pentru",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "totdeauna este numele",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Runda a șaptea, știi și tu,",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "mâncătorii se țin de coaie",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Veteranii înțeleg mai bine",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "versul lui Tataee",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Băieții de miezul nopții",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "arestează microfonul",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Și târfele pe tocuri",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "dau întotdeauna tonul",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Știi că nimic nu e la fel",
       "baieti": "Știi că nimic nu e la fel",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "ca un joint prea plin",
       "baieti": "ca un joint prea plin",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Doar B.U.G. Mafia în fața ta",
       "baieti": "Doar B.U.G. Mafia în fața ta",
-      "seconds": 2.82
+      "seconds": 2.809
     },
     {
       "fete": "Țin să precizez",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "ce contează pentru mine",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Familia, tovarășii, fanii,",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "banii și cu anii",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Vreau tot sau nimic,",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "la fel ca fenta lui Dobrin",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Acum întrec adversarul",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "cu V8-ul și îi spun",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Fă niște poze cu Mafia,",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "poate așa",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "O să te fută femeia ta",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "cum face campioana mea",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Nu uita, când eu zic un-doi,",
       "baieti": "Nu uita, când eu zic un-doi,",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "băieții sar",
       "baieti": "băieții sar",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Și tu te-ntrebi de ce ai doar hârtii",
       "baieti": "Și tu te-ntrebi de ce ai doar hârtii",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "cu trei de zero-n buzunar",
       "baieti": "cu trei de zero-n buzunar",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "Nu e nimic pe",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "lumea asta la fel",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": null,
       "baieti": "Ca viața pe",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "care-o am în cartier",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": null,
       "baieti": "Străzile mi-arată",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "tot ce trebuie să știu",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "Am 2000 de motive",
       "baieti": "Am 2000 de motive",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "ca să fiu cum vrea să fiu",
       "baieti": "ca să fiu cum vrea să fiu",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "Nu e nimic pe",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": null,
       "baieti": "lumea asta la fel",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "Ca viața pe",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": null,
       "baieti": "care-o am în cartier",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "Străzile mi-arată",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": null,
       "baieti": "tot ce trebuie să știu",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "Am 2000 de motive",
       "baieti": "Am 2000 de motive",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "ca să fiu cum vrea să fiu",
       "baieti": "ca să fiu cum vrea să fiu",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 5.85
+      "seconds": 5.828
     },
     {
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 5.85
+      "seconds": 5.828
     },
     {
       "fete": null,
       "baieti": "Fac versuri, nu doar rime,",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "să-ți intre-n cap bine",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Întâmplările noastre",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "în cuvinte pentru tine",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "E anu' 2000,",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "cartieru' meu e tot aici",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Poți să intri,",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "dar ai grijă ce zici",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "Foarte important de știut:",
-      "seconds": 2.82
+      "seconds": 2.809
     },
     {
       "fete": "Nimeni nu te-ascultă",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "dacă n-ai nimic de spus",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Mai important e că:",
       "baieti": "Mai important e că:",
-      "seconds": 2.82
+      "seconds": 2.809
     },
     {
       "fete": "În 2000 s-a întors Mafia",
       "baieti": "În 2000 s-a întors Mafia",
-      "seconds": 2.82
+      "seconds": 2.809
     },
     {
       "fete": null,
       "baieti": "Microfonul se îmbibă de talent,",
-      "seconds": 2.82
+      "seconds": 2.809
     },
     {
       "fete": "T.H.C., TBC",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "și supradoză sentiment",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "Nu trebuie să ceri,",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "îți dau exact ce vrei",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Eu, Tataee, Caddy,",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "toți băieții mei",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "Mulțumesc Dumnezeului meu,",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "care-o fi",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Și mulțumesc Dumnezeului meu,",
       "baieti": null,
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "Eazy-E",
       "baieti": null,
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": null,
       "baieti": "Am început să pun pe foaie",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": null,
       "baieti": "tot ce simt, tot ce fac",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "România a-nceput",
       "baieti": "România a-nceput",
-      "seconds": 1.26
+      "seconds": 1.255
     },
     {
       "fete": "să dea din cap pe hip-hop",
       "baieti": "să dea din cap pe hip-hop",
-      "seconds": 1.56
+      "seconds": 1.554
     },
     {
       "fete": "Nu e nimic pe",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": null,
       "baieti": "lumea asta la fel",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "Ca viața pe",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": null,
       "baieti": "care-o am în cartier",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "Străzile mi-arată",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": null,
       "baieti": "tot ce trebuie să știu",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "Am 2000 de motive",
       "baieti": "Am 2000 de motive",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "ca să fiu cum vrea să fiu",
       "baieti": "ca să fiu cum vrea să fiu",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": null,
       "baieti": "Nu e nimic pe",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "lumea asta la fel",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": null,
       "baieti": "Ca viața pe",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "care-o am în cartier",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": null,
       "baieti": "Străzile mi-arată",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "tot ce trebuie să știu",
       "baieti": null,
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "Am 2000 de motive",
       "baieti": "Am 2000 de motive",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "ca să fiu cum vrea să fiu",
       "baieti": "ca să fiu cum vrea să fiu",
-      "seconds": 1.41
+      "seconds": 1.405
     },
     {
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 10
+      "seconds": 9.962
     },
     {
       "fete": "⏸ Pauză",
       "baieti": "⏸ Pauză",
-      "seconds": 10
+      "seconds": 9.962
     },
     {
       "fete": "⏸ Pauză",
@@ -3481,7 +3481,7 @@ const SAMPLE15 = {
     {
       "fete": "⏸ Final",
       "baieti": "⏸ Final",
-      "seconds": 6.081
+      "seconds": 7.081
     }
   ]
 };
@@ -3552,12 +3552,12 @@ const SAMPLE16 = {
     {
       "fete": "Pe la uși, pe la ferești",
       "baieti": "Pe la uși, pe la ferești",
-      "seconds": 4.7
+      "seconds": 3.58
     },
     {
       "fete": "Colindăm, colindăm iarna",
       "baieti": "Colindăm, colindăm iarna",
-      "seconds": 3.85
+      "seconds": 4.97
     },
     {
       "fete": "Cu colinde românești",
@@ -3582,12 +3582,12 @@ const SAMPLE16 = {
     {
       "fete": "În sara de Crăciun",
       "baieti": null,
-      "seconds": 5.85
+      "seconds": 4.85
     },
     {
       "fete": "Colindăm, colindăm iarna",
       "baieti": "Colindăm, colindăm iarna",
-      "seconds": 3.6
+      "seconds": 4.6
     },
     {
       "fete": "Pe la uși, pe la ferești",
@@ -3677,12 +3677,12 @@ const SAMPLE16 = {
     {
       "fete": "Colindăm, colindăm",
       "baieti": "Colindăm, colindăm",
-      "seconds": 4.1
+      "seconds": 2.94
     },
     {
       "fete": "Colindăm, colindăm",
       "baieti": "Colindăm, colindăm",
-      "seconds": 4.6
+      "seconds": 5.76
     },
     {
       "fete": "⏸ Final",
@@ -4887,7 +4887,1301 @@ const SAMPLE19 = {
   ]
 };
 
-const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3, SAMPLE4, SAMPLE5, SAMPLE6, SAMPLE7, SAMPLE8, SAMPLE9, SAMPLE10, SAMPLE11, SAMPLE12, SAMPLE13, SAMPLE14, SAMPLE15, SAMPLE16, SAMPLE17, SAMPLE18, SAMPLE19];
+
+const SAMPLE20 = {
+  "name": "Y.M.C.A.",
+  "prepSeconds": 19.3,
+  "defaultLineSeconds": 3.8,
+  "audio": "YMCA_AUDIO",
+  "tracks": [
+    {
+      "id": "grup1",
+      "name": "GRUP 1",
+      "color": "#50afff"
+    },
+    {
+      "id": "grup2",
+      "name": "GRUP 2",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "cor",
+      "name": "COR",
+      "color": "#ffc857"
+    }
+  ],
+  "rows": [
+    {
+      "grup1": "Young man, there's no need to feel down",
+      "grup2": null,
+      "cor": null,
+      "seconds": 3.29
+    },
+    {
+      "grup1": null,
+      "grup2": "I said, young man, pick yourself off the ground",
+      "cor": null,
+      "seconds": 3.63
+    },
+    {
+      "grup1": "I said, young man, 'cause you're in a new town",
+      "grup2": null,
+      "cor": null,
+      "seconds": 3.76
+    },
+    {
+      "grup1": null,
+      "grup2": "There's no need to be unhappy",
+      "cor": null,
+      "seconds": 4.13
+    },
+    {
+      "grup1": "Young man, there's a place you can go",
+      "grup2": null,
+      "cor": null,
+      "seconds": 3.42
+    },
+    {
+      "grup1": null,
+      "grup2": "I said, young man, when you're short on your dough",
+      "cor": null,
+      "seconds": 3.83
+    },
+    {
+      "grup1": "You can stay there and I'm sure you will find",
+      "grup2": null,
+      "cor": null,
+      "seconds": 3.8
+    },
+    {
+      "grup1": null,
+      "grup2": "Many ways to have a good time",
+      "cor": null,
+      "seconds": 6.55
+    },
+    {
+      "grup1": "It's fun to stay at the Y.M.C.A.",
+      "grup2": "It's fun to stay at the Y.M.C.A.",
+      "cor": "It's fun to stay at the Y.M.C.A.",
+      "seconds": 3.79
+    },
+    {
+      "grup1": "It's fun to stay at the Y.M.C.A.",
+      "grup2": "It's fun to stay at the Y.M.C.A.",
+      "cor": "It's fun to stay at the Y.M.C.A.",
+      "seconds": 4.8
+    },
+    {
+      "grup1": "They have everything for young men to enjoy",
+      "grup2": "They have everything for young men to enjoy",
+      "cor": "They have everything for young men to enjoy",
+      "seconds": 3.88
+    },
+    {
+      "grup1": "You can hang out with all the boys",
+      "grup2": "You can hang out with all the boys",
+      "cor": "You can hang out with all the boys",
+      "seconds": 2.63
+    },
+    {
+      "grup1": "It's fun to stay at the Y.M.C.A.",
+      "grup2": "It's fun to stay at the Y.M.C.A.",
+      "cor": "It's fun to stay at the Y.M.C.A.",
+      "seconds": 3.79
+    },
+    {
+      "grup1": "It's fun to stay at the Y.M.C.A.",
+      "grup2": "It's fun to stay at the Y.M.C.A.",
+      "cor": "It's fun to stay at the Y.M.C.A.",
+      "seconds": 4.84
+    },
+    {
+      "grup1": "You can get yourself clean, you can have a good meal",
+      "grup2": "You can get yourself clean, you can have a good meal",
+      "cor": "You can get yourself clean, you can have a good meal",
+      "seconds": 3.79
+    },
+    {
+      "grup1": "You can do whatever you feel",
+      "grup2": "You can do whatever you feel",
+      "cor": "You can do whatever you feel",
+      "seconds": 4.22
+    },
+    {
+      "grup1": "Young man, are you listening to me?",
+      "grup2": null,
+      "cor": null,
+      "seconds": 3.17
+    },
+    {
+      "grup1": null,
+      "grup2": "I said, young man, what do you wanna be?",
+      "cor": null,
+      "seconds": 3.54
+    },
+    {
+      "grup1": "I said, young man, you can make real your dreams",
+      "grup2": null,
+      "cor": null,
+      "seconds": 4.01
+    },
+    {
+      "grup1": null,
+      "grup2": "But you've got to know this one thing",
+      "cor": null,
+      "seconds": 4.42
+    },
+    {
+      "grup1": "No man does it all by himself",
+      "grup2": null,
+      "cor": null,
+      "seconds": 3.13
+    },
+    {
+      "grup1": null,
+      "grup2": "I said, young man, put your pride on the shelf",
+      "cor": null,
+      "seconds": 3.92
+    },
+    {
+      "grup1": "And just go there, to the Y.M.C.A.",
+      "grup2": null,
+      "cor": null,
+      "seconds": 3.71
+    },
+    {
+      "grup1": null,
+      "grup2": "I'm sure they can help you today",
+      "cor": null,
+      "seconds": 6.63
+    },
+    {
+      "grup1": "It's fun to stay at the Y.M.C.A.",
+      "grup2": "It's fun to stay at the Y.M.C.A.",
+      "cor": "It's fun to stay at the Y.M.C.A.",
+      "seconds": 3.8
+    },
+    {
+      "grup1": "It's fun to stay at the Y.M.C.A.",
+      "grup2": "It's fun to stay at the Y.M.C.A.",
+      "cor": "It's fun to stay at the Y.M.C.A.",
+      "seconds": 4.79
+    },
+    {
+      "grup1": "They have everything for young men to enjoy",
+      "grup2": "They have everything for young men to enjoy",
+      "cor": "They have everything for young men to enjoy",
+      "seconds": 3.88
+    },
+    {
+      "grup1": "You can hang out with all the boys",
+      "grup2": "You can hang out with all the boys",
+      "cor": "You can hang out with all the boys",
+      "seconds": 2.63
+    },
+    {
+      "grup1": "It's fun to stay at the Y.M.C.A.",
+      "grup2": "It's fun to stay at the Y.M.C.A.",
+      "cor": "It's fun to stay at the Y.M.C.A.",
+      "seconds": 3.79
+    },
+    {
+      "grup1": "It's fun to stay at the Y.M.C.A.",
+      "grup2": "It's fun to stay at the Y.M.C.A.",
+      "cor": "It's fun to stay at the Y.M.C.A.",
+      "seconds": 4.84
+    },
+    {
+      "grup1": "You can get yourself clean, you can have a good meal",
+      "grup2": "You can get yourself clean, you can have a good meal",
+      "cor": "You can get yourself clean, you can have a good meal",
+      "seconds": 3.8
+    },
+    {
+      "grup1": "You can do whatever you feel",
+      "grup2": "You can do whatever you feel",
+      "cor": "You can do whatever you feel",
+      "seconds": 4.29
+    },
+    {
+      "grup1": "Young man, I was once in your shoes",
+      "grup2": null,
+      "cor": null,
+      "seconds": 3.13
+    },
+    {
+      "grup1": null,
+      "grup2": "I said, I was down and out with the blues",
+      "cor": null,
+      "seconds": 3.71
+    },
+    {
+      "grup1": "I felt no man cared if I were alive",
+      "grup2": null,
+      "cor": null,
+      "seconds": 3.88
+    },
+    {
+      "grup1": null,
+      "grup2": "I felt the whole world was so jive",
+      "cor": null,
+      "seconds": 4.42
+    },
+    {
+      "grup1": "That's when someone came up to me",
+      "grup2": null,
+      "cor": null,
+      "seconds": 3.13
+    },
+    {
+      "grup1": null,
+      "grup2": "And said, young man, take a walk up the street",
+      "cor": null,
+      "seconds": 3.8
+    },
+    {
+      "grup1": "There's a place there called the Y.M.C.A.",
+      "grup2": null,
+      "cor": null,
+      "seconds": 3.58
+    },
+    {
+      "grup1": null,
+      "grup2": "They can start you back on your way",
+      "cor": null,
+      "seconds": 6.8
+    },
+    {
+      "grup1": "It's fun to stay at the Y.M.C.A.",
+      "grup2": "It's fun to stay at the Y.M.C.A.",
+      "cor": "It's fun to stay at the Y.M.C.A.",
+      "seconds": 3.8
+    },
+    {
+      "grup1": "It's fun to stay at the Y.M.C.A.",
+      "grup2": "It's fun to stay at the Y.M.C.A.",
+      "cor": "It's fun to stay at the Y.M.C.A.",
+      "seconds": 4.79
+    },
+    {
+      "grup1": "They have everything for young men to enjoy",
+      "grup2": "They have everything for young men to enjoy",
+      "cor": "They have everything for young men to enjoy",
+      "seconds": 3.88
+    },
+    {
+      "grup1": "You can hang out with all the boys",
+      "grup2": "You can hang out with all the boys",
+      "cor": "You can hang out with all the boys",
+      "seconds": 4.26
+    },
+    {
+      "grup1": "Y.M.C.A.!",
+      "grup2": "Y.M.C.A.!",
+      "cor": "Y.M.C.A.!",
+      "seconds": 2.21
+    },
+    {
+      "grup1": "It's fun to stay at the Y.M.C.A.",
+      "grup2": "It's fun to stay at the Y.M.C.A.",
+      "cor": "It's fun to stay at the Y.M.C.A.",
+      "seconds": 5.25
+    },
+    {
+      "grup1": "Young man, young man, there's no need to feel down",
+      "grup2": null,
+      "cor": null,
+      "seconds": 3.8
+    },
+    {
+      "grup1": null,
+      "grup2": "Young man, young man, get yourself off the ground",
+      "cor": null,
+      "seconds": 3.46
+    },
+    {
+      "grup1": "Y.M.C.A.!",
+      "grup2": "Y.M.C.A.!",
+      "cor": "Y.M.C.A.!",
+      "seconds": 3.87
+    },
+    {
+      "grup1": "It's fun to stay at the Y.M.C.A.",
+      "grup2": "It's fun to stay at the Y.M.C.A.",
+      "cor": "It's fun to stay at the Y.M.C.A.",
+      "seconds": 12.14
+    }
+  ]
+};
+
+const SAMPLE21 = {
+  "name": "The Roof Is on Fire",
+  "prepSeconds": 8.72,
+  "defaultLineSeconds": 4.9,
+  "audio": "ROOF_AUDIO",
+  "tracks": [
+    {
+      "id": "solo",
+      "name": "SOLO",
+      "color": "#50afff"
+    },
+    {
+      "id": "cor",
+      "name": "COR",
+      "color": "#ffc857"
+    }
+  ],
+  "rows": [
+    {
+      "solo": "The roof, the roof, the roof is on fire",
+      "cor": "The roof, the roof, the roof is on fire",
+      "seconds": 5
+    },
+    {
+      "solo": "The roof, the roof, the roof is on fire",
+      "cor": "The roof, the roof, the roof is on fire",
+      "seconds": 5.21
+    },
+    {
+      "solo": "The roof, the roof, the roof is on fire",
+      "cor": "The roof, the roof, the roof is on fire",
+      "seconds": 5.55
+    },
+    {
+      "solo": "We don't need no water, let the motherfucker burn",
+      "cor": "We don't need no water, let the motherfucker burn",
+      "seconds": 4.75
+    },
+    {
+      "solo": "Burn motherfucker, burn",
+      "cor": "Burn motherfucker, burn",
+      "seconds": 4.95
+    },
+    {
+      "solo": null,
+      "cor": null,
+      "seconds": 17.72
+    },
+    {
+      "solo": "Hello, my name is Jimmy Pop and I'm a dumb white guy",
+      "cor": null,
+      "seconds": 4.62
+    },
+    {
+      "solo": "I'm not old or new, but middle school, fifth grade, like junior high",
+      "cor": null,
+      "seconds": 5.01
+    },
+    {
+      "solo": "I don't know mofo, if y'all peeps be buggin' givin' props to my hoe 'cause she fly",
+      "cor": null,
+      "seconds": 4.25
+    },
+    {
+      "solo": "But I can take the heat 'cause I'm the other white meat known as \"Kid funky fried\"",
+      "cor": null,
+      "seconds": 4.99
+    },
+    {
+      "solo": "Yea, I'm hung like planet Pluto, hard to see with the naked eye",
+      "cor": null,
+      "seconds": 4.79
+    },
+    {
+      "solo": "But if I crashed into Uranus, I would stick it where the sun don't shine",
+      "cor": null,
+      "seconds": 5.83
+    },
+    {
+      "solo": "'Cause I'm kind of like Han Solo, always stroking my own wookie",
+      "cor": null,
+      "seconds": 4.94
+    },
+    {
+      "solo": "I'm the root of all that's evil, yea, but you can call me Cookie",
+      "cor": null,
+      "seconds": 4.84
+    },
+    {
+      "solo": "The roof, the roof, the roof is on fire",
+      "cor": "The roof, the roof, the roof is on fire",
+      "seconds": 4.49
+    },
+    {
+      "solo": "The roof, the roof, the roof is on fire",
+      "cor": "The roof, the roof, the roof is on fire",
+      "seconds": 5.59
+    },
+    {
+      "solo": "The roof, the roof, the roof is on fire",
+      "cor": "The roof, the roof, the roof is on fire",
+      "seconds": 4.98
+    },
+    {
+      "solo": "We don't need no water, let the motherfucker burn",
+      "cor": "We don't need no water, let the motherfucker burn",
+      "seconds": 5.22
+    },
+    {
+      "solo": "Burn motherfucker, burn",
+      "cor": "Burn motherfucker, burn",
+      "seconds": 4.31
+    },
+    {
+      "solo": null,
+      "cor": null,
+      "seconds": 15.48
+    },
+    {
+      "solo": "Yo, yo",
+      "cor": null,
+      "seconds": 2.06
+    },
+    {
+      "solo": "This hardcore ghetto gangster image takes a lot of practice",
+      "cor": null,
+      "seconds": 4.76
+    },
+    {
+      "solo": "I'm not black like Barry White, no I am white like Frank Black is",
+      "cor": null,
+      "seconds": 5.01
+    },
+    {
+      "solo": "So if man is five and the devil is six than that must make me seven",
+      "cor": null,
+      "seconds": 5.74
+    },
+    {
+      "solo": "This honkey's gone to heaven",
+      "cor": null,
+      "seconds": 3.97
+    },
+    {
+      "solo": "But if I go to Hell, well then I hope I burn well",
+      "cor": null,
+      "seconds": 4.57
+    },
+    {
+      "solo": "I'll spend my days with J.F.K., Marvin Gaye, Martha Raye and Lawrence Welk",
+      "cor": null,
+      "seconds": 4.97
+    },
+    {
+      "solo": "And Kurt Cobain, Kojak, Mark Twain and Jimi Hendrix's poltergeist",
+      "cor": null,
+      "seconds": 5.31
+    },
+    {
+      "solo": "And Webster yea Emmanuel Lewis 'cause he's the Antichrist",
+      "cor": null,
+      "seconds": 5.38
+    },
+    {
+      "solo": "The roof, the roof, the roof is on fire",
+      "cor": "The roof, the roof, the roof is on fire",
+      "seconds": 4.76
+    },
+    {
+      "solo": "The roof, the roof, the roof is on fire",
+      "cor": "The roof, the roof, the roof is on fire",
+      "seconds": 4.82
+    },
+    {
+      "solo": "The roof, the roof, the roof is on fire",
+      "cor": "The roof, the roof, the roof is on fire",
+      "seconds": 5.3
+    },
+    {
+      "solo": "We don't need no water, let the motherfucker burn",
+      "cor": "We don't need no water, let the motherfucker burn",
+      "seconds": 4.2
+    },
+    {
+      "solo": "Burn motherfucker, burn",
+      "cor": "Burn motherfucker, burn",
+      "seconds": 5.42
+    },
+    {
+      "solo": null,
+      "cor": null,
+      "seconds": 16.21
+    },
+    {
+      "solo": "Everybody here we go",
+      "cor": null,
+      "seconds": 1.11
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.06
+    },
+    {
+      "solo": "C'mon party people",
+      "cor": null,
+      "seconds": 1.16
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.29
+    },
+    {
+      "solo": "Throw your hands in the air",
+      "cor": null,
+      "seconds": 1.07
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.69
+    },
+    {
+      "solo": "C'mon party people",
+      "cor": null,
+      "seconds": 1.62
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.07
+    },
+    {
+      "solo": "Wave 'em like you don't care",
+      "cor": null,
+      "seconds": 0.56
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.67
+    },
+    {
+      "solo": "C'mon party people",
+      "cor": null,
+      "seconds": 1.19
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.11
+    },
+    {
+      "solo": "Everybody say ho",
+      "cor": null,
+      "seconds": 1.77
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.28
+    },
+    {
+      "solo": "C'mon party people",
+      "cor": null,
+      "seconds": 1.48
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 0.99
+    },
+    {
+      "solo": "Everybody here we go",
+      "cor": null,
+      "seconds": 1.37
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.34
+    },
+    {
+      "solo": "C'mon party people",
+      "cor": null,
+      "seconds": 1.25
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.08
+    },
+    {
+      "solo": "Throw your hands in the air",
+      "cor": null,
+      "seconds": 1.48
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.02
+    },
+    {
+      "solo": "C'mon party people",
+      "cor": null,
+      "seconds": 1.26
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.24
+    },
+    {
+      "solo": "Wave 'em like you don't care",
+      "cor": null,
+      "seconds": 1.44
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.03
+    },
+    {
+      "solo": "C'mon party people",
+      "cor": null,
+      "seconds": 1.11
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.25
+    },
+    {
+      "solo": "Everybody say ho",
+      "cor": null,
+      "seconds": 1.44
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1
+    },
+    {
+      "solo": "C'mon party people",
+      "cor": null,
+      "seconds": 1.48
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.05
+    },
+    {
+      "solo": "Everybody here we go",
+      "cor": null,
+      "seconds": 1.46
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 0.76
+    },
+    {
+      "solo": "C'mon party people",
+      "cor": null,
+      "seconds": 1.02
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.22
+    },
+    {
+      "solo": "Throw your hands in the air",
+      "cor": null,
+      "seconds": 1.34
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.08
+    },
+    {
+      "solo": "C'mon party people",
+      "cor": null,
+      "seconds": 1.37
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1
+    },
+    {
+      "solo": "Wave 'em like you don't care",
+      "cor": null,
+      "seconds": 1.25
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.38
+    },
+    {
+      "solo": "C'mon party people",
+      "cor": null,
+      "seconds": 1.19
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 0.82
+    },
+    {
+      "solo": "Everybody say ho",
+      "cor": null,
+      "seconds": 1.65
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.09
+    },
+    {
+      "solo": "C'mon party people",
+      "cor": null,
+      "seconds": 1.3
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.13
+    },
+    {
+      "solo": "Everybody here we go",
+      "cor": null,
+      "seconds": 1.43
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.76
+    },
+    {
+      "solo": "C'mon party people",
+      "cor": null,
+      "seconds": 0.79
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.01
+    },
+    {
+      "solo": "Throw your hands in the air",
+      "cor": null,
+      "seconds": 1.18
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.47
+    },
+    {
+      "solo": "C'mon party people",
+      "cor": null,
+      "seconds": 1.85
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 0.81
+    },
+    {
+      "solo": "Wave 'em like you don't care",
+      "cor": null,
+      "seconds": 0.79
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.45
+    },
+    {
+      "solo": "C'mon party people",
+      "cor": null,
+      "seconds": 1.18
+    },
+    {
+      "solo": null,
+      "cor": "(Ooo, ooo)",
+      "seconds": 1.44
+    },
+    {
+      "solo": null,
+      "cor": null,
+      "seconds": 4
+    }
+  ]
+};
+
+const SAMPLE22 = {
+  "name": "Who Let the Dogs Out",
+  "prepSeconds": 11.03,
+  "defaultLineSeconds": 1.85,
+  "audio": "DOGS_AUDIO",
+  "tracks": [
+    {
+      "id": "solo",
+      "name": "SOLO",
+      "color": "#50afff"
+    },
+    {
+      "id": "cor",
+      "name": "COR 🐶",
+      "color": "#ffc857"
+    }
+  ],
+  "rows": [
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.76
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.84
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.84
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 2.03
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.61
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.85
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 3.84
+    },
+    {
+      "solo": "Well the party was nice, the party was pumping (hey, yippie-yi-yo)",
+      "cor": null,
+      "seconds": 4.11
+    },
+    {
+      "solo": "And everybody having a ball (hah, ho, yippie-yi-yo)",
+      "cor": null,
+      "seconds": 3.57
+    },
+    {
+      "solo": "Until the fellas started name-calling (yippie-yi-yo)",
+      "cor": null,
+      "seconds": 3.95
+    },
+    {
+      "solo": "And the girls respond to the call, I heard a woman shout out",
+      "cor": null,
+      "seconds": 3.16
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.85
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.73
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.92
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 2.14
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.57
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.68
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 2
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.85
+    },
+    {
+      "solo": "Last year in the dance you had a ball",
+      "cor": null,
+      "seconds": 1.67
+    },
+    {
+      "solo": "Called me mealybug and sketel",
+      "cor": null,
+      "seconds": 2.1
+    },
+    {
+      "solo": "Get back gruffy, back scruffy",
+      "cor": null,
+      "seconds": 1.92
+    },
+    {
+      "solo": "Get back, you flea-infested mongrel!",
+      "cor": null,
+      "seconds": 5.55
+    },
+    {
+      "solo": "Gonna tell myself, \"Hey man no get angry\" (hey, yippie, yi, yo)",
+      "cor": null,
+      "seconds": 3.99
+    },
+    {
+      "solo": "To any girls calling them canine, hey! (yippie, yi, yo)",
+      "cor": null,
+      "seconds": 3.5
+    },
+    {
+      "solo": "But they tell me, \"Hey Man, It's part of the Party!\" (yippie yi, yo)",
+      "cor": null,
+      "seconds": 3.93
+    },
+    {
+      "solo": "You put a woman in front and her man behind (yippie, yi, yo), I heard a woman shout out",
+      "cor": null,
+      "seconds": 3.52
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.56
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.9
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.91
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.88
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.66
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.85
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 3.21
+    },
+    {
+      "solo": "Say, a doggy is nutting if he don't have a bone!",
+      "cor": null,
+      "seconds": 4.3
+    },
+    {
+      "solo": null,
+      "cor": "(Oh, doggy hold ya' bone, oh doggy hold it)",
+      "seconds": 3.55
+    },
+    {
+      "solo": "A doggy is nutting if he don't have a bone!",
+      "cor": null,
+      "seconds": 3.97
+    },
+    {
+      "solo": null,
+      "cor": "(Oh, doggy hold ya' bone, oh doggy hold it)",
+      "seconds": 5.14
+    },
+    {
+      "solo": null,
+      "cor": null,
+      "seconds": 2.5
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.85
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.75
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.78
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.91
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.6
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.82
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 2.03
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.84
+    },
+    {
+      "solo": "Last year in the dance you had a ball",
+      "cor": null,
+      "seconds": 1.69
+    },
+    {
+      "solo": "Called me mealybug and sketel",
+      "cor": null,
+      "seconds": 2
+    },
+    {
+      "solo": "Get back gruffy, back scruffy",
+      "cor": null,
+      "seconds": 1.75
+    },
+    {
+      "solo": "Get back you flea-infested mongrel!",
+      "cor": null,
+      "seconds": 3.43
+    },
+    {
+      "solo": "Well, if I am a dog, the party is on",
+      "cor": null,
+      "seconds": 2.18
+    },
+    {
+      "solo": "I gotta get my groove cause my mind done gone",
+      "cor": null,
+      "seconds": 1.65
+    },
+    {
+      "solo": "Do you see the rays coming from my eye",
+      "cor": null,
+      "seconds": 1.54
+    },
+    {
+      "solo": "Walking through the place",
+      "cor": null,
+      "seconds": 0.64
+    },
+    {
+      "solo": "That Diji man is breakin' it down?",
+      "cor": null,
+      "seconds": 1.54
+    },
+    {
+      "solo": "Me and my white short shorts",
+      "cor": null,
+      "seconds": 1.04
+    },
+    {
+      "solo": "And I can't see color, any color will do",
+      "cor": null,
+      "seconds": 1.66
+    },
+    {
+      "solo": "I'll stick on you, that's why they call me Pitbull",
+      "cor": null,
+      "seconds": 1.96
+    },
+    {
+      "solo": "Cause I'm the man of the land",
+      "cor": null,
+      "seconds": 0.11
+    },
+    {
+      "solo": "When they see me, they say Woo!",
+      "cor": null,
+      "seconds": 2.95
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.97
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.79
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.82
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 2.12
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.59
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.82
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.87
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 2.07
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.66
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.71
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 2.02
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 2.05
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.71
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.93
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.66
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 2.04
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.48
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.85
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.74
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 2.42
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.59
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 2.01
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.78
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 2.03
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.54
+    },
+    {
+      "solo": null,
+      "cor": "(Woof, woof, woof, woof)",
+      "seconds": 1.62
+    },
+    {
+      "solo": "Who let the dogs out?",
+      "cor": "Who let the dogs out?",
+      "seconds": 1.57
+    },
+    {
+      "solo": null,
+      "cor": null,
+      "seconds": 10.99
+    }
+  ]
+};
+
+const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3, SAMPLE4, SAMPLE5, SAMPLE6, SAMPLE7, SAMPLE8, SAMPLE9, SAMPLE10, SAMPLE11, SAMPLE12, SAMPLE13, SAMPLE14, SAMPLE15, SAMPLE16, SAMPLE17, SAMPLE18, SAMPLE19, SAMPLE20, SAMPLE21, SAMPLE22];
 
 // Catalog: tagurile sunt neexclusive. O melodie poate fi, de exemplu,
 // simultan pop + colind + baladă + muzică românească.
@@ -4907,25 +6201,28 @@ const TAG_DEFS = [
   { id: "folk", label: "Folk" },
 ];
 const CATALOG_META = [
-  { artist: "Colind tradițional românesc", duration: 69.6, icon: "⭐", tags: ["colinde", "romaneasca", "traditional"] },
-  { artist: "Colind tradițional românesc", duration: 195.06, icon: "✨", source: "https://www.youtube.com/watch?v=HN5rPAxE0nY", tags: ["colinde", "romaneasca", "traditional", "balade"] },
-  { artist: "Colind tradițional românesc", duration: 76.93, icon: "🔔", source: "https://www.youtube.com/watch?v=RBpuRFZXnQ0", tags: ["colinde", "romaneasca", "traditional"] },
-  { artist: "Colind internațional", duration: 98.20, icon: "🛷", source: "https://www.youtube.com/watch?v=I0wt0SCc47c", tags: ["colinde", "pop", "international", "petrecere"] },
-  { artist: "Colind tradițional românesc", duration: 161.64, icon: "🌟", source: "https://www.youtube.com/watch?v=GITHbkqIxhs", tags: ["colinde", "romaneasca", "traditional", "balade"] },
-  { artist: "Wham!", duration: 278.45, icon: "💔", source: "https://www.youtube.com/watch?v=JRNs1yGfbsU", tags: ["pop", "colinde", "international", "balade"] },
-  { artist: "Colind tradițional românesc", duration: 146.05, icon: "🚪", source: "https://www.youtube.com/watch?v=qoPusSJuBMA", tags: ["colinde", "romaneasca", "traditional"] },
-  { artist: "Colind tradițional românesc", duration: 213.21, icon: "🌿", source: "https://www.youtube.com/watch?v=NozSVu3ae_I", tags: ["colinde", "romaneasca", "traditional", "folk"] },
-  { artist: "Fuego", duration: 198.95, icon: "🎄", source: "https://www.youtube.com/watch?v=OQ4adis20SM", tags: ["colinde", "romaneasca", "pop", "balade"] },
-  { artist: "Toni de la Brașov", duration: 173.57, icon: "🎅", source: "https://www.youtube.com/watch?v=kre7sv5XKbQ", tags: ["colinde", "romaneasca", "petrecere", "manele"] },
-  { artist: "Ștefan Hrușcă", duration: 233.52, icon: "🏠", source: "https://www.youtube.com/watch?v=nGh2l2l4I9s", tags: ["colinde", "romaneasca", "traditional", "folk"] },
-  { artist: "Colind tradițional românesc", duration: 113.78, icon: "🐑", source: "https://www.youtube.com/watch?v=Vyaqojj8edc", tags: ["colinde", "romaneasca", "traditional", "balade"] },
-  { artist: "Colind românesc", duration: 91.97, icon: "🎹", source: "https://www.youtube.com/watch?v=52oinJMvJLg", tags: ["colinde", "romaneasca", "traditional"] },
-  { artist: "José Feliciano", duration: 181.32, icon: "🌞", source: "https://www.youtube.com/watch?v=anzjkjbmOJc", tags: ["colinde", "pop", "international", "petrecere"] },
-  { artist: "B.U.G. Mafia feat. Villy", duration: 302.16, icon: "🏙️", source: "https://www.youtube.com/watch?v=jHFPjFQT-tw", tags: ["hip-hop", "romaneasca", "anii-2000"], nsfw: true },
-  { artist: "Paula Seling", duration: 182.35, icon: "❄️", source: "https://www.youtube.com/watch?v=cM3-FwvH7i4", tags: ["colinde", "romaneasca", "pop", "balade"] },
-  { artist: "Andre", duration: 221.27, icon: "🏖️", source: "https://www.youtube.com/watch?v=lMyL7JjVIWU", tags: ["anii-2000", "pop", "romaneasca", "petrecere"] },
-  { artist: "3 Sud Est", duration: 243.06, icon: "💭", source: "https://www.youtube.com/watch?v=AadJC7Iv_vs", tags: ["anii-2000", "pop", "romaneasca", "balade"] },
-  { artist: "O-Zone", duration: 212.69, icon: "🌳", source: "https://www.youtube.com/watch?v=_GrHLm2ZYis", tags: ["anii-2000", "pop", "romaneasca", "petrecere", "international"] },
+  { artist: "Colind tradițional românesc", duration: 69.6, icon: "⭐", score: 4.0, quality: "a cappella, ritm constant", tags: ["colinde", "romaneasca", "traditional"] },
+  { artist: "Colind tradițional românesc", duration: 195.06, icon: "✨", source: "https://www.youtube.com/watch?v=HN5rPAxE0nY", score: 4.6, quality: "negativ cu voce slabă, calibrat", tags: ["colinde", "romaneasca", "traditional", "balade"] },
+  { artist: "Colind tradițional românesc", duration: 76.93, icon: "🔔", source: "https://www.youtube.com/watch?v=RBpuRFZXnQ0", score: 4.8, quality: "negativ curat, 3 voci", tags: ["colinde", "romaneasca", "traditional"] },
+  { artist: "Colind internațional", duration: 98.20, icon: "🛷", source: "https://www.youtube.com/watch?v=I0wt0SCc47c", score: 4.9, quality: "negativ curat", tags: ["colinde", "pop", "international", "petrecere"] },
+  { artist: "Colind tradițional românesc", duration: 161.64, icon: "🌟", source: "https://www.youtube.com/watch?v=GITHbkqIxhs", score: 4, quality: "voce coborâtă, ghid", tags: ["colinde", "romaneasca", "traditional", "balade"] },
+  { artist: "Wham!", duration: 278.45, icon: "💔", source: "https://www.youtube.com/watch?v=JRNs1yGfbsU", score: 5.0, quality: "karaoke oficial, negativ original", tags: ["pop", "colinde", "international", "balade"] },
+  { artist: "Colind tradițional românesc", duration: 146.05, icon: "🚪", source: "https://www.youtube.com/watch?v=qoPusSJuBMA", score: 4.9, quality: "negativ curat", tags: ["colinde", "romaneasca", "traditional"] },
+  { artist: "Colind tradițional românesc", duration: 213.21, icon: "🌿", source: "https://www.youtube.com/watch?v=NozSVu3ae_I", score: 4.6, quality: "negativ curat", tags: ["colinde", "romaneasca", "traditional", "folk"] },
+  { artist: "Fuego", duration: 198.95, icon: "🎄", source: "https://www.youtube.com/watch?v=OQ4adis20SM", score: 3.0, quality: "voce ghid audibilă", tags: ["colinde", "romaneasca", "pop", "balade"] },
+  { artist: "Toni de la Brașov", duration: 173.57, icon: "🎅", source: "https://www.youtube.com/watch?v=kre7sv5XKbQ", score: 3.2, quality: "voce coborâtă, versuri reconstruite", tags: ["colinde", "romaneasca", "petrecere", "manele"] },
+  { artist: "Ștefan Hrușcă", duration: 233.52, icon: "🏠", source: "https://www.youtube.com/watch?v=nGh2l2l4I9s", score: 3.9, quality: "voce coborâtă, ghid", tags: ["colinde", "romaneasca", "traditional", "folk"] },
+  { artist: "Colind tradițional românesc", duration: 113.78, icon: "🐑", source: "https://www.youtube.com/watch?v=Vyaqojj8edc", score: 3.6, quality: "voce coborâtă, ghid", tags: ["colinde", "romaneasca", "traditional", "balade"] },
+  { artist: "Colind românesc", duration: 91.97, icon: "🎹", source: "https://www.youtube.com/watch?v=52oinJMvJLg", score: 4.5, quality: "negativ curat, pian încet", tags: ["colinde", "romaneasca", "traditional"] },
+  { artist: "José Feliciano", duration: 181.32, icon: "🌞", source: "https://www.youtube.com/watch?v=anzjkjbmOJc", score: 5.0, quality: "negativ curat", tags: ["colinde", "pop", "international", "petrecere"] },
+  { artist: "B.U.G. Mafia feat. Villy", duration: 302.16, icon: "🏙️", source: "https://www.youtube.com/watch?v=jHFPjFQT-tw", score: 4.3, quality: "negativ curat, piesă lungă", tags: ["hip-hop", "romaneasca", "anii-2000"], nsfw: true },
+  { artist: "Paula Seling", duration: 182.35, icon: "❄️", source: "https://www.youtube.com/watch?v=cM3-FwvH7i4", score: 3.8, quality: "voce coborâtă, ghid", tags: ["colinde", "romaneasca", "pop", "balade"] },
+  { artist: "Andre", duration: 221.27, icon: "🏖️", source: "https://www.youtube.com/watch?v=lMyL7JjVIWU", score: 3.6, quality: "voce coborâtă, ghid", tags: ["anii-2000", "pop", "romaneasca", "petrecere"] },
+  { artist: "3 Sud Est", duration: 243.06, icon: "💭", source: "https://www.youtube.com/watch?v=AadJC7Iv_vs", score: 4.5, quality: "negativ curat, rânduri rapide", tags: ["anii-2000", "pop", "romaneasca", "balade"] },
+  { artist: "O-Zone", duration: 212.69, icon: "🌳", source: "https://www.youtube.com/watch?v=_GrHLm2ZYis", score: 5.0, quality: "instrumental curat", tags: ["anii-2000", "pop", "romaneasca", "petrecere", "international"] },
+  {artist:"Village People",duration:227.71,icon:"🕺",source:"https://www.youtube.com/watch?v=wwQCD7Youiw",score:4.6,quality:"negativ curat",tags:["pop","international","petrecere"]},
+  {artist:"Bloodhound Gang",duration:291.9,icon:"🔥",source:"https://www.youtube.com/watch?v=XaScSjmfW40",score:4.5,quality:"instrumental curat",tags:["rock","international","petrecere"],nsfw:true},
+  {artist:"Baha Men",duration:214.11,icon:"🐶",source:"https://www.youtube.com/watch?v=lLW_NzoIsr8",score:4.6,quality:"negativ curat",tags:["pop","international","petrecere","anii-2000"]},
 ];
 const STORAGE_KEY = "karaoke-js-configs";
 let config = structuredClone(SAMPLE);
@@ -5090,6 +6387,9 @@ const AUDIO_FILES = {
   ANDRE_AUDIO: "audio-andre.js?v=43",
   TREI_SE_AUDIO: "audio-3-sud-est.js?v=43",
   OZONE_AUDIO: "audio-o-zone.js?v=43",
+  YMCA_AUDIO: "audio-ymca.js?v=49",
+  ROOF_AUDIO: "audio-roof.js?v=49",
+  DOGS_AUDIO: "audio-dogs.js?v=49",
 };
 const audioLoads = {};
 function loadAudioFile(key) {
@@ -5606,6 +6906,11 @@ function renderCatalog() {
     card.appendChild(top);
     if (meta.nsfw) card.appendChild(el("span", "nsfw-badge", "🔞"));
     card.append(el("h3", null, sample.name), el("p", "song-artist", meta.artist));
+    const stars = "★".repeat(Math.round(meta.score)) + "☆".repeat(5 - Math.round(meta.score));
+    const label = meta.score >= 4.8 ? "Karaoke perfect" : meta.score >= 4.2 ? "Foarte bun" : meta.score >= 3.5 ? "Bun · fun" : "Fun · voce ghid";
+    const scoreEl = el("p", "song-score", stars + " " + meta.score.toFixed(1) + " · " + label);
+    scoreEl.title = meta.quality;
+    card.appendChild(scoreEl);
 
     const tags = el("div", "song-tags");
     for (const tagId of meta.tags) tags.appendChild(el("span", "song-tag", tagLabel(tagId)));

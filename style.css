@@ -140,10 +140,12 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .song-icon { width: 52px; height: 52px; display: grid; place-items: center; border-radius: 16px; font-size: 27px; background: var(--surface-3); border: 1px solid rgba(255, 200, 87, .35); box-shadow: 0 10px 22px rgba(0,0,0,.25); }
 .song-duration { color: var(--text-muted); font-variant-numeric: tabular-nums; font-weight: 800; background: rgba(23,17,38,.55); padding: 5px 9px; border-radius: 999px; }
 .song-card h3 { font-size: 21px; line-height: 1.18; letter-spacing: -.02em; }
+.song-score { color: var(--gold); font-weight: 800; font-size: 13px; margin: 2px 0 10px; letter-spacing: .02em; }
 .song-artist { color: var(--text-muted); margin-top: -6px; }
 .song-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
 .song-tag { font-size: 12px; font-weight: 800; color: var(--text-muted); border: 1px solid var(--border-soft); background: rgba(23,17,38,.48); padding: 4px 8px; border-radius: 999px; }
-.song-card.locked .song-icon, .song-card.locked h3, .song-card.locked .song-artist { filter: saturate(.65); }
+.song-card.locked .song-icon, .song-card.locked h3, .song-card.locked .song-score { color: var(--gold); font-weight: 800; font-size: 13px; margin: 2px 0 10px; letter-spacing: .02em; }
+.song-artist { filter: saturate(.65); }
 .nsfw-badge { position: absolute; right: 16px; top: 58px; font-size: 24px; filter: drop-shadow(0 4px 10px rgba(0,0,0,.4)); }
 .empty-state { display: grid; gap: 5px; text-align: center; padding: 38px 20px; border: 1px dashed var(--border); border-radius: 22px; color: var(--text-muted); background: rgba(34,23,57,.55); }
 .create-card { margin-top: 34px; padding: clamp(24px, 4vw, 38px); display: flex; justify-content: space-between; align-items: center; gap: 28px; scroll-margin-top: 18px; }
