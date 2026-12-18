@@ -17,8 +17,8 @@ const SAMPLE = {
   prepSeconds: 5,
   defaultLineSeconds: 1.9,
   tracks: [
-    { id: "baieti", name: "BĂIEȚI", color: "#50afff" },
-    { id: "fete", name: "FETE", color: "#ff6eaf" },
+    { id: "baieti", name: "BĂIEȚI" },
+    { id: "fete", name: "FETE" },
   ],
   rows: [
     { baieti: "Domn, domn să-nălțăm", fete: null },
@@ -3693,6 +3693,42 @@ const SAMPLE16 = {
 };
 
 const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3, SAMPLE4, SAMPLE5, SAMPLE6, SAMPLE7, SAMPLE8, SAMPLE9, SAMPLE10, SAMPLE11, SAMPLE12, SAMPLE13, SAMPLE14, SAMPLE15, SAMPLE16];
+
+// Catalog: tagurile sunt neexclusive. O melodie poate fi, de exemplu,
+// simultan pop + colind + baladă + muzică românească.
+const TAG_DEFS = [
+  { id: "pop", label: "Pop" },
+  { id: "rock", label: "Rock" },
+  { id: "blues", label: "Blues" },
+  { id: "balade", label: "Balade" },
+  { id: "romaneasca", label: "Muzică românească" },
+  { id: "anii-2000", label: "Anii 2000" },
+  { id: "colinde", label: "Colinde" },
+  { id: "hip-hop", label: "Hip hop" },
+  { id: "petrecere", label: "Petrecere" },
+  { id: "manele", label: "Manele" },
+  { id: "international", label: "Internațional" },
+  { id: "traditional", label: "Tradițional" },
+  { id: "folk", label: "Folk" },
+];
+const CATALOG_META = [
+  { artist: "Colind tradițional românesc", duration: 69.6, icon: "⭐", tags: ["colinde", "romaneasca", "traditional"] },
+  { artist: "Colind tradițional românesc", duration: 195.06, icon: "✨", tags: ["colinde", "romaneasca", "traditional", "balade"] },
+  { artist: "Colind tradițional românesc", duration: 76.93, icon: "🔔", tags: ["colinde", "romaneasca", "traditional"] },
+  { artist: "Colind internațional", duration: 98.20, icon: "🛷", tags: ["colinde", "pop", "international", "petrecere"] },
+  { artist: "Colind tradițional românesc", duration: 161.64, icon: "🌟", tags: ["colinde", "romaneasca", "traditional", "balade"] },
+  { artist: "Wham!", duration: 278.45, icon: "💔", tags: ["pop", "colinde", "international", "balade"] },
+  { artist: "Colind tradițional românesc", duration: 146.05, icon: "🚪", tags: ["colinde", "romaneasca", "traditional"] },
+  { artist: "Colind tradițional românesc", duration: 213.21, icon: "🌿", tags: ["colinde", "romaneasca", "traditional", "folk"] },
+  { artist: "Fuego", duration: 198.95, icon: "🎄", tags: ["colinde", "romaneasca", "pop", "balade"] },
+  { artist: "Toni de la Brașov", duration: 173.57, icon: "🎅", tags: ["colinde", "romaneasca", "petrecere", "manele"] },
+  { artist: "Ștefan Hrușcă", duration: 233.52, icon: "🏠", tags: ["colinde", "romaneasca", "traditional", "folk"] },
+  { artist: "Colind tradițional românesc", duration: 113.78, icon: "🐑", tags: ["colinde", "romaneasca", "traditional", "balade"] },
+  { artist: "Colind românesc", duration: 91.97, icon: "🎹", tags: ["colinde", "romaneasca", "traditional"] },
+  { artist: "José Feliciano", duration: 181.32, icon: "🌞", tags: ["colinde", "pop", "international", "petrecere"] },
+  { artist: "B.U.G. Mafia feat. Villy", duration: 302.16, icon: "🏙️", tags: ["hip-hop", "romaneasca", "anii-2000"], nsfw: true },
+  { artist: "Paula Seling", duration: 182.35, icon: "❄️", tags: ["colinde", "romaneasca", "pop", "balade"] },
+];
 const STORAGE_KEY = "karaoke-js-configs";
 let config = structuredClone(SAMPLE);
 
@@ -4155,7 +4191,11 @@ $("btn-delete-config").addEventListener("click", () => {
     refreshConfigList();
   }
 });
-$("btn-sample").addEventListener("click", () => applyConfig(SAMPLE));
+$("btn-sample").addEventListener("click", () => {
+  currentSampleIndex = 0;
+  sampleSelect.value = "0";
+  applyConfig(SAMPLE);
+});
 $("btn-export").addEventListener("click", () => {
   const blob = new Blob([JSON.stringify(config, null, 2)], { type: "application/json" });
   const a = document.createElement("a");
@@ -4177,19 +4217,207 @@ $("import-file").addEventListener("change", async (e) => {
   e.target.value = "";
 });
 
-// ---------- Meniu de sample-uri ----------
+// ---------- Catalog, homepage și NSFW ----------
 const sampleSelect = $("sample-select");
+const homeView = $("home-view"), playerView = $("player-view");
+const catalogSearch = $("catalog-search"), tagFilters = $("tag-filters");
+const songGrid = $("song-grid"), catalogCount = $("catalog-count"), catalogEmpty = $("catalog-empty");
+const nsfwToggle = $("nsfw-toggle"), nsfwModal = $("nsfw-modal"), nsfwForm = $("nsfw-form");
+const nsfwAnswer = $("nsfw-answer"), nsfwError = $("nsfw-error");
+const NSFW_SESSION_KEY = "karaoke-js-nsfw-unlocked";
+let currentSampleIndex = 0;
+let pendingNsfwSong = null;
+const selectedTags = new Set();
+
 SAMPLES.forEach((sample, i) => {
   const opt = document.createElement("option");
   opt.value = i;
-  opt.textContent = "🎵 " + sample.name;
+  opt.textContent = (CATALOG_META[i]?.nsfw ? "🔞 " : "🎵 ") + sample.name;
   sampleSelect.appendChild(opt);
 });
-sampleSelect.value = "0"; // implicit: Domn, domn să-nălțăm
+sampleSelect.value = "0"; // implicit în player: Domn, domn să-nălțăm
+
+const normalizeText = (value) => String(value ?? "")
+  .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+  .toLowerCase().trim();
+const tagLabel = (id) => TAG_DEFS.find((tag) => tag.id === id)?.label ?? id;
+const isNsfwUnlocked = () => {
+  try { return sessionStorage.getItem(NSFW_SESSION_KEY) === "1"; }
+  catch { return false; }
+};
+function setNsfwUnlocked(unlocked) {
+  try {
+    if (unlocked) sessionStorage.setItem(NSFW_SESSION_KEY, "1");
+    else sessionStorage.removeItem(NSFW_SESSION_KEY);
+  } catch {}
+  nsfwToggle.checked = unlocked;
+  renderCatalog();
+}
+function showHome() {
+  stopAudio();
+  stop("idle");
+  countdownEl.textContent = "";
+  overlay.hidden = true;
+  editor.hidden = true;
+  playerView.hidden = true;
+  homeView.hidden = false;
+  document.title = "Karaoke JS — cântă pe voci";
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+function showPlayer() {
+  homeView.hidden = true;
+  playerView.hidden = false;
+  document.title = config.name + " · Karaoke JS";
+  requestAnimationFrame(() => render(state === "done" ? totalSeconds() : state === "paused" ? pausedElapsed : 0));
+}
+function openSong(index) {
+  const meta = CATALOG_META[index];
+  if (meta?.nsfw && !isNsfwUnlocked()) {
+    openNsfwGate(index);
+    return;
+  }
+  currentSampleIndex = index;
+  sampleSelect.value = String(index);
+  applyConfig(SAMPLES[index]);
+  showPlayer();
+}
+function openNsfwGate(songIndex = null) {
+  pendingNsfwSong = songIndex;
+  nsfwError.textContent = "";
+  nsfwAnswer.value = "";
+  nsfwModal.hidden = false;
+  requestAnimationFrame(() => nsfwAnswer.focus());
+}
+function closeNsfwGate() {
+  nsfwModal.hidden = true;
+  pendingNsfwSong = null;
+  if (!isNsfwUnlocked()) nsfwToggle.checked = false;
+}
+function renderTagFilters() {
+  tagFilters.innerHTML = "";
+  const all = el("button", "tag-chip", "Toate");
+  all.type = "button";
+  all.setAttribute("aria-pressed", selectedTags.size === 0 ? "true" : "false");
+  all.addEventListener("click", () => { selectedTags.clear(); renderTagFilters(); renderCatalog(); });
+  tagFilters.appendChild(all);
+
+  for (const tag of TAG_DEFS) {
+    const count = CATALOG_META.filter((meta) => meta.tags.includes(tag.id)).length;
+    const chip = el("button", "tag-chip");
+    chip.type = "button";
+    chip.setAttribute("aria-pressed", selectedTags.has(tag.id) ? "true" : "false");
+    chip.innerHTML = "";
+    chip.append(document.createTextNode(tag.label));
+    const small = el("small", null, count ? String(count) : "în curând");
+    chip.appendChild(small);
+    chip.disabled = count === 0;
+    chip.title = count === 0 ? tag.label + " — în curând" : "Filtrează după " + tag.label;
+    chip.addEventListener("click", () => {
+      if (selectedTags.has(tag.id)) selectedTags.delete(tag.id);
+      else selectedTags.add(tag.id);
+      renderTagFilters();
+      renderCatalog();
+    });
+    tagFilters.appendChild(chip);
+  }
+}
+function songMatches(index) {
+  const sample = SAMPLES[index], meta = CATALOG_META[index];
+  if (![...selectedTags].every((tag) => meta.tags.includes(tag))) return false;
+  const query = normalizeText(catalogSearch.value).replace(/[^a-z0-9]+/g, " ").trim();
+  if (!query) return true;
+  const haystack = normalizeText([
+    sample.name, meta.artist, ...meta.tags, ...meta.tags.map(tagLabel),
+    meta.nsfw ? "nsfw 18+ explicit" : "",
+  ].join(" ")).replace(/[^a-z0-9]+/g, " ");
+  const compact = haystack.replace(/\s+/g, "");
+  return query.split(/\s+/).every((word) => haystack.includes(word) || compact.includes(word));
+}
+function renderCatalog() {
+  const unlocked = isNsfwUnlocked();
+  nsfwToggle.checked = unlocked;
+  songGrid.innerHTML = "";
+  const visible = SAMPLES.map((_, i) => i).filter(songMatches);
+  catalogCount.textContent = visible.length === 1
+    ? "1 melodie"
+    : visible.length + " melodii";
+  catalogEmpty.hidden = visible.length !== 0;
+
+  for (const index of visible) {
+    const sample = SAMPLES[index], meta = CATALOG_META[index];
+    const locked = Boolean(meta.nsfw && !unlocked);
+    const card = el("button", "song-card" + (locked ? " locked" : ""));
+    card.type = "button";
+    card.setAttribute("aria-label", (locked ? "Melodie 18+ blocată: " : "Deschide melodia: ") + sample.name);
+
+    const top = el("div", "song-card-top");
+    top.append(el("span", "song-icon", meta.icon), el("span", "song-duration", formatTime(meta.duration)));
+    card.appendChild(top);
+    if (meta.nsfw) card.appendChild(el("span", "nsfw-badge", "🔞"));
+    card.append(el("h3", null, sample.name), el("p", "song-artist", meta.artist));
+
+    const tags = el("div", "song-tags");
+    for (const tagId of meta.tags) tags.appendChild(el("span", "song-tag", tagLabel(tagId)));
+    if (meta.nsfw) tags.appendChild(el("span", "song-tag", "18+ · NSFW"));
+    card.appendChild(tags);
+    card.appendChild(el("span", "song-action", locked ? "🔒 Deblochează cu întrebarea de adult" : "▶ Deschide playerul"));
+    card.addEventListener("click", () => openSong(index));
+    songGrid.appendChild(card);
+  }
+}
+
 sampleSelect.addEventListener("change", () => {
-  applyConfig(SAMPLES[Number(sampleSelect.value)]);
+  const index = Number(sampleSelect.value);
+  if (CATALOG_META[index]?.nsfw && !isNsfwUnlocked()) {
+    sampleSelect.value = String(currentSampleIndex);
+    openNsfwGate(index);
+    return;
+  }
+  currentSampleIndex = index;
+  applyConfig(SAMPLES[index]);
+  document.title = config.name + " · Karaoke JS";
+});
+catalogSearch.addEventListener("input", renderCatalog);
+nsfwToggle.addEventListener("change", () => {
+  if (nsfwToggle.checked) {
+    if (!isNsfwUnlocked()) openNsfwGate(null);
+  } else {
+    setNsfwUnlocked(false);
+  }
+});
+nsfwForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const answer = normalizeText(nsfwAnswer.value).replace(/\s+/g, "");
+  const accepted = new Set(["31martie", "31.03", "31/03"]);
+  if (!accepted.has(answer)) {
+    nsfwError.textContent = "Hmm, adulții știu asta 😄 Mai încearcă.";
+    nsfwAnswer.select();
+    return;
+  }
+  const songToOpen = pendingNsfwSong;
+  nsfwModal.hidden = true;
+  pendingNsfwSong = null;
+  setNsfwUnlocked(true);
+  if (songToOpen != null) openSong(songToOpen);
+});
+$("nsfw-cancel").addEventListener("click", closeNsfwGate);
+nsfwModal.addEventListener("click", (event) => {
+  if (event.target === nsfwModal) closeNsfwGate();
+});
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && !nsfwModal.hidden) closeNsfwGate();
+});
+$("btn-home").addEventListener("click", showHome);
+$("btn-open-editor-home").addEventListener("click", () => {
+  const index = CATALOG_META[currentSampleIndex]?.nsfw && !isNsfwUnlocked() ? 0 : currentSampleIndex;
+  openSong(index);
+  editor.hidden = false;
 });
 
-// ---------- Pornire ----------
+// ---------- Pornire: homepage întâi, Domn, domn rămâne melodia implicită ----------
 applyConfig(SAMPLE);
 refreshConfigList();
+renderTagFilters();
+renderCatalog();
+homeView.hidden = false;
+playerView.hidden = true;

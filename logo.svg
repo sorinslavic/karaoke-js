@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Karaoke JS">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe3a3"/>
+      <stop offset=".55" stop-color="#ffc857"/>
+      <stop offset="1" stop-color="#ffab4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#171126"/>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="none" stroke="#45336f" stroke-width="1.5"/>
+  <circle cx="32" cy="31" r="24" fill="#221739"/>
+  <!-- J = microfon -->
+  <rect x="13" y="7" width="15" height="25" rx="7.5" fill="url(#gold)"/>
+  <path d="M17 14h7M16.5 19h8M17 24h7" fill="none" stroke="#171126" stroke-width="2" stroke-linecap="round" opacity=".72"/>
+  <rect x="13" y="27" width="15" height="4" fill="#fff7ed" opacity=".9"/>
+  <path d="M20.5 32v12c0 6-3.8 9.2-9.5 9.2" fill="none" stroke="url(#gold)" stroke-width="6.5" stroke-linecap="round"/>
+  <!-- S = undă sonoră -->
+  <path d="M52.5 16.5c-2.4-4.4-7.8-5.9-11.8-3.6-4.4 2.5-4.9 7.6-.9 10.1l7 4.2c4.5 2.7 4 8.4-1 10.9-5 2.5-11.1.4-13.6-4.2" fill="none" stroke="#fff7ed" stroke-width="6.5" stroke-linecap="round"/>
+  <circle cx="52" cy="49" r="3.6" fill="url(#gold)"/>
+</svg>
