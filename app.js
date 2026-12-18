@@ -5194,8 +5194,25 @@ function restart() {
   buildColumns();
   render(0);
 }
+// Experiență uniformă: maxim 10s de "get ready" (countdown mare), apoi
+// o singură pauză "Pauză / dans" cu exact secundele rămase până la voce.
+// Pauzele din mijlocul melodiei primesc același titlu, nu rămân goale.
+function normalizePauses(cfg) {
+  const trackIds = cfg.tracks.map((t) => t.id);
+  const isPause = (row) => trackIds.every((id) => !row[id] || /pauz/i.test(row[id]));
+  const pauseRow = (seconds) => Object.fromEntries([...trackIds.map((id) => [id, "⏸ Pauză / dans"]), ["seconds", Math.round(seconds * 100) / 100]]);
+  let excess = Math.max(0, (cfg.prepSeconds ?? 0) - 10);
+  cfg.prepSeconds = Math.min(10, cfg.prepSeconds ?? 0);
+  while (cfg.rows.length && isPause(cfg.rows[0])) {
+    excess += cfg.rows[0].seconds ?? cfg.defaultLineSeconds ?? 1.9;
+    cfg.rows.shift();
+  }
+  if (excess > 0.05) cfg.rows.unshift(pauseRow(excess));
+  cfg.rows = cfg.rows.map((row) => isPause(row) ? pauseRow(row.seconds ?? cfg.defaultLineSeconds ?? 1.9) : row);
+  return cfg;
+}
 function applyConfig(cfg) {
-  config = structuredClone(cfg);
+  config = normalizePauses(structuredClone(cfg));
   lineSlider.value = Math.min(8, config.defaultLineSeconds ?? 1.9);
   lineNumber.value = config.defaultLineSeconds ?? 1.9;
   prepSlider.value = config.prepSeconds ?? 5;
