@@ -7092,7 +7092,389 @@ const SAMPLE24 = {
   ]
 };
 
-const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3, SAMPLE4, SAMPLE5, SAMPLE6, SAMPLE7, SAMPLE8, SAMPLE9, SAMPLE10, SAMPLE11, SAMPLE12, SAMPLE13, SAMPLE14, SAMPLE15, SAMPLE16, SAMPLE17, SAMPLE18, SAMPLE19, SAMPLE20, SAMPLE21, SAMPLE22, SAMPLE23, SAMPLE24];
+
+const SAMPLE25 = {
+  "name": "Bohemian Rhapsody",
+  "prepSeconds": 0.3,
+  "defaultLineSeconds": 3.5,
+  "audio": "BOHEMIAN_AUDIO",
+  "voiceAudio": "BOHEMIAN_VOICE_AUDIO",
+  "tracks": [
+    {
+      "id": "freddie",
+      "name": "FREDDIE",
+      "color": "#50afff"
+    },
+    {
+      "id": "cor",
+      "name": "COR",
+      "color": "#ffc857"
+    },
+    {
+      "id": "opera",
+      "name": "OPERA",
+      "color": "#a98bff"
+    }
+  ],
+  "rows": [
+    {
+      "freddie": null,
+      "cor": "Is this the real life? Is this just fantasy?",
+      "opera": null,
+      "seconds": 6.46
+    },
+    {
+      "freddie": null,
+      "cor": "Caught in a landslide, no escape from reality",
+      "opera": null,
+      "seconds": 7.24
+    },
+    {
+      "freddie": null,
+      "cor": "Open your eyes, look up to the skies and see",
+      "opera": null,
+      "seconds": 10.66
+    },
+    {
+      "freddie": "I'm just a poor boy, I need no sympathy",
+      "cor": "I'm just a poor boy, I need no sympathy",
+      "opera": null,
+      "seconds": 5.65
+    },
+    {
+      "freddie": null,
+      "cor": "Because I'm easy come, easy go, little high, little low",
+      "opera": null,
+      "seconds": 7.36
+    },
+    {
+      "freddie": "Any way the wind blows doesn't really matter to me, to me",
+      "cor": null,
+      "opera": null,
+      "seconds": 10.58
+    },
+    {
+      "freddie": "⏸ Pauză",
+      "cor": "⏸ Pauză",
+      "opera": "⏸ Pauză",
+      "seconds": 6.6
+    },
+    {
+      "freddie": "Mama, just killed a man",
+      "cor": null,
+      "opera": null,
+      "seconds": 6.2
+    },
+    {
+      "freddie": "Put a gun against his head, pulled my trigger, now he's dead",
+      "cor": null,
+      "opera": null,
+      "seconds": 7.06
+    },
+    {
+      "freddie": "Mama, life had just begun",
+      "cor": null,
+      "opera": null,
+      "seconds": 6.67
+    },
+    {
+      "freddie": "But now I've gone and thrown it all away",
+      "cor": null,
+      "opera": null,
+      "seconds": 6.99
+    },
+    {
+      "freddie": "Mama, ooh, didn't mean to make you cry",
+      "cor": "Mama, ooh, didn't mean to make you cry",
+      "opera": null,
+      "seconds": 10.03
+    },
+    {
+      "freddie": "If I'm not back again this time tomorrow",
+      "cor": null,
+      "opera": null,
+      "seconds": 4.84
+    },
+    {
+      "freddie": "Carry on, carry on as if nothing really matters",
+      "cor": "Carry on, carry on as if nothing really matters",
+      "opera": null,
+      "seconds": 8.61
+    },
+    {
+      "freddie": "⏸ Pauză",
+      "cor": "⏸ Pauză",
+      "opera": "⏸ Pauză",
+      "seconds": 8.67
+    },
+    {
+      "freddie": "Too late, my time has come",
+      "cor": null,
+      "opera": null,
+      "seconds": 6.62
+    },
+    {
+      "freddie": "Sends shivers down my spine, body's aching all the time",
+      "cor": null,
+      "opera": null,
+      "seconds": 6.88
+    },
+    {
+      "freddie": "Goodbye, everybody, I've got to go",
+      "cor": null,
+      "opera": null,
+      "seconds": 6.83
+    },
+    {
+      "freddie": "Gotta leave you all behind and face the truth",
+      "cor": null,
+      "opera": null,
+      "seconds": 6.86
+    },
+    {
+      "freddie": "Mama, ooh (any way the wind blows)",
+      "cor": "Mama, ooh (any way the wind blows)",
+      "opera": null,
+      "seconds": 6.92
+    },
+    {
+      "freddie": "I don't wanna die",
+      "cor": null,
+      "opera": null,
+      "seconds": 3.43
+    },
+    {
+      "freddie": "I sometimes wish I'd never been born at all",
+      "cor": null,
+      "opera": null,
+      "seconds": 4.45
+    },
+    {
+      "freddie": "⏸ Solo chitară",
+      "cor": "⏸ Solo chitară",
+      "opera": "⏸ Solo chitară",
+      "seconds": 29.57
+    },
+    {
+      "freddie": null,
+      "cor": null,
+      "opera": "I see a little silhouetto of a man",
+      "seconds": 2.61
+    },
+    {
+      "freddie": null,
+      "cor": "Scaramouche, Scaramouche, will you do the Fandango?",
+      "opera": null,
+      "seconds": 3.88
+    },
+    {
+      "freddie": null,
+      "cor": "Thunderbolt and lightning, very, very frightening me",
+      "opera": "Thunderbolt and lightning, very, very frightening me",
+      "seconds": 3.62
+    },
+    {
+      "freddie": null,
+      "cor": "(Galileo) Galileo, (Galileo) Galileo",
+      "opera": "(Galileo) Galileo, (Galileo) Galileo",
+      "seconds": 3.26
+    },
+    {
+      "freddie": null,
+      "cor": "Galileo Figaro, magnifico",
+      "opera": "Galileo Figaro, magnifico",
+      "seconds": 3.27
+    },
+    {
+      "freddie": "But I'm just a poor boy, nobody loves me",
+      "cor": null,
+      "opera": null,
+      "seconds": 3.31
+    },
+    {
+      "freddie": null,
+      "cor": "He's just a poor boy from a poor family",
+      "opera": null,
+      "seconds": 2.88
+    },
+    {
+      "freddie": null,
+      "cor": "Spare him his life from this monstrosity",
+      "opera": null,
+      "seconds": 5.13
+    },
+    {
+      "freddie": "Easy come, easy go, will you let me go?",
+      "cor": null,
+      "opera": null,
+      "seconds": 2.82
+    },
+    {
+      "freddie": null,
+      "cor": null,
+      "opera": "Bismillah!",
+      "seconds": 1.09
+    },
+    {
+      "freddie": null,
+      "cor": "No, we will not let you go (let him go)",
+      "opera": null,
+      "seconds": 2.71
+    },
+    {
+      "freddie": null,
+      "cor": null,
+      "opera": "Bismillah!",
+      "seconds": 1.2
+    },
+    {
+      "freddie": null,
+      "cor": "We will not let you go (let him go)",
+      "opera": null,
+      "seconds": 2
+    },
+    {
+      "freddie": null,
+      "cor": null,
+      "opera": "Bismillah!",
+      "seconds": 1.33
+    },
+    {
+      "freddie": null,
+      "cor": "We will not let you go (let me go)",
+      "opera": null,
+      "seconds": 1.72
+    },
+    {
+      "freddie": null,
+      "cor": "Will not let you go (let me go)",
+      "opera": null,
+      "seconds": 1.56
+    },
+    {
+      "freddie": "Never, never, never, never let me go",
+      "cor": null,
+      "opera": null,
+      "seconds": 3.03
+    },
+    {
+      "freddie": null,
+      "cor": "No, no, no, no, no, no, no",
+      "opera": "No, no, no, no, no, no, no",
+      "seconds": 2.21
+    },
+    {
+      "freddie": null,
+      "cor": null,
+      "opera": "Oh, mamma mia, mamma mia",
+      "seconds": 1.97
+    },
+    {
+      "freddie": null,
+      "cor": "Mamma mia, let me go",
+      "opera": null,
+      "seconds": 1.8
+    },
+    {
+      "freddie": null,
+      "cor": "Beelzebub has a devil put aside for me, for me, for me",
+      "opera": "Beelzebub has a devil put aside for me, for me, for me",
+      "seconds": 9.37
+    },
+    {
+      "freddie": "⏸ Pauză",
+      "cor": "⏸ Pauză",
+      "opera": "⏸ Pauză",
+      "seconds": 8.07
+    },
+    {
+      "freddie": "So you think you can stone me and spit in my eye?",
+      "cor": "So you think you can stone me and spit in my eye?",
+      "opera": null,
+      "seconds": 5.56
+    },
+    {
+      "freddie": "So you think you can love me and leave me to die?",
+      "cor": "So you think you can love me and leave me to die?",
+      "opera": null,
+      "seconds": 5.51
+    },
+    {
+      "freddie": "Oh, baby, can't do this to me, baby",
+      "cor": null,
+      "opera": null,
+      "seconds": 6.88
+    },
+    {
+      "freddie": "Just gotta get out, just gotta get right outta here",
+      "cor": "Just gotta get out, just gotta get right outta here",
+      "opera": null,
+      "seconds": 6.47
+    },
+    {
+      "freddie": "⏸ Solo chitară",
+      "cor": "⏸ Solo chitară",
+      "opera": "⏸ Solo chitară",
+      "seconds": 15.75
+    },
+    {
+      "freddie": "Ooh",
+      "cor": null,
+      "opera": null,
+      "seconds": 5.02
+    },
+    {
+      "freddie": "Ooh, yeah, ooh, yeah",
+      "cor": "Ooh, yeah, ooh, yeah",
+      "opera": null,
+      "seconds": 4.03
+    },
+    {
+      "freddie": "⏸ Pauză",
+      "cor": "⏸ Pauză",
+      "opera": "⏸ Pauză",
+      "seconds": 7.43
+    },
+    {
+      "freddie": "Nothing really matters, anyone can see",
+      "cor": null,
+      "opera": null,
+      "seconds": 6.75
+    },
+    {
+      "freddie": "Nothing really matters",
+      "cor": null,
+      "opera": null,
+      "seconds": 4.61
+    },
+    {
+      "freddie": "Nothing really matters to me",
+      "cor": null,
+      "opera": null,
+      "seconds": 9.35
+    },
+    {
+      "freddie": "⏸ Pauză",
+      "cor": "⏸ Pauză",
+      "opera": "⏸ Pauză",
+      "seconds": 10.65
+    },
+    {
+      "freddie": null,
+      "cor": "(Any way the wind blows)",
+      "opera": null,
+      "seconds": 7.06
+    },
+    {
+      "freddie": "⏸ Final",
+      "cor": "⏸ Final",
+      "opera": "⏸ Final",
+      "seconds": 10.08
+    }
+  ]
+};
+
+const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3, SAMPLE4, SAMPLE5, SAMPLE6, SAMPLE7, SAMPLE8, SAMPLE9, SAMPLE10, SAMPLE11, SAMPLE12, SAMPLE13, SAMPLE14, SAMPLE15, SAMPLE16, SAMPLE17, SAMPLE18, SAMPLE19, SAMPLE20, SAMPLE21, SAMPLE22, SAMPLE23, SAMPLE24, SAMPLE25];
 
 // Catalog: tagurile sunt neexclusive. O melodie poate fi, de exemplu,
 // simultan pop + colind + baladă + muzică românească.
@@ -7136,6 +7518,7 @@ const CATALOG_META = [
   {artist:"Baha Men",duration:214.11,icon:"🐶",source:"https://www.youtube.com/watch?v=lLW_NzoIsr8",score:4.6,quality:"negativ curat",tags:["pop","international","petrecere","anii-2000"]},
   {artist:"Shakira & Burna Boy",duration:223.52,icon:"⚽",source:"https://www.youtube.com/watch?v=BYGM0INmDRI",score:4.7,quality:"karaoke oficial curat",tags:["pop","international","petrecere"]},
   {artist:"CTID · suporteri Man City",duration:185.92,icon:"🏟️",source:"https://www.youtube.com/watch?v=yFfhzUCXuGo",score:4.3,quality:"karaoke curat, ghid de cor slab",tags:["pop","international","petrecere"]},
+  {artist:"Queen",duration:359.47,icon:"👑",source:"https://www.youtube.com/watch?v=exnliqp8qi4",score:4.6,quality:"karaoke oficial, backing vocals ghid",tags:["rock","international","balade"]},
 ];
 const STORAGE_KEY = "karaoke-js-configs";
 let config = structuredClone(SAMPLE);
@@ -7315,6 +7698,8 @@ const AUDIO_FILES = {
   COLINDAM_VOICE_AUDIO: "audio-colindam-voice.js?v=52",
   MANEA_VOICE_AUDIO: "audio-manea-voice.js?v=52",
   ANDRE_VOICE_AUDIO: "audio-andre-voice.js?v=52",
+  BOHEMIAN_AUDIO: "audio-bohemian.js?v=53",
+  BOHEMIAN_VOICE_AUDIO: "audio-bohemian-voice.js?v=53",
 };
 const audioLoads = {};
 function loadAudioFile(key) {
