@@ -6187,6 +6187,8 @@ const SAMPLE23 = {
   "prepSeconds": 0.09,
   "defaultLineSeconds": 2,
   "audio": "DAI_DAI_AUDIO",
+  "voiceAudio": "DAI_DAI_VOICE_AUDIO",
+  "voiceDefault": true,
   "tracks": [
     {
       "id": "shakira",
@@ -6699,6 +6701,8 @@ const SAMPLE24 = {
   "prepSeconds": 7.37,
   "defaultLineSeconds": 1.9,
   "audio": "HAALAND_AUDIO",
+  "voiceAudio": "HAALAND_VOICE_AUDIO",
+  "voiceDefault": true,
   "tracks": [
     {
       "id": "grup1",
@@ -7293,6 +7297,8 @@ const AUDIO_FILES = {
   DOGS_AUDIO: "audio-dogs.js?v=49",
   DAI_DAI_AUDIO: "audio-dai-dai.js?v=50",
   HAALAND_AUDIO: "audio-haaland.js?v=50",
+  DAI_DAI_VOICE_AUDIO: "audio-dai-dai-voice.js?v=51",
+  HAALAND_VOICE_AUDIO: "audio-haaland-voice.js?v=51",
 };
 const audioLoads = {};
 function loadAudioFile(key) {
@@ -7308,21 +7314,48 @@ function loadAudioFile(key) {
   }
   return audioLoads[key];
 }
+let voiceOn = false;
+function activeAudioKey() { return voiceOn && config.voiceAudio ? config.voiceAudio : config.audio; }
 function audioSrc() {
-  if (!config.audio) return null;
-  if (window[config.audio]) return window[config.audio];
-  return AUDIO_FILES[config.audio] ? null : config.audio;
+  const key = activeAudioKey();
+  if (!key) return null;
+  if (window[key]) return window[key];
+  return AUDIO_FILES[key] ? null : key;
 }
+function updateVoiceButton() {
+  const btn = $("btn-voice");
+  btn.hidden = !config.voiceAudio;
+  btn.textContent = voiceOn ? "🎤 Voce: ON" : "🎤 Voce: OFF";
+  btn.setAttribute("aria-pressed", String(voiceOn));
+  btn.classList.toggle("voice-on", voiceOn);
+}
+const audioCache = {};
 function ensureAudio() {
+  const key = activeAudioKey();
   const src = audioSrc();
   if (!src) return null;
-  if (!audioEl || audioEl.dataset.srcKey !== config.audio) {
-    if (audioEl) audioEl.pause();
-    audioEl = new Audio(src);
-    audioEl.dataset.srcKey = config.audio;
-    audioEl.preload = "auto";
+  if (audioEl && audioEl.dataset.srcKey !== key) audioEl.pause();
+  if (!audioCache[key]) {
+    audioCache[key] = new Audio(src);
+    audioCache[key].dataset.srcKey = key;
+    audioCache[key].preload = "auto";
   }
+  audioEl = audioCache[key];
   return audioEl;
+}
+async function preloadBothAudios() {
+  // Ambele versiuni (negativ + voce) se incarca de la deschiderea melodiei,
+  // ca toggle-ul sa comute instant, fara ezitare la prima apasare.
+  const keys = [config.audio, config.voiceAudio].filter(Boolean);
+  await Promise.all(keys.map((k) => loadAudioFile(k)));
+  for (const k of keys) {
+    if (window[k] && !audioCache[k]) {
+      audioCache[k] = new Audio(window[k]);
+      audioCache[k].dataset.srcKey = k;
+      audioCache[k].preload = "auto";
+      audioCache[k].load();
+    }
+  }
 }
 function stopAudio() {
   if (!audioEl) return;
@@ -7337,7 +7370,7 @@ function rowStartTime(idx) {
 }
 async function seekTo(seconds) {
   const target = Math.min(totalSeconds(), Math.max(0, seconds));
-  await loadAudioFile(config.audio);
+  await loadAudioFile(activeAudioKey());
   const audio = ensureAudio();
   if (state === "playing") {
     startedAt = performance.now() - target * 1000;
@@ -7351,11 +7384,11 @@ async function seekTo(seconds) {
   }
 }
 async function play() {
-  const key = config.audio;
+  const key = activeAudioKey();
   if (key && AUDIO_FILES[key] && !window[key]) {
     playBtn.textContent = "⏳ Se încarcă melodia…";
     await loadAudioFile(key);
-    if (config.audio !== key) { playBtn.textContent = "▶ Pornește"; return; }
+    if (activeAudioKey() !== key) { playBtn.textContent = "▶ Pornește"; return; }
   }
   const audio = ensureAudio();
   if (state === "paused") {
@@ -7431,13 +7464,27 @@ function applyConfig(cfg) {
   lineNumber.value = config.defaultLineSeconds ?? 1.9;
   prepSlider.value = config.prepSeconds ?? 5;
   $("config-name").value = config.name ?? "";
+  voiceOn = Boolean(config.voiceAudio && config.voiceDefault);
+  updateVoiceButton();
   updateLabels();
   buildEditor();
   restart();
-  loadAudioFile(config.audio);
+  preloadBothAudios();
 }
 
 playBtn.addEventListener("click", () => (state === "playing" ? pause() : play()));
+$("btn-voice").addEventListener("click", async () => {
+  if (!config.voiceAudio) return;
+  const wasPlaying = state === "playing";
+  const elapsed = wasPlaying ? (performance.now() - startedAt) / 1000 : (state === "paused" ? pausedElapsed : 0);
+  voiceOn = !voiceOn;
+  updateVoiceButton();
+  await loadAudioFile(activeAudioKey());
+  const audio = ensureAudio();
+  if (!audio) return;
+  try { audio.currentTime = elapsed; } catch {}
+  if (wasPlaying) audio.play().catch(() => {});
+});
 $("btn-restart").addEventListener("click", restart);
 $("btn-fullscreen").addEventListener("click", () => {
   if (document.fullscreenElement) document.exitFullscreen();
