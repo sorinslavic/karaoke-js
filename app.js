@@ -5199,8 +5199,12 @@ function restart() {
 // Pauzele din mijlocul melodiei primesc același titlu, nu rămân goale.
 function normalizePauses(cfg) {
   const trackIds = cfg.tracks.map((t) => t.id);
-  const isPause = (row) => trackIds.every((id) => !row[id] || /pauz|wait & dance|intro/i.test(row[id]));
-  const pauseRow = (seconds) => Object.fromEntries([...trackIds.map((id) => [id, "💃 Wait & Dance"]), ["seconds", Math.round(seconds * 100) / 100]]);
+  const isPause = (row) => trackIds.every((id) => !row[id] || /pauz|wait & dance|așteaptă|intro/i.test(row[id]));
+  // La colinde nu dansăm: așteptăm. La petrecere/pop rămâne Wait & Dance.
+  const sampleIndex = SAMPLES.findIndex((sample) => sample.name === cfg.name);
+  const tags = CATALOG_META[sampleIndex]?.tags ?? [];
+  const label = tags.includes("colinde") && !tags.includes("petrecere") ? "🎄 Așteaptă…" : "💃 Wait & Dance";
+  const pauseRow = (seconds) => Object.fromEntries([...trackIds.map((id) => [id, label]), ["seconds", Math.round(seconds * 100) / 100]]);
   let excess = Math.max(0, (cfg.prepSeconds ?? 0) - 10);
   cfg.prepSeconds = Math.min(10, cfg.prepSeconds ?? 0);
   while (cfg.rows.length && isPause(cfg.rows[0])) {
