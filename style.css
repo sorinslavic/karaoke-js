@@ -130,7 +130,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   position: relative; overflow: hidden; text-align: left; color: var(--text);
   border: 1px solid var(--border-soft); border-radius: 22px; padding: 18px;
   background: linear-gradient(155deg, var(--surface-2), var(--surface) 58%);
-  box-shadow: 0 12px 30px rgba(5,2,16,.28); min-height: 218px;
+  box-shadow: 0 12px 30px rgba(5,2,16,.28); min-height: 190px;
   display: flex; flex-direction: column; gap: 12px;
   transition: transform .18s ease, border-color .18s ease, background .18s ease;
 }
@@ -143,7 +143,6 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .song-artist { color: var(--text-muted); margin-top: -6px; }
 .song-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
 .song-tag { font-size: 12px; font-weight: 800; color: var(--text-muted); border: 1px solid var(--border-soft); background: rgba(23,17,38,.48); padding: 4px 8px; border-radius: 999px; }
-.song-action { color: var(--gold); font-weight: 900; }
 .song-card.locked .song-icon, .song-card.locked h3, .song-card.locked .song-artist { filter: saturate(.65); }
 .nsfw-badge { position: absolute; right: 16px; top: 58px; font-size: 24px; filter: drop-shadow(0 4px 10px rgba(0,0,0,.4)); }
 .empty-state { display: grid; gap: 5px; text-align: center; padding: 38px 20px; border: 1px dashed var(--border); border-radius: 22px; color: var(--text-muted); background: rgba(34,23,57,.55); }
@@ -282,12 +281,13 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .hero-card { padding: 22px; }
   .hero-logo { width: 92px; height: 92px; }
   .song-grid { grid-template-columns: 1fr; }
-  .song-card { min-height: 196px; }
+  .song-card { min-height: 176px; }
+  #source-link { padding: 7px 8px; font-size: 12px; }
   #topbar { gap: 6px; padding: 7px 8px; }
-  #btn-home span, #btn-editor span, .player-brand h1, #countdown { display: none; }
-  #btn-home, #btn-editor, #btn-fullscreen { padding: 8px 10px; }
+  #btn-home span, #btn-editor span, #btn-share span, .player-brand h1, #countdown { display: none; }
+  #btn-home, #btn-editor, #btn-share, #btn-fullscreen { padding: 8px 10px; }
   .player-mark { width: 34px; height: 34px; }
-  #sample-select { flex-basis: 90px; padding: 8px 9px; font-size: 13px; }
+  #sample-select { flex-basis: 64px; padding: 8px 9px; font-size: 13px; }
   #timer { padding: 5px 8px; font-size: 13px; }
   #stage { gap: 8px; padding: 8px; }
   .column { border-radius: 18px; }

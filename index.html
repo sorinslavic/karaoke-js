@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#171126">
 <meta name="description" content="Karaoke JS — cântă pe voci în paralel, cu versuri sincronizate și editor pentru karaoke propriu.">
 <title>Karaoke JS — cântă pe voci</title>
-<link rel="icon" href="logo.svg?v=42" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=42">
+<link rel="icon" href="logo.svg?v=43" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=43">
 </head>
 <body>
 <svg class="svg-defs" aria-hidden="true" focusable="false">
@@ -105,9 +105,11 @@
       <h1>Karaoke JS</h1>
     </div>
     <select id="sample-select" aria-label="Alege melodia"></select>
+    <a id="source-link" href="#" target="_blank" rel="noopener noreferrer" title="Melodia originală pe YouTube" hidden>YouTube ↗</a>
     <div id="countdown" aria-live="polite"></div>
     <div id="timer" aria-label="Timer">0:00.000</div>
     <nav aria-label="Acțiuni player">
+      <button id="btn-share" type="button" aria-label="Dă share la melodie">🔗 <span>Share</span></button>
       <button id="btn-editor" type="button">✏️ <span>Editare</span></button>
       <button id="btn-fullscreen" type="button" aria-label="Ecran complet">⛶</button>
     </nav>
@@ -184,6 +186,6 @@
   </section>
 </aside>
 
-<script src="app.js?v=42"></script>
+<script src="app.js?v=43"></script>
 </body>
 </html>

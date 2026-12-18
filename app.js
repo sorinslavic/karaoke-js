@@ -3692,7 +3692,1202 @@ const SAMPLE16 = {
   ]
 };
 
-const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3, SAMPLE4, SAMPLE5, SAMPLE6, SAMPLE7, SAMPLE8, SAMPLE9, SAMPLE10, SAMPLE11, SAMPLE12, SAMPLE13, SAMPLE14, SAMPLE15, SAMPLE16];
+const SAMPLE17 = {
+  "name": "Lasă-mă, papa, la mare",
+  "prepSeconds": 30.7,
+  "defaultLineSeconds": 2.58,
+  "audio": "ANDRE_AUDIO",
+  "tracks": [
+    {
+      "id": "andreea-b",
+      "name": "ANDREEA B.",
+      "color": "#ff6eaf"
+    },
+    {
+      "id": "andreea-a",
+      "name": "ANDREEA A.",
+      "color": "#a98bff"
+    }
+  ],
+  "rows": [
+    {
+      "andreea-b": "Marea ascunde iubiri ce vin mereu și pleacă",
+      "andreea-a": null,
+      "seconds": 5.15
+    },
+    {
+      "andreea-b": null,
+      "andreea-a": "Uiți când e zi, când e noapte, nu lași timpul să treacă",
+      "seconds": 5.15
+    },
+    {
+      "andreea-b": "Am uitat de școală, stres, plictis, de toate (gata, am ajuns la mare!)",
+      "andreea-a": null,
+      "seconds": 5.15
+    },
+    {
+      "andreea-b": null,
+      "andreea-a": "Stăm îmbrățișați, între noi chitara tremură în șoapte",
+      "seconds": 5.15
+    },
+    {
+      "andreea-b": "Fac ce vreau, iar în jur se simte doar iubire",
+      "andreea-a": null,
+      "seconds": 5.15
+    },
+    {
+      "andreea-b": null,
+      "andreea-a": "Modă fără limite, promisiuni, muzică-n neștire",
+      "seconds": 5.15
+    },
+    {
+      "andreea-b": "Când mă atingi, mă pierd, simt că-nnebunesc (tata nu știe nimic!)",
+      "andreea-a": null,
+      "seconds": 5.15
+    },
+    {
+      "andreea-b": null,
+      "andreea-a": "Tu ești băiatul pe care îl doresc (liberă un pic)",
+      "seconds": 5.15
+    },
+    {
+      "andreea-b": "Lasă-mă, papa, la mare",
+      "andreea-a": "Lasă-mă, papa, la mare",
+      "seconds": 2.58
+    },
+    {
+      "andreea-b": "Vreau distracție și soare",
+      "andreea-a": "Vreau distracție și soare",
+      "seconds": 2.58
+    },
+    {
+      "andreea-b": "M-am îndrăgostit lulea",
+      "andreea-a": "M-am îndrăgostit lulea",
+      "seconds": 2.57
+    },
+    {
+      "andreea-b": "Am aflat ce-i dragostea",
+      "andreea-a": "Am aflat ce-i dragostea",
+      "seconds": 2.58
+    },
+    {
+      "andreea-b": "Ai-ia-ia-ia, la mare",
+      "andreea-a": "Ai-ia-ia-ia, la mare",
+      "seconds": 2.58
+    },
+    {
+      "andreea-b": "Ai-ia-ia-ia, la soare",
+      "andreea-a": "Ai-ia-ia-ia, la soare",
+      "seconds": 2.58
+    },
+    {
+      "andreea-b": "Ai-ia-ia-ia, cu tine",
+      "andreea-a": "Ai-ia-ia-ia, cu tine",
+      "seconds": 2.58
+    },
+    {
+      "andreea-b": "E bine, ehee!",
+      "andreea-a": "E bine, ehee!",
+      "seconds": 2.57
+    },
+    {
+      "andreea-b": null,
+      "andreea-a": null,
+      "seconds": 10.6
+    },
+    {
+      "andreea-b": null,
+      "andreea-a": "Totul e marfă, vacanța asta-i tare",
+      "seconds": 5.15
+    },
+    {
+      "andreea-b": "Mângâieri, clipe dulci și-ntâmplări pe nisipul fin la mare",
+      "andreea-a": null,
+      "seconds": 5.15
+    },
+    {
+      "andreea-b": null,
+      "andreea-a": "Telefonul sună, invitație la bairam",
+      "seconds": 5.15
+    },
+    {
+      "andreea-b": "Vara asta-i plină de iubire, de surprize la care nu visam",
+      "andreea-a": null,
+      "seconds": 4.95
+    },
+    {
+      "andreea-b": "Lasă-mă, papa, la mare",
+      "andreea-a": "Lasă-mă, papa, la mare",
+      "seconds": 2.58
+    },
+    {
+      "andreea-b": "Vreau distracție și soare",
+      "andreea-a": "Vreau distracție și soare",
+      "seconds": 2.58
+    },
+    {
+      "andreea-b": "M-am îndrăgostit lulea",
+      "andreea-a": "M-am îndrăgostit lulea",
+      "seconds": 2.57
+    },
+    {
+      "andreea-b": "Am aflat ce-i dragostea",
+      "andreea-a": "Am aflat ce-i dragostea",
+      "seconds": 2.58
+    },
+    {
+      "andreea-b": "Ai-ia-ia-ia, la mare",
+      "andreea-a": "Ai-ia-ia-ia, la mare",
+      "seconds": 2.57
+    },
+    {
+      "andreea-b": "Ai-ia-ia-ia, la soare",
+      "andreea-a": "Ai-ia-ia-ia, la soare",
+      "seconds": 2.57
+    },
+    {
+      "andreea-b": "Ai-ia-ia-ia, cu tine",
+      "andreea-a": "Ai-ia-ia-ia, cu tine",
+      "seconds": 2.58
+    },
+    {
+      "andreea-b": "E bine, ehee!",
+      "andreea-a": "E bine, ehee!",
+      "seconds": 2.57
+    },
+    {
+      "andreea-b": null,
+      "andreea-a": null,
+      "seconds": 11.4
+    },
+    {
+      "andreea-b": "Simt că trăiesc",
+      "andreea-a": null,
+      "seconds": 4.5
+    },
+    {
+      "andreea-b": null,
+      "andreea-a": "Simt că iubesc",
+      "seconds": 4.8
+    },
+    {
+      "andreea-b": "Alergăm spre nisipul fierbinte, sunt a ta iar",
+      "andreea-a": null,
+      "seconds": 4.7
+    },
+    {
+      "andreea-b": null,
+      "andreea-a": "Zâna mării ne invită în palatul de cleștar",
+      "seconds": 4.8
+    },
+    {
+      "andreea-b": null,
+      "andreea-a": null,
+      "seconds": 13.9
+    },
+    {
+      "andreea-b": "Lasă-mă, papa, la mare",
+      "andreea-a": "Lasă-mă, papa, la mare",
+      "seconds": 2.57
+    },
+    {
+      "andreea-b": "Vreau distracție și soare",
+      "andreea-a": "Vreau distracție și soare",
+      "seconds": 2.58
+    },
+    {
+      "andreea-b": "M-am îndrăgostit lulea",
+      "andreea-a": "M-am îndrăgostit lulea",
+      "seconds": 2.57
+    },
+    {
+      "andreea-b": "Am aflat ce-i dragostea",
+      "andreea-a": "Am aflat ce-i dragostea",
+      "seconds": 2.58
+    },
+    {
+      "andreea-b": "Ai-ia-ia-ia, la mare",
+      "andreea-a": "Ai-ia-ia-ia, la mare",
+      "seconds": 2.57
+    },
+    {
+      "andreea-b": "Ai-ia-ia-ia, la soare",
+      "andreea-a": "Ai-ia-ia-ia, la soare",
+      "seconds": 2.57
+    },
+    {
+      "andreea-b": "Ai-ia-ia-ia, cu tine",
+      "andreea-a": "Ai-ia-ia-ia, cu tine",
+      "seconds": 2.58
+    },
+    {
+      "andreea-b": "E bine, ehee!",
+      "andreea-a": "E bine, ehee!",
+      "seconds": 2.58
+    },
+    {
+      "andreea-b": "Ai-ia-ia-ia, la mare",
+      "andreea-a": "Ai-ia-ia-ia, la mare",
+      "seconds": 2.57
+    },
+    {
+      "andreea-b": "Ai-ia-ia-ia, la soare",
+      "andreea-a": "Ai-ia-ia-ia, la soare",
+      "seconds": 2.58
+    },
+    {
+      "andreea-b": "Ai-ia-ia-ia, cu tine",
+      "andreea-a": "Ai-ia-ia-ia, cu tine",
+      "seconds": 2.57
+    },
+    {
+      "andreea-b": "E bine, ehee!",
+      "andreea-a": "E bine, ehee!",
+      "seconds": 2.57
+    },
+    {
+      "andreea-b": null,
+      "andreea-a": null,
+      "seconds": 2.16
+    }
+  ]
+};
+
+const SAMPLE18 = {
+  "name": "Amintirile",
+  "prepSeconds": 13.59,
+  "defaultLineSeconds": 3.5,
+  "audio": "TREI_SE_AUDIO",
+  "tracks": [
+    {
+      "id": "grup1",
+      "name": "GRUP 1",
+      "color": "#50afff"
+    },
+    {
+      "id": "grup2",
+      "name": "GRUP 2",
+      "color": "#ffc857"
+    },
+    {
+      "id": "grup3",
+      "name": "GRUP 3",
+      "color": "#a98bff"
+    }
+  ],
+  "rows": [
+    {
+      "grup1": "Amintirile mă chinuiesc",
+      "grup2": "Amintirile mă chinuiesc",
+      "grup3": "Amintirile mă chinuiesc",
+      "seconds": 2.5
+    },
+    {
+      "grup1": "Amintirile mă răscolesc, nu mai rezist",
+      "grup2": "Amintirile mă răscolesc, nu mai rezist",
+      "grup3": "Amintirile mă răscolesc, nu mai rezist",
+      "seconds": 4.68
+    },
+    {
+      "grup1": "Amintirile mă chinuiesc",
+      "grup2": "Amintirile mă chinuiesc",
+      "grup3": "Amintirile mă chinuiesc",
+      "seconds": 2.44
+    },
+    {
+      "grup1": "Amintirile mă răscolesc, nu mai rezist",
+      "grup2": "Amintirile mă răscolesc, nu mai rezist",
+      "grup3": "Amintirile mă răscolesc, nu mai rezist",
+      "seconds": 4.94
+    },
+    {
+      "grup1": null,
+      "grup2": null,
+      "grup3": null,
+      "seconds": 20.3
+    },
+    {
+      "grup1": "Tu n-ai știut cât am suferit",
+      "grup2": "Tu n-ai știut cât am suferit",
+      "grup3": "Tu n-ai știut cât am suferit",
+      "seconds": 4.64
+    },
+    {
+      "grup1": "Singur să trăiesc din amintiri",
+      "grup2": "Singur să trăiesc din amintiri",
+      "grup3": "Singur să trăiesc din amintiri",
+      "seconds": 4.64
+    },
+    {
+      "grup1": "Tu n-ai știut cât am suferit",
+      "grup2": "Tu n-ai știut cât am suferit",
+      "grup3": "Tu n-ai știut cât am suferit",
+      "seconds": 4.64
+    },
+    {
+      "grup1": "Singur să trăiesc din amintiri",
+      "grup2": "Singur să trăiesc din amintiri",
+      "grup3": "Singur să trăiesc din amintiri",
+      "seconds": 6.08
+    },
+    {
+      "grup1": "Amintirile îmi dau mereu fiori",
+      "grup2": null,
+      "grup3": null,
+      "seconds": 2.24
+    },
+    {
+      "grup1": null,
+      "grup2": "Amintirile mă răscolesc uneori",
+      "grup3": null,
+      "seconds": 2.32
+    },
+    {
+      "grup1": null,
+      "grup2": null,
+      "grup3": "Cât timp ai fost cu mine, am crezut că m-ai iubit",
+      "seconds": 2.4
+    },
+    {
+      "grup1": "Ai făcut ce-ai vrut din mine, m-ai amăgit",
+      "grup2": null,
+      "grup3": null,
+      "seconds": 2.68
+    },
+    {
+      "grup1": null,
+      "grup2": "De ce oare m-ai iubit doar pentru bani?",
+      "grup3": null,
+      "seconds": 2.44
+    },
+    {
+      "grup1": null,
+      "grup2": null,
+      "grup3": "De ce oare am pierdut atâția ani?",
+      "seconds": 1.56
+    },
+    {
+      "grup1": "Visai doar bani, trăiai pentru bani",
+      "grup2": null,
+      "grup3": null,
+      "seconds": 2.4
+    },
+    {
+      "grup1": null,
+      "grup2": "Dorința ta, lege pentru mine, te iubeam",
+      "grup3": null,
+      "seconds": 2.8
+    },
+    {
+      "grup1": "Amintirile mă chinuiesc",
+      "grup2": "Amintirile mă chinuiesc",
+      "grup3": "Amintirile mă chinuiesc",
+      "seconds": 3.16
+    },
+    {
+      "grup1": "Amintirile mă răscolesc, nu mai rezist",
+      "grup2": "Amintirile mă răscolesc, nu mai rezist",
+      "grup3": "Amintirile mă răscolesc, nu mai rezist",
+      "seconds": 5.6
+    },
+    {
+      "grup1": "Fără ea triste sunt nopțile",
+      "grup2": "Fără ea triste sunt nopțile",
+      "grup3": "Fără ea triste sunt nopțile",
+      "seconds": 4.08
+    },
+    {
+      "grup1": "Astăzi mi-au rămas doar amintirile",
+      "grup2": "Astăzi mi-au rămas doar amintirile",
+      "grup3": "Astăzi mi-au rămas doar amintirile",
+      "seconds": 5.56
+    },
+    {
+      "grup1": "Tu n-ai știut cât am suferit",
+      "grup2": "Tu n-ai știut cât am suferit",
+      "grup3": "Tu n-ai știut cât am suferit",
+      "seconds": 4.64
+    },
+    {
+      "grup1": "Singur să trăiesc din amintiri",
+      "grup2": "Singur să trăiesc din amintiri",
+      "grup3": "Singur să trăiesc din amintiri",
+      "seconds": 4.4
+    },
+    {
+      "grup1": "Tu n-ai știut cât am suferit",
+      "grup2": "Tu n-ai știut cât am suferit",
+      "grup3": "Tu n-ai știut cât am suferit",
+      "seconds": 4.76
+    },
+    {
+      "grup1": "Singur să trăiesc din amintiri",
+      "grup2": "Singur să trăiesc din amintiri",
+      "grup3": "Singur să trăiesc din amintiri",
+      "seconds": 6.12
+    },
+    {
+      "grup1": null,
+      "grup2": null,
+      "grup3": "Amintirile nu mă lasă să trăiesc",
+      "seconds": 2.12
+    },
+    {
+      "grup1": null,
+      "grup2": "Amintirile nu-mi dau voie să iubesc",
+      "grup3": null,
+      "seconds": 2.64
+    },
+    {
+      "grup1": "Tot ce-a fost mai scump, tot ce-ai vrut ți-am dat",
+      "grup2": null,
+      "grup3": null,
+      "seconds": 2.24
+    },
+    {
+      "grup1": null,
+      "grup2": null,
+      "grup3": "Zâmbetul tău perfid m-a înșelat",
+      "seconds": 2.72
+    },
+    {
+      "grup1": null,
+      "grup2": "De ce oare m-ai iubit doar pentru bani?",
+      "grup3": null,
+      "seconds": 2.28
+    },
+    {
+      "grup1": "De ce oare am pierdut atâția ani?",
+      "grup2": null,
+      "grup3": null,
+      "seconds": 2.04
+    },
+    {
+      "grup1": null,
+      "grup2": null,
+      "grup3": "Visai doar bani, trăiai pentru bani",
+      "seconds": 2.04
+    },
+    {
+      "grup1": null,
+      "grup2": "Atât de mult am ținut la tine, sufeream",
+      "grup3": null,
+      "seconds": 3.52
+    },
+    {
+      "grup1": "Amintirile mă chinuiesc",
+      "grup2": "Amintirile mă chinuiesc",
+      "grup3": "Amintirile mă chinuiesc",
+      "seconds": 3.44
+    },
+    {
+      "grup1": "Amintirile mă răscolesc, nu mai rezist",
+      "grup2": "Amintirile mă răscolesc, nu mai rezist",
+      "grup3": "Amintirile mă răscolesc, nu mai rezist",
+      "seconds": 5.28
+    },
+    {
+      "grup1": "Fără ea triste sunt nopțile",
+      "grup2": "Fără ea triste sunt nopțile",
+      "grup3": "Fără ea triste sunt nopțile",
+      "seconds": 3.8
+    },
+    {
+      "grup1": "Astăzi mi-au rămas doar amintirile",
+      "grup2": "Astăzi mi-au rămas doar amintirile",
+      "grup3": "Astăzi mi-au rămas doar amintirile",
+      "seconds": 5.08
+    },
+    {
+      "grup1": "Tu n-ai știut cât am suferit",
+      "grup2": "Tu n-ai știut cât am suferit",
+      "grup3": "Tu n-ai știut cât am suferit",
+      "seconds": 4.64
+    },
+    {
+      "grup1": "Singur să trăiesc din amintiri",
+      "grup2": "Singur să trăiesc din amintiri",
+      "grup3": "Singur să trăiesc din amintiri",
+      "seconds": 5.12
+    },
+    {
+      "grup1": "Tu n-ai știut cât am suferit",
+      "grup2": "Tu n-ai știut cât am suferit",
+      "grup3": "Tu n-ai știut cât am suferit",
+      "seconds": 4.64
+    },
+    {
+      "grup1": "Singur să trăiesc din amintiri",
+      "grup2": "Singur să trăiesc din amintiri",
+      "grup3": "Singur să trăiesc din amintiri",
+      "seconds": 4.02
+    },
+    {
+      "grup1": null,
+      "grup2": null,
+      "grup3": null,
+      "seconds": 18.14
+    },
+    {
+      "grup1": "Tu n-ai știut cât am suferit",
+      "grup2": "Tu n-ai știut cât am suferit",
+      "grup3": "Tu n-ai știut cât am suferit",
+      "seconds": 4.68
+    },
+    {
+      "grup1": "Singur să trăiesc din amintiri",
+      "grup2": "Singur să trăiesc din amintiri",
+      "grup3": "Singur să trăiesc din amintiri",
+      "seconds": 4.6
+    },
+    {
+      "grup1": "Tu n-ai știut cât am suferit",
+      "grup2": "Tu n-ai știut cât am suferit",
+      "grup3": "Tu n-ai știut cât am suferit",
+      "seconds": 4.56
+    },
+    {
+      "grup1": "Singur să trăiesc din amintiri",
+      "grup2": "Singur să trăiesc din amintiri",
+      "grup3": "Singur să trăiesc din amintiri",
+      "seconds": 4.64
+    },
+    {
+      "grup1": "N-ai știut, tu n-ai știut",
+      "grup2": "N-ai știut, tu n-ai știut",
+      "grup3": "N-ai știut, tu n-ai știut",
+      "seconds": 3.82
+    },
+    {
+      "grup1": "Tu n-ai știut, tu n-ai știut",
+      "grup2": "Tu n-ai știut, tu n-ai știut",
+      "grup3": "Tu n-ai știut, tu n-ai știut",
+      "seconds": 4.14
+    },
+    {
+      "grup1": "Tu n-ai știut, tu n-ai știut",
+      "grup2": "Tu n-ai știut, tu n-ai știut",
+      "grup3": "Tu n-ai știut, tu n-ai știut",
+      "seconds": 4.68
+    },
+    {
+      "grup1": "Singur să trăiesc din amintiri",
+      "grup2": "Singur să trăiesc din amintiri",
+      "grup3": "Singur să trăiesc din amintiri",
+      "seconds": 5.41
+    },
+    {
+      "grup1": null,
+      "grup2": null,
+      "grup3": null,
+      "seconds": 7.16
+    }
+  ]
+};
+
+const SAMPLE19 = {
+  "name": "Dragostea din tei",
+  "prepSeconds": 1.44,
+  "defaultLineSeconds": 1.85,
+  "audio": "OZONE_AUDIO",
+  "tracks": [
+    {
+      "id": "dan",
+      "name": "DAN",
+      "color": "#50afff"
+    },
+    {
+      "id": "radu",
+      "name": "RADU",
+      "color": "#ffc857"
+    },
+    {
+      "id": "arsenie",
+      "name": "ARSENIE",
+      "color": "#a98bff"
+    }
+  ],
+  "rows": [
+    {
+      "dan": "Ma-ia-hi",
+      "radu": "Ma-ia-hi",
+      "arsenie": "Ma-ia-hi",
+      "seconds": 1.78
+    },
+    {
+      "dan": "Ma-ia-hu",
+      "radu": "Ma-ia-hu",
+      "arsenie": "Ma-ia-hu",
+      "seconds": 1.91
+    },
+    {
+      "dan": "Ma-ia-ha",
+      "radu": "Ma-ia-ha",
+      "arsenie": "Ma-ia-ha",
+      "seconds": 1.8
+    },
+    {
+      "dan": "Ma-ia-ha-ha",
+      "radu": "Ma-ia-ha-ha",
+      "arsenie": "Ma-ia-ha-ha",
+      "seconds": 1.82
+    },
+    {
+      "dan": "Ma-ia-hi",
+      "radu": "Ma-ia-hi",
+      "arsenie": "Ma-ia-hi",
+      "seconds": 1.73
+    },
+    {
+      "dan": "Ma-ia-hu",
+      "radu": "Ma-ia-hu",
+      "arsenie": "Ma-ia-hu",
+      "seconds": 1.94
+    },
+    {
+      "dan": "Ma-ia-ha",
+      "radu": "Ma-ia-ha",
+      "arsenie": "Ma-ia-ha",
+      "seconds": 1.79
+    },
+    {
+      "dan": "Ma-ia-ha-ha",
+      "radu": "Ma-ia-ha-ha",
+      "arsenie": "Ma-ia-ha-ha",
+      "seconds": 1.8
+    },
+    {
+      "dan": "Ma-ia-hi",
+      "radu": "Ma-ia-hi",
+      "arsenie": "Ma-ia-hi",
+      "seconds": 1.76
+    },
+    {
+      "dan": "Ma-ia-hu",
+      "radu": "Ma-ia-hu",
+      "arsenie": "Ma-ia-hu",
+      "seconds": 2.02
+    },
+    {
+      "dan": "Ma-ia-ha",
+      "radu": "Ma-ia-ha",
+      "arsenie": "Ma-ia-ha",
+      "seconds": 1.78
+    },
+    {
+      "dan": "Ma-ia-ha-ha",
+      "radu": "Ma-ia-ha-ha",
+      "arsenie": "Ma-ia-ha-ha",
+      "seconds": 1.85
+    },
+    {
+      "dan": "Ma-ia-hi",
+      "radu": "Ma-ia-hi",
+      "arsenie": "Ma-ia-hi",
+      "seconds": 1.84
+    },
+    {
+      "dan": "Ma-ia-hu",
+      "radu": "Ma-ia-hu",
+      "arsenie": "Ma-ia-hu",
+      "seconds": 1.94
+    },
+    {
+      "dan": "Ma-ia-ha",
+      "radu": "Ma-ia-ha",
+      "arsenie": "Ma-ia-ha",
+      "seconds": 2.03
+    },
+    {
+      "dan": "Ma-ia-ha-ha",
+      "radu": "Ma-ia-ha-ha",
+      "arsenie": "Ma-ia-ha-ha",
+      "seconds": 3.85
+    },
+    {
+      "dan": "Alo? Salut!",
+      "radu": null,
+      "arsenie": null,
+      "seconds": 3.86
+    },
+    {
+      "dan": "Sunt eu, un haiduc",
+      "radu": null,
+      "arsenie": null,
+      "seconds": 3.36
+    },
+    {
+      "dan": null,
+      "radu": "Și te rog",
+      "arsenie": null,
+      "seconds": 1.91
+    },
+    {
+      "dan": null,
+      "radu": "Iubirea mea primește",
+      "arsenie": null,
+      "seconds": 3.55
+    },
+    {
+      "dan": null,
+      "radu": "Fericirea",
+      "arsenie": null,
+      "seconds": 2.27
+    },
+    {
+      "dan": null,
+      "radu": null,
+      "arsenie": "Alo? Alo!",
+      "seconds": 3.59
+    },
+    {
+      "dan": null,
+      "radu": null,
+      "arsenie": "Sunt eu, Picasso",
+      "seconds": 3.12
+    },
+    {
+      "dan": "Ți-am dat beep",
+      "radu": null,
+      "arsenie": null,
+      "seconds": 2.22
+    },
+    {
+      "dan": "Și sunt voinic",
+      "radu": null,
+      "arsenie": null,
+      "seconds": 1.59
+    },
+    {
+      "dan": "Dar să știi nu-ți cer nimic",
+      "radu": null,
+      "arsenie": null,
+      "seconds": 3.62
+    },
+    {
+      "dan": "Vrei să pleci dar",
+      "radu": "Vrei să pleci dar",
+      "arsenie": "Vrei să pleci dar",
+      "seconds": 2.07
+    },
+    {
+      "dan": "Nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă iei",
+      "seconds": 1.77
+    },
+    {
+      "dan": "Nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă iei",
+      "seconds": 1.76
+    },
+    {
+      "dan": "Nu mă, nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă, nu mă iei",
+      "seconds": 1.81
+    },
+    {
+      "dan": "Chipul tău",
+      "radu": "Chipul tău",
+      "arsenie": "Chipul tău",
+      "seconds": 1.42
+    },
+    {
+      "dan": "Și dragostea din tei",
+      "radu": "Și dragostea din tei",
+      "arsenie": "Și dragostea din tei",
+      "seconds": 2.35
+    },
+    {
+      "dan": "Mi-amintesc de ochii tăi",
+      "radu": "Mi-amintesc de ochii tăi",
+      "arsenie": "Mi-amintesc de ochii tăi",
+      "seconds": 3.81
+    },
+    {
+      "dan": "Vrei să pleci dar",
+      "radu": "Vrei să pleci dar",
+      "arsenie": "Vrei să pleci dar",
+      "seconds": 1.83
+    },
+    {
+      "dan": "Nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă iei",
+      "seconds": 1.66
+    },
+    {
+      "dan": "Nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă iei",
+      "seconds": 1.84
+    },
+    {
+      "dan": "Nu mă, nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă, nu mă iei",
+      "seconds": 1.88
+    },
+    {
+      "dan": "Chipul tău",
+      "radu": "Chipul tău",
+      "arsenie": "Chipul tău",
+      "seconds": 1.45
+    },
+    {
+      "dan": "Și dragostea din tei",
+      "radu": "Și dragostea din tei",
+      "arsenie": "Și dragostea din tei",
+      "seconds": 2.34
+    },
+    {
+      "dan": "Mi-amintesc de ochii tăi",
+      "radu": "Mi-amintesc de ochii tăi",
+      "arsenie": "Mi-amintesc de ochii tăi",
+      "seconds": 4.02
+    },
+    {
+      "dan": null,
+      "radu": "Te sun",
+      "arsenie": null,
+      "seconds": 1.89
+    },
+    {
+      "dan": null,
+      "radu": "Să-ți spun",
+      "arsenie": null,
+      "seconds": 1.91
+    },
+    {
+      "dan": null,
+      "radu": "Ce simt acum",
+      "arsenie": null,
+      "seconds": 3.68
+    },
+    {
+      "dan": null,
+      "radu": null,
+      "arsenie": "Alo, iubirea mea",
+      "seconds": 3.43
+    },
+    {
+      "dan": null,
+      "radu": null,
+      "arsenie": "Sunt eu, fericirea",
+      "seconds": 3.84
+    },
+    {
+      "dan": "Alo? Alo!",
+      "radu": null,
+      "arsenie": null,
+      "seconds": 3.62
+    },
+    {
+      "dan": "Sunt iarași eu",
+      "radu": null,
+      "arsenie": null,
+      "seconds": 1.68
+    },
+    {
+      "dan": "Picasso",
+      "radu": null,
+      "arsenie": null,
+      "seconds": 1.5
+    },
+    {
+      "dan": null,
+      "radu": "Ți-am dat beep",
+      "arsenie": null,
+      "seconds": 2.37
+    },
+    {
+      "dan": null,
+      "radu": "Și sunt voinic",
+      "arsenie": null,
+      "seconds": 1.39
+    },
+    {
+      "dan": null,
+      "radu": "Dar să știi nu-ți cer nimic",
+      "arsenie": null,
+      "seconds": 3.35
+    },
+    {
+      "dan": "Vrei să pleci dar",
+      "radu": "Vrei să pleci dar",
+      "arsenie": "Vrei să pleci dar",
+      "seconds": 2.35
+    },
+    {
+      "dan": "Nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă iei",
+      "seconds": 1.87
+    },
+    {
+      "dan": "Nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă iei",
+      "seconds": 1.88
+    },
+    {
+      "dan": "Nu mă, nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă, nu mă iei",
+      "seconds": 1.76
+    },
+    {
+      "dan": "Chipul tău",
+      "radu": "Chipul tău",
+      "arsenie": "Chipul tău",
+      "seconds": 1.37
+    },
+    {
+      "dan": "Și dragostea din tei",
+      "radu": "Și dragostea din tei",
+      "arsenie": "Și dragostea din tei",
+      "seconds": 2.41
+    },
+    {
+      "dan": "Mi-amintesc de ochii tăi",
+      "radu": "Mi-amintesc de ochii tăi",
+      "arsenie": "Mi-amintesc de ochii tăi",
+      "seconds": 3.52
+    },
+    {
+      "dan": "Vrei să pleci dar",
+      "radu": "Vrei să pleci dar",
+      "arsenie": "Vrei să pleci dar",
+      "seconds": 2.13
+    },
+    {
+      "dan": "Nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă iei",
+      "seconds": 1.66
+    },
+    {
+      "dan": "Nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă iei",
+      "seconds": 1.75
+    },
+    {
+      "dan": "Nu mă, nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă, nu mă iei",
+      "seconds": 1.75
+    },
+    {
+      "dan": "Chipul tău",
+      "radu": "Chipul tău",
+      "arsenie": "Chipul tău",
+      "seconds": 1.5
+    },
+    {
+      "dan": "Și dragostea din tei",
+      "radu": "Și dragostea din tei",
+      "arsenie": "Și dragostea din tei",
+      "seconds": 2.35
+    },
+    {
+      "dan": "Mi-amintesc de ochii tăi",
+      "radu": "Mi-amintesc de ochii tăi",
+      "arsenie": "Mi-amintesc de ochii tăi",
+      "seconds": 3.7
+    },
+    {
+      "dan": "Ma-ia-hi",
+      "radu": "Ma-ia-hi",
+      "arsenie": "Ma-ia-hi",
+      "seconds": 1.86
+    },
+    {
+      "dan": "Ma-ia-hu",
+      "radu": "Ma-ia-hu",
+      "arsenie": "Ma-ia-hu",
+      "seconds": 1.8
+    },
+    {
+      "dan": "Ma-ia-ha",
+      "radu": "Ma-ia-ha",
+      "arsenie": "Ma-ia-ha",
+      "seconds": 1.76
+    },
+    {
+      "dan": "Ma-ia-ha-ha",
+      "radu": "Ma-ia-ha-ha",
+      "arsenie": "Ma-ia-ha-ha",
+      "seconds": 2.02
+    },
+    {
+      "dan": "Ma-ia-hi",
+      "radu": "Ma-ia-hi",
+      "arsenie": "Ma-ia-hi",
+      "seconds": 1.84
+    },
+    {
+      "dan": "Ma-ia-hu",
+      "radu": "Ma-ia-hu",
+      "arsenie": "Ma-ia-hu",
+      "seconds": 1.78
+    },
+    {
+      "dan": "Ma-ia-ha",
+      "radu": "Ma-ia-ha",
+      "arsenie": "Ma-ia-ha",
+      "seconds": 1.8
+    },
+    {
+      "dan": "Ma-ia-ha-ha",
+      "radu": "Ma-ia-ha-ha",
+      "arsenie": "Ma-ia-ha-ha",
+      "seconds": 1.95
+    },
+    {
+      "dan": "Ma-ia-hi",
+      "radu": "Ma-ia-hi",
+      "arsenie": "Ma-ia-hi",
+      "seconds": 1.86
+    },
+    {
+      "dan": "Ma-ia-hu",
+      "radu": "Ma-ia-hu",
+      "arsenie": "Ma-ia-hu",
+      "seconds": 1.74
+    },
+    {
+      "dan": "Ma-ia-ha",
+      "radu": "Ma-ia-ha",
+      "arsenie": "Ma-ia-ha",
+      "seconds": 1.99
+    },
+    {
+      "dan": "Ma-ia-ha-ha",
+      "radu": "Ma-ia-ha-ha",
+      "arsenie": "Ma-ia-ha-ha",
+      "seconds": 1.77
+    },
+    {
+      "dan": "Ma-ia-hi",
+      "radu": "Ma-ia-hi",
+      "arsenie": "Ma-ia-hi",
+      "seconds": 2.02
+    },
+    {
+      "dan": "Ma-ia-hu",
+      "radu": "Ma-ia-hu",
+      "arsenie": "Ma-ia-hu",
+      "seconds": 1.69
+    },
+    {
+      "dan": "Ma-ia-ha",
+      "radu": "Ma-ia-ha",
+      "arsenie": "Ma-ia-ha",
+      "seconds": 1.75
+    },
+    {
+      "dan": "Ma-ia-ha-ha",
+      "radu": "Ma-ia-ha-ha",
+      "arsenie": "Ma-ia-ha-ha",
+      "seconds": 1.9
+    },
+    {
+      "dan": "Vrei să pleci dar",
+      "radu": "Vrei să pleci dar",
+      "arsenie": "Vrei să pleci dar",
+      "seconds": 2.05
+    },
+    {
+      "dan": "Nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă iei",
+      "seconds": 1.79
+    },
+    {
+      "dan": "Nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă iei",
+      "seconds": 1.88
+    },
+    {
+      "dan": "Nu mă, nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă, nu mă iei",
+      "seconds": 1.92
+    },
+    {
+      "dan": "Chipul tău",
+      "radu": "Chipul tău",
+      "arsenie": "Chipul tău",
+      "seconds": 1.25
+    },
+    {
+      "dan": "Și dragostea din tei",
+      "radu": "Și dragostea din tei",
+      "arsenie": "Și dragostea din tei",
+      "seconds": 2.25
+    },
+    {
+      "dan": "Mi-amintesc de ochii tăi",
+      "radu": "Mi-amintesc de ochii tăi",
+      "arsenie": "Mi-amintesc de ochii tăi",
+      "seconds": 3.72
+    },
+    {
+      "dan": "Vrei să pleci dar",
+      "radu": "Vrei să pleci dar",
+      "arsenie": "Vrei să pleci dar",
+      "seconds": 1.88
+    },
+    {
+      "dan": "Nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă iei",
+      "seconds": 1.79
+    },
+    {
+      "dan": "Nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă iei",
+      "seconds": 1.88
+    },
+    {
+      "dan": "Nu mă, nu mă, nu mă iei",
+      "radu": "Nu mă, nu mă, nu mă iei",
+      "arsenie": "Nu mă, nu mă, nu mă iei",
+      "seconds": 1.81
+    },
+    {
+      "dan": "Chipul tău",
+      "radu": "Chipul tău",
+      "arsenie": "Chipul tău",
+      "seconds": 1.46
+    },
+    {
+      "dan": "Și dragostea din tei",
+      "radu": "Și dragostea din tei",
+      "arsenie": "Și dragostea din tei",
+      "seconds": 2.28
+    },
+    {
+      "dan": "Mi-amintesc de ochii tăi",
+      "radu": "Mi-amintesc de ochii tăi",
+      "arsenie": "Mi-amintesc de ochii tăi",
+      "seconds": 2.9
+    },
+    {
+      "dan": null,
+      "radu": null,
+      "arsenie": null,
+      "seconds": 3.46
+    }
+  ]
+};
+
+const SAMPLES = [SAMPLE, SAMPLE2, SAMPLE3, SAMPLE4, SAMPLE5, SAMPLE6, SAMPLE7, SAMPLE8, SAMPLE9, SAMPLE10, SAMPLE11, SAMPLE12, SAMPLE13, SAMPLE14, SAMPLE15, SAMPLE16, SAMPLE17, SAMPLE18, SAMPLE19];
 
 // Catalog: tagurile sunt neexclusive. O melodie poate fi, de exemplu,
 // simultan pop + colind + baladă + muzică românească.
@@ -3713,21 +4908,24 @@ const TAG_DEFS = [
 ];
 const CATALOG_META = [
   { artist: "Colind tradițional românesc", duration: 69.6, icon: "⭐", tags: ["colinde", "romaneasca", "traditional"] },
-  { artist: "Colind tradițional românesc", duration: 195.06, icon: "✨", tags: ["colinde", "romaneasca", "traditional", "balade"] },
-  { artist: "Colind tradițional românesc", duration: 76.93, icon: "🔔", tags: ["colinde", "romaneasca", "traditional"] },
-  { artist: "Colind internațional", duration: 98.20, icon: "🛷", tags: ["colinde", "pop", "international", "petrecere"] },
-  { artist: "Colind tradițional românesc", duration: 161.64, icon: "🌟", tags: ["colinde", "romaneasca", "traditional", "balade"] },
-  { artist: "Wham!", duration: 278.45, icon: "💔", tags: ["pop", "colinde", "international", "balade"] },
-  { artist: "Colind tradițional românesc", duration: 146.05, icon: "🚪", tags: ["colinde", "romaneasca", "traditional"] },
-  { artist: "Colind tradițional românesc", duration: 213.21, icon: "🌿", tags: ["colinde", "romaneasca", "traditional", "folk"] },
-  { artist: "Fuego", duration: 198.95, icon: "🎄", tags: ["colinde", "romaneasca", "pop", "balade"] },
-  { artist: "Toni de la Brașov", duration: 173.57, icon: "🎅", tags: ["colinde", "romaneasca", "petrecere", "manele"] },
-  { artist: "Ștefan Hrușcă", duration: 233.52, icon: "🏠", tags: ["colinde", "romaneasca", "traditional", "folk"] },
-  { artist: "Colind tradițional românesc", duration: 113.78, icon: "🐑", tags: ["colinde", "romaneasca", "traditional", "balade"] },
-  { artist: "Colind românesc", duration: 91.97, icon: "🎹", tags: ["colinde", "romaneasca", "traditional"] },
-  { artist: "José Feliciano", duration: 181.32, icon: "🌞", tags: ["colinde", "pop", "international", "petrecere"] },
-  { artist: "B.U.G. Mafia feat. Villy", duration: 302.16, icon: "🏙️", tags: ["hip-hop", "romaneasca", "anii-2000"], nsfw: true },
-  { artist: "Paula Seling", duration: 182.35, icon: "❄️", tags: ["colinde", "romaneasca", "pop", "balade"] },
+  { artist: "Colind tradițional românesc", duration: 195.06, icon: "✨", source: "https://www.youtube.com/watch?v=HN5rPAxE0nY", tags: ["colinde", "romaneasca", "traditional", "balade"] },
+  { artist: "Colind tradițional românesc", duration: 76.93, icon: "🔔", source: "https://www.youtube.com/watch?v=RBpuRFZXnQ0", tags: ["colinde", "romaneasca", "traditional"] },
+  { artist: "Colind internațional", duration: 98.20, icon: "🛷", source: "https://www.youtube.com/watch?v=I0wt0SCc47c", tags: ["colinde", "pop", "international", "petrecere"] },
+  { artist: "Colind tradițional românesc", duration: 161.64, icon: "🌟", source: "https://www.youtube.com/watch?v=GITHbkqIxhs", tags: ["colinde", "romaneasca", "traditional", "balade"] },
+  { artist: "Wham!", duration: 278.45, icon: "💔", source: "https://www.youtube.com/watch?v=JRNs1yGfbsU", tags: ["pop", "colinde", "international", "balade"] },
+  { artist: "Colind tradițional românesc", duration: 146.05, icon: "🚪", source: "https://www.youtube.com/watch?v=qoPusSJuBMA", tags: ["colinde", "romaneasca", "traditional"] },
+  { artist: "Colind tradițional românesc", duration: 213.21, icon: "🌿", source: "https://www.youtube.com/watch?v=NozSVu3ae_I", tags: ["colinde", "romaneasca", "traditional", "folk"] },
+  { artist: "Fuego", duration: 198.95, icon: "🎄", source: "https://www.youtube.com/watch?v=OQ4adis20SM", tags: ["colinde", "romaneasca", "pop", "balade"] },
+  { artist: "Toni de la Brașov", duration: 173.57, icon: "🎅", source: "https://www.youtube.com/watch?v=kre7sv5XKbQ", tags: ["colinde", "romaneasca", "petrecere", "manele"] },
+  { artist: "Ștefan Hrușcă", duration: 233.52, icon: "🏠", source: "https://www.youtube.com/watch?v=nGh2l2l4I9s", tags: ["colinde", "romaneasca", "traditional", "folk"] },
+  { artist: "Colind tradițional românesc", duration: 113.78, icon: "🐑", source: "https://www.youtube.com/watch?v=Vyaqojj8edc", tags: ["colinde", "romaneasca", "traditional", "balade"] },
+  { artist: "Colind românesc", duration: 91.97, icon: "🎹", source: "https://www.youtube.com/watch?v=52oinJMvJLg", tags: ["colinde", "romaneasca", "traditional"] },
+  { artist: "José Feliciano", duration: 181.32, icon: "🌞", source: "https://www.youtube.com/watch?v=anzjkjbmOJc", tags: ["colinde", "pop", "international", "petrecere"] },
+  { artist: "B.U.G. Mafia feat. Villy", duration: 302.16, icon: "🏙️", source: "https://www.youtube.com/watch?v=jHFPjFQT-tw", tags: ["hip-hop", "romaneasca", "anii-2000"], nsfw: true },
+  { artist: "Paula Seling", duration: 182.35, icon: "❄️", source: "https://www.youtube.com/watch?v=cM3-FwvH7i4", tags: ["colinde", "romaneasca", "pop", "balade"] },
+  { artist: "Andre", duration: 221.27, icon: "🏖️", source: "https://www.youtube.com/watch?v=lMyL7JjVIWU", tags: ["anii-2000", "pop", "romaneasca", "petrecere"] },
+  { artist: "3 Sud Est", duration: 243.06, icon: "💭", source: "https://www.youtube.com/watch?v=AadJC7Iv_vs", tags: ["anii-2000", "pop", "romaneasca", "balade"] },
+  { artist: "O-Zone", duration: 212.69, icon: "🌳", source: "https://www.youtube.com/watch?v=_GrHLm2ZYis", tags: ["anii-2000", "pop", "romaneasca", "petrecere", "international"] },
 ];
 const STORAGE_KEY = "karaoke-js-configs";
 let config = structuredClone(SAMPLE);
@@ -3889,6 +5087,9 @@ const AUDIO_FILES = {
   FELIZ_AUDIO: "audio-feliz-navidad.js?v=38",
   BUG_MAFIA_AUDIO: "audio-bug-mafia.js?v=38",
   COLINDAM_AUDIO: "audio-colindam.js?v=40",
+  ANDRE_AUDIO: "audio-andre.js?v=43",
+  TREI_SE_AUDIO: "audio-3-sud-est.js?v=43",
+  OZONE_AUDIO: "audio-o-zone.js?v=43",
 };
 const audioLoads = {};
 function loadAudioFile(key) {
@@ -4223,6 +5424,7 @@ const homeView = $("home-view"), playerView = $("player-view");
 const catalogSearch = $("catalog-search"), tagFilters = $("tag-filters");
 const songGrid = $("song-grid"), catalogCount = $("catalog-count"), catalogEmpty = $("catalog-empty");
 const nsfwToggle = $("nsfw-toggle"), nsfwModal = $("nsfw-modal"), nsfwForm = $("nsfw-form");
+const sourceLink = $("source-link");
 const nsfwAnswer = $("nsfw-answer"), nsfwError = $("nsfw-error");
 const NSFW_SESSION_KEY = "karaoke-js-nsfw-unlocked";
 let currentSampleIndex = 0;
@@ -4241,6 +5443,19 @@ const normalizeText = (value) => String(value ?? "")
   .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
   .toLowerCase().trim();
 const tagLabel = (id) => TAG_DEFS.find((tag) => tag.id === id)?.label ?? id;
+// Link direct la melodie: #/melodie/<slug>, ca să poată fi dat share.
+const songSlug = (index) => normalizeText(SAMPLES[index].name).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const songIndexFromHash = () => {
+  const match = location.hash.match(/^#\/melodie\/([a-z0-9-]+)$/);
+  if (!match) return null;
+  const index = SAMPLES.findIndex((_, i) => songSlug(i) === match[1]);
+  return index >= 0 ? index : null;
+};
+let routingFromHash = false;
+function setSongHash(index) {
+  const hash = index == null ? "" : "#/melodie/" + songSlug(index);
+  if (location.hash !== hash) history.pushState(null, "", location.pathname + location.search + hash);
+}
 const isNsfwUnlocked = () => {
   try { return sessionStorage.getItem(NSFW_SESSION_KEY) === "1"; }
   catch { return false; }
@@ -4262,9 +5477,16 @@ function showHome() {
   playerView.hidden = true;
   homeView.hidden = false;
   document.title = "Karaoke JS — cântă pe voci";
+  if (!routingFromHash) setSongHash(null);
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
+function updateSourceLink(index = currentSampleIndex) {
+  const source = CATALOG_META[index]?.source;
+  sourceLink.hidden = !source;
+  if (source) sourceLink.href = source;
+}
 function showPlayer() {
+  updateSourceLink();
   homeView.hidden = true;
   playerView.hidden = false;
   document.title = config.name + " · Karaoke JS";
@@ -4279,6 +5501,7 @@ function openSong(index) {
   currentSampleIndex = index;
   sampleSelect.value = String(index);
   applyConfig(SAMPLES[index]);
+  if (!routingFromHash) setSongHash(index);
   showPlayer();
 }
 function openNsfwGate(songIndex = null) {
@@ -4360,7 +5583,6 @@ function renderCatalog() {
     for (const tagId of meta.tags) tags.appendChild(el("span", "song-tag", tagLabel(tagId)));
     if (meta.nsfw) tags.appendChild(el("span", "song-tag", "18+ · NSFW"));
     card.appendChild(tags);
-    card.appendChild(el("span", "song-action", locked ? "🔒 Deblochează cu întrebarea de adult" : "▶ Deschide playerul"));
     card.addEventListener("click", () => openSong(index));
     songGrid.appendChild(card);
   }
@@ -4375,6 +5597,8 @@ sampleSelect.addEventListener("change", () => {
   }
   currentSampleIndex = index;
   applyConfig(SAMPLES[index]);
+  setSongHash(index);
+  updateSourceLink(index);
   document.title = config.name + " · Karaoke JS";
 });
 catalogSearch.addEventListener("input", renderCatalog);
@@ -4414,10 +5638,38 @@ $("btn-open-editor-home").addEventListener("click", () => {
   editor.hidden = false;
 });
 
-// ---------- Pornire: homepage întâi, Domn, domn rămâne melodia implicită ----------
+// ---------- Share: copiază / trimite linkul melodiei curente ----------
+$("btn-share").addEventListener("click", async () => {
+  const url = location.origin + location.pathname + "#/melodie/" + songSlug(currentSampleIndex);
+  const title = config.name + " · Karaoke JS";
+  try {
+    if (navigator.share) { await navigator.share({ title, url }); return; }
+    throw new Error("no-share");
+  } catch (err) {
+    if (err?.name === "AbortError") return;
+    try { await navigator.clipboard.writeText(url); $("btn-share").textContent = "✓ Link copiat"; }
+    catch { prompt("Copiază linkul melodiei:", url); }
+    setTimeout(() => { $("btn-share").textContent = "🔗 Share"; }, 2200);
+  }
+});
+
+// ---------- Rutare din URL: #/melodie/<slug> deschide direct melodia ----------
+function routeFromHash() {
+  const index = songIndexFromHash();
+  routingFromHash = true;
+  try {
+    if (index == null) { if (!playerView.hidden) showHome(); }
+    else openSong(index);
+  } finally { routingFromHash = false; }
+}
+window.addEventListener("hashchange", routeFromHash);
+window.addEventListener("popstate", routeFromHash);
+
+// ---------- Pornire: homepage întâi, sau melodia din link dacă există ----------
 applyConfig(SAMPLE);
 refreshConfigList();
 renderTagFilters();
 renderCatalog();
 homeView.hidden = false;
 playerView.hidden = true;
+routeFromHash();
