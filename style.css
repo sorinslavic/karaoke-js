@@ -412,3 +412,15 @@ html[data-theme="emerald"] body{background:#06231c}
 #source-thumb{width:52px;height:30px;object-fit:cover;border-radius:7px}
 @media(max-width:640px){.theme-select span{display:none}#source-thumb{width:42px;height:24px}}
 @media(max-width:640px){.home-nav{flex-wrap:wrap}.nav-actions{margin-left:auto}#source-link span{display:inline!important;font-size:11px;max-width:90px;overflow:hidden;text-overflow:ellipsis}}
+
+/* v64 karaoke letter fill */
+.row > span{background-image:linear-gradient(90deg,var(--track-color) var(--p,0%),var(--text) var(--p,0%));-webkit-background-clip:text;background-clip:text;color:transparent}
+.row.sung > span{background-image:linear-gradient(90deg,color-mix(in srgb,var(--track-color) 55%,transparent) 100%,transparent 100%)}
+.row.rest > span{background-image:none;color:var(--text-dim)}
+.row.current.rest > span{color:var(--track-color)}
+
+/* v64b word-by-word fill, no bar */
+.row .fill{opacity:.12}
+.row > span{background-image:none;color:var(--text)}
+.row .word{background-image:linear-gradient(90deg,var(--track-color) var(--p,0%),var(--text) var(--p,0%));-webkit-background-clip:text;background-clip:text;color:transparent}
+.row.sung .word{background-image:linear-gradient(90deg,color-mix(in srgb,var(--track-color) 55%,transparent) 100%,transparent 100%)}
