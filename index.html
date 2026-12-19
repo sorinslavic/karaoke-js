@@ -33,10 +33,15 @@
       <svg class="brand-mark" aria-hidden="true"><use href="#karaoke-logo"></use></svg>
       <span>Karaoke <strong>JS</strong></span>
     </a>
-    <a class="nav-link" href="#create">Creează karaoke</a>
+    <div class="nav-actions"><div class="theme-switch" role="group" aria-label="Temă">
+      <button data-theme-set="dark" title="Dark elegant">🌙</button>
+      <button data-theme-set="light" title="Light">☀️</button>
+      <button data-theme-set="party" title="Party">🪩</button>
+    </div>
+    <a class="nav-link" href="#create">Creează karaoke</a></div>
   </header>
 
-  <main class="home-main">
+  <main class="home-main"><div class="snow" aria-hidden="true"></div>
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow">Bine ai venit pe scenă</p>
@@ -55,6 +60,14 @@
           <li><strong>Editor propriu</strong><span>trackuri, culori, rânduri și configuri salvate</span></li>
         </ul>
       </div>
+    </section>
+
+    <section class="vibes" aria-label="Alege un vibe">
+      <button class="vibe vibe-winter" data-vibe="colinde"><span class="vibe-emoji">❄️</span><strong>Iarnă &amp; colinde</strong><small>de cântat în jurul bradului</small></button>
+      <button class="vibe vibe-kids" data-vibe="copii"><span class="vibe-emoji">🧸</span><strong>Copii</strong><small>vocea originală pornește singură</small></button>
+      <button class="vibe vibe-party" data-vibe="petrecere"><span class="vibe-emoji">🪩</span><strong>Party</strong><small>toată lumea în picioare</small></button>
+      <button class="vibe vibe-2000" data-vibe="anii-2000"><span class="vibe-emoji">💿</span><strong>Anii 2000</strong><small>nostalgie românească</small></button>
+      <button class="vibe vibe-rock" data-vibe="rock"><span class="vibe-emoji">🎸</span><strong>Rock &amp; balade</strong><small>de cântat cu tot sufletul</small></button>
     </section>
 
     <section id="catalog" class="catalog" aria-labelledby="catalog-title">

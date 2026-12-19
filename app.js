@@ -8324,7 +8324,7 @@ function showHome() {
 function updateSourceLink(index = currentSampleIndex) {
   const source = CATALOG_META[index]?.source;
   sourceLink.hidden = !source;
-  if (source) sourceLink.href = source;
+  if (source) { sourceLink.href = source; const sp = sourceLink.querySelector("span"); if (sp) sp.textContent = "Sursa: " + (CATALOG_META[index]?.artist || "YouTube"); }
 }
 function showPlayer() {
   updateSourceLink();
@@ -8423,7 +8423,13 @@ function renderCatalog() {
     top.append(el("span", "song-icon", meta.icon), el("span", "song-duration", formatTime(meta.duration)));
     card.appendChild(top);
     if (meta.nsfw) card.appendChild(el("span", "nsfw-badge", "🔞"));
+    const vid = (meta.source || "").match(/[?&]v=([\w-]{6,})/)?.[1];
+    if (vid) { const th = el("img", "song-thumb"); th.src = "https://i.ytimg.com/vi/" + vid + "/hqdefault.jpg"; th.alt = ""; th.loading = "lazy"; card.appendChild(th); }
     card.append(el("h3", null, sample.name), el("p", "song-artist", meta.artist));
+    const hard = /bohemian|b\.u\.g|roof|dogs|dragostea|jokero|love me|baby it/i.test(sample.name + meta.artist);
+    const easy = meta.tags.includes("copii") || /jingle|feliz|ymca|haaland|dai dai/i.test(sample.name);
+    const diff = hard ? ["🔴 Greu", "diff-hard"] : easy ? ["🟢 Ușor", "diff-easy"] : ["🟡 Mediu", "diff-mid"];
+    card.appendChild(el("p", "song-diff " + diff[1], diff[0]));
     const stars = "★".repeat(Math.round(meta.score)) + "☆".repeat(5 - Math.round(meta.score));
     const label = meta.score >= 4.8 ? "Karaoke perfect" : meta.score >= 4.2 ? "Foarte bun" : meta.score >= 3.5 ? "Bun · fun" : "Fun · voce ghid";
     const scoreEl = el("p", "song-score", stars + " " + meta.score.toFixed(1) + " · " + label);
@@ -8456,6 +8462,15 @@ sampleSelect.addEventListener("change", () => {
 });
 catalogSearch.addEventListener("input", () => { catalogLimit = 12; renderCatalog(); });
 catalogSort.addEventListener("change", () => { catalogLimit = 12; renderCatalog(); });
+document.querySelectorAll(".vibe").forEach((b) => b.addEventListener("click", () => {
+  selectedTags.clear(); selectedTags.add(b.dataset.vibe); catalogLimit = 12;
+  renderTagFilters(); renderCatalog();
+  document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
+}));
+const applyTheme=(t)=>{document.documentElement.dataset.theme=t;try{localStorage.setItem("karaoke-theme",t)}catch(e){}
+ document.querySelectorAll("[data-theme-set]").forEach(b=>b.classList.toggle("active",b.dataset.themeSet===t));};
+applyTheme((()=>{try{return localStorage.getItem("karaoke-theme")||"dark"}catch(e){return "dark"}})());
+document.querySelectorAll("[data-theme-set]").forEach(b=>b.addEventListener("click",()=>applyTheme(b.dataset.themeSet)));
 btnMore.addEventListener("click", () => { catalogLimit += 24; renderCatalog(); });
 nsfwToggle.addEventListener("change", () => {
   if (nsfwToggle.checked) {

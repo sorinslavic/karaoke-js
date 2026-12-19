@@ -338,3 +338,45 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   #controls label { font-size:13px; }
   #controls input[type="range"] { width:84px; height:28px; }
 }
+
+/* v61: vibes, snow, thumbs, difficulty */
+.home-main{position:relative}
+.snow{position:absolute;inset:0;pointer-events:none;overflow:hidden;background-image:radial-gradient(2px 2px at 20px 30px,#fff9,transparent),radial-gradient(1.5px 1.5px at 130px 80px,#fff7,transparent),radial-gradient(2.5px 2.5px at 70px 150px,#fff8,transparent),radial-gradient(1.5px 1.5px at 200px 40px,#fff6,transparent);background-size:240px 240px;animation:snowfall 14s linear infinite;opacity:.7}
+@keyframes snowfall{from{background-position:0 -240px,0 -240px,0 -240px,0 -240px}to{background-position:60px 240px,-40px 240px,30px 240px,-70px 240px}}
+.hero h1 span{background-size:200% 100%;animation:shine 5s ease-in-out infinite}
+@keyframes shine{0%,100%{background-position:0 0}50%{background-position:100% 0}}
+.vibes{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:8px 0 34px;position:relative}
+.vibe{border:1px solid #ffffff22;border-radius:22px;padding:22px 18px;text-align:left;color:#fff7ed;cursor:pointer;display:flex;flex-direction:column;gap:4px;transition:transform .25s,box-shadow .25s;font:inherit}
+.vibe:hover{transform:translateY(-5px) scale(1.02);box-shadow:0 18px 40px #0008}
+.vibe strong{font-size:21px}.vibe small{opacity:.85}.vibe-emoji{font-size:36px;animation:bob 3s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.vibe-winter{background:linear-gradient(140deg,#123a6d,#1d6fb8 60%,#7fd4ff)}
+.vibe-kids{background:linear-gradient(140deg,#7b2d8b,#e0509b 60%,#ffb35c)}
+.vibe-party{background:linear-gradient(140deg,#3b0f63,#8b1e9e 55%,#ff3d7f)}
+.vibe-2000{background:linear-gradient(140deg,#0d5c46,#12a37a 60%,#ffd166)}
+.vibe-rock{background:linear-gradient(140deg,#571c1c,#a52a2a 60%,#ff8c42)}
+.song-thumb{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;margin:8px 0 4px;display:block}
+.song-diff{font-size:12.5px;font-weight:800;margin:2px 0}
+@media(max-width:640px){.vibes{grid-template-columns:1fr 1fr}.vibe{padding:16px 14px}.vibe strong{font-size:17px}.vibe-emoji{font-size:28px}}
+
+/* v61 themes: dark elegant default, light, party */
+.nav-actions{display:flex;gap:10px;align-items:center}
+.theme-switch{display:flex;gap:2px;padding:3px;border:1px solid var(--border-soft);border-radius:999px;background:var(--surface)}
+.theme-switch button{border:0;background:transparent;border-radius:999px;padding:6px 10px;font-size:15px;opacity:.55}
+.theme-switch button.active{opacity:1;background:var(--surface-3)}
+/* vibes elegant glass in dark/light */
+.vibe{background:linear-gradient(150deg,var(--surface-2),var(--surface))!important;border:1px solid var(--border-soft);color:var(--text)}
+.vibe:hover{border-color:var(--gold)}
+.vibe-emoji{animation:none}
+.snow{display:none}
+html[data-theme="light"]{--bg:#fdf8ef;--bg-2:#f7ecd8;--surface:#ffffff;--surface-2:#fbf3e2;--surface-3:#f3e6cf;--border:#d9c39a;--border-soft:rgba(51,36,26,.16);--text:#33241a;--text-muted:#6d5744;--text-dim:#8a7460;--gold:#b07d2b;--on-accent:#fff8ea;--shadow:0 18px 44px rgba(176,125,43,.18)}
+html[data-theme="light"] body{background:linear-gradient(160deg,#fdf8ef,#f3e6cf)}
+html[data-theme="party"]{--bg:#160a2e;--surface:#241047;--surface-2:#31165e;--surface-3:#3f1d78;--gold:#ffd166}
+html[data-theme="party"] body{background:radial-gradient(800px 500px at 10% 0,#ff3d7f55,transparent 60%),radial-gradient(800px 500px at 90% 100%,#12a37a55,transparent 60%),linear-gradient(160deg,#241047,#160a2e)}
+html[data-theme="party"] .snow{display:block}
+html[data-theme="party"] .vibe-winter{background:linear-gradient(140deg,#123a6d,#1d6fb8 60%,#7fd4ff)!important;color:#fff}
+html[data-theme="party"] .vibe-kids{background:linear-gradient(140deg,#7b2d8b,#e0509b 60%,#ffb35c)!important;color:#fff}
+html[data-theme="party"] .vibe-party{background:linear-gradient(140deg,#3b0f63,#8b1e9e 55%,#ff3d7f)!important;color:#fff}
+html[data-theme="party"] .vibe-2000{background:linear-gradient(140deg,#0d5c46,#12a37a 60%,#ffd166)!important;color:#fff}
+html[data-theme="party"] .vibe-rock{background:linear-gradient(140deg,#571c1c,#a52a2a 60%,#ff8c42)!important;color:#fff}
+html[data-theme="party"] .vibe-emoji{animation:bob 2.2s ease-in-out infinite}
