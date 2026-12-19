@@ -33,7 +33,7 @@
       <svg class="brand-mark" aria-hidden="true"><use href="#karaoke-logo"></use></svg>
       <span>Karaoke <strong>JS</strong></span>
     </a>
-    <div class="nav-actions"><div class="theme-switch" role="group" aria-label="Temă"><button data-theme-set="dark" title="Midnight Gold" style="--dot:#ffc857"><span class="theme-dot"></span></button><button data-theme-set="light" title="Ivory Champagne" style="--dot:#f3e6cf"><span class="theme-dot"></span></button><button data-theme-set="party" title="Party" style="--dot:#ff3d7f"><span class="theme-dot"></span></button><button data-theme-set="sapphire" title="Sapphire" style="--dot:#1c4e9e"><span class="theme-dot"></span></button><button data-theme-set="midnight" title="Midnight" style="--dot:#0b1026"><span class="theme-dot"></span></button><button data-theme-set="cappuccino" title="Cappuccino" style="--dot:#a9744f"><span class="theme-dot"></span></button><button data-theme-set="rainbow" title="Rainbow" style="--dot:#e0509b"><span class="theme-dot"></span></button><button data-theme-set="snow" title="White Snow" style="--dot:#ffffff"><span class="theme-dot"></span></button><button data-theme-set="fire" title="Fire Red" style="--dot:#c1272d"><span class="theme-dot"></span></button><button data-theme-set="forest" title="Forest Green" style="--dot:#14532d"><span class="theme-dot"></span></button><button data-theme-set="velvet" title="Velvet Bordeaux" style="--dot:#7a1f3d"><span class="theme-dot"></span></button><button data-theme-set="emerald" title="Emerald" style="--dot:#0b3d30"><span class="theme-dot"></span></button></div>
+    <div class="nav-actions"><label class="theme-select"><span>Temă</span><select id="theme-select" aria-label="Alege tema"><option value="dark">🌙 Midnight Gold</option><option value="light">☀️ Ivory Champagne</option><option value="party">🪩 Party</option><option value="sapphire">Sapphire</option><option value="midnight">Midnight</option><option value="cappuccino">Cappuccino</option><option value="rainbow">Rainbow</option><option value="snow">White Snow</option><option value="fire">Fire Red</option><option value="forest">Forest Green</option><option value="velvet">Velvet Bordeaux</option><option value="emerald">Emerald</option></select></label>
     <a class="nav-link" href="#create">Creează karaoke</a></div>
   </header>
 
@@ -127,7 +127,7 @@
       <h1>Karaoke JS</h1>
     </div>
     <select id="sample-select" aria-label="Alege melodia"></select>
-    <a id="source-link" href="#" target="_blank" rel="noopener noreferrer" title="Melodia originală pe YouTube" aria-label="Melodia originală pe YouTube" hidden><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#ff0033"/><path d="M11.5 5.5v9l8-4.5z" fill="#fff"/></svg><span>YouTube</span></a>
+    <a id="source-link" href="#" target="_blank" rel="noopener noreferrer" title="Melodia originală pe YouTube" aria-label="Melodia originală pe YouTube" hidden><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#ff0033"/><path d="M11.5 5.5v9l8-4.5z" fill="#fff"/></svg><img id="source-thumb" alt=""><span>YouTube</span></a>
     <div id="countdown" aria-live="polite"></div>
     <div id="timer" aria-label="Timer">0:00.000</div>
     <nav aria-label="Acțiuni player">

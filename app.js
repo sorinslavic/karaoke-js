@@ -8324,7 +8324,9 @@ function showHome() {
 function updateSourceLink(index = currentSampleIndex) {
   const source = CATALOG_META[index]?.source;
   sourceLink.hidden = !source;
-  if (source) { sourceLink.href = source; const sp = sourceLink.querySelector("span"); if (sp) sp.textContent = "Sursa: " + (CATALOG_META[index]?.artist || "YouTube"); }
+  if (source) { sourceLink.href = source; const sp = sourceLink.querySelector("span"); if (sp) sp.textContent = "Sursa: " + (CATALOG_META[index]?.artist || "YouTube");
+    const th=document.getElementById("source-thumb"); const vid=source.match(/[?&]v=([\w-]{6,})/)?.[1];
+    if(th){ th.src=vid?"https://i.ytimg.com/vi/"+vid+"/hqdefault.jpg":""; th.hidden=!vid; } }
 }
 function showPlayer() {
   updateSourceLink();
@@ -8468,9 +8470,9 @@ document.querySelectorAll(".vibe").forEach((b) => b.addEventListener("click", ()
   document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
 }));
 const applyTheme=(t)=>{document.documentElement.dataset.theme=t;try{localStorage.setItem("karaoke-theme",t)}catch(e){}
- document.querySelectorAll("[data-theme-set]").forEach(b=>b.classList.toggle("active",b.dataset.themeSet===t));};
+ const sel=document.getElementById("theme-select"); if(sel) sel.value=t;};
 applyTheme((()=>{try{return localStorage.getItem("karaoke-theme")||"dark"}catch(e){return "dark"}})());
-document.querySelectorAll("[data-theme-set]").forEach(b=>b.addEventListener("click",()=>applyTheme(b.dataset.themeSet)));
+document.getElementById("theme-select")?.addEventListener("change",(e)=>applyTheme(e.target.value));
 btnMore.addEventListener("click", () => { catalogLimit += 24; renderCatalog(); });
 nsfwToggle.addEventListener("change", () => {
   if (nsfwToggle.checked) {

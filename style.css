@@ -405,3 +405,10 @@ html[data-theme="velvet"]{--bg:#2a0a18;--bg-2:#3d0f24;--surface:#4a1430;--surfac
 html[data-theme="velvet"] body{background:radial-gradient(800px 500px at 15% 0,#7a1f3d88,transparent 60%),linear-gradient(160deg,#3d0f24,#2a0a18)}
 html[data-theme="emerald"]{--bg:#04150f;--bg-2:#06231c;--surface:#0a2f24;--surface-2:#0e3d30;--surface-3:#124d3d;--border:#1d6b52;--text:#eef7f0;--text-muted:#bfe3cf;--text-dim:#8fc3a8;--gold:#d4af37;--on-accent:#04150f}
 html[data-theme="emerald"] body{background:#06231c}
+
+/* v63 theme dropdown + source box */
+.theme-select{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:700;color:var(--text-muted)}
+.theme-select select{background:var(--surface);color:var(--text);border:1px solid var(--border-soft);border-radius:999px;padding:8px 10px;font-weight:700;max-width:42vw}
+#source-thumb{width:52px;height:30px;object-fit:cover;border-radius:7px}
+@media(max-width:640px){.theme-select span{display:none}#source-thumb{width:42px;height:24px}}
+@media(max-width:640px){.home-nav{flex-wrap:wrap}.nav-actions{margin-left:auto}#source-link span{display:inline!important;font-size:11px;max-width:90px;overflow:hidden;text-overflow:ellipsis}}
