@@ -399,7 +399,7 @@ const SAMPLE4 = {
   "name": "Jingle Bells",
   "prepSeconds": 7,
   "defaultLineSeconds": 2.61,
-  "audio": "JINGLE_AUDIO",
+  "audio": "JINGLE_AUDIO", "voiceAudio": "JINGLE_VOICE_AUDIO",
   "tracks": [
     {
       "id": "fete",
@@ -877,7 +877,7 @@ const SAMPLE6 = {
   "name": "Last Christmas",
   "prepSeconds": 14,
   "defaultLineSeconds": 4.49,
-  "audio": "LAST_CHRISTMAS_AUDIO",
+  "audio": "LAST_CHRISTMAS_AUDIO", "voiceAudio": "LAST_CHRISTMAS_VOICE_AUDIO",
   "tracks": [
     {
       "id": "fete",
@@ -1289,7 +1289,7 @@ const SAMPLE8 = {
   "name": "Leru-i ler",
   "prepSeconds": 5.8,
   "defaultLineSeconds": 6.5,
-  "audio": "LERUI_LER_AUDIO",
+  "audio": "LERUI_LER_AUDIO", "voiceAudio": "LERUI_LER_VOICE_AUDIO",
   "tracks": [
     {
       "id": "fete",
@@ -2233,7 +2233,7 @@ const SAMPLE13 = {
   "name": "Moș Crăciun cu plete dalbe",
   "prepSeconds": 8.93,
   "defaultLineSeconds": 4.5,
-  "audio": "MOS_CRACIUN_AUDIO",
+  "audio": "MOS_CRACIUN_AUDIO", "voiceAudio": "MOS_CRACIUN_VOICE_AUDIO",
   "tracks": [
     {
       "id": "fete",
@@ -2359,7 +2359,7 @@ const SAMPLE14 = {
   "name": "Feliz Navidad",
   "prepSeconds": 12.4,
   "defaultLineSeconds": 3.2,
-  "audio": "FELIZ_AUDIO",
+  "audio": "FELIZ_AUDIO", "voiceAudio": "FELIZ_NAVIDAD_VOICE_AUDIO",
   "tracks": [
     {
       "id": "fete",
@@ -2705,7 +2705,7 @@ const SAMPLE15 = {
   "name": "Un 2 și 3 de 0",
   "prepSeconds": 10,
   "defaultLineSeconds": 1.41,
-  "audio": "BUG_MAFIA_AUDIO",
+  "audio": "BUG_MAFIA_AUDIO", "voiceAudio": "BUG_MAFIA_VOICE_AUDIO",
   "tracks": [
     {
       "id": "fete",
@@ -3965,7 +3965,7 @@ const SAMPLE18 = {
   "name": "Amintirile",
   "prepSeconds": 13.59,
   "defaultLineSeconds": 3.5,
-  "audio": "TREI_SE_AUDIO",
+  "audio": "TREI_SE_AUDIO", "voiceAudio": "TREI_SE_VOICE_AUDIO",
   "tracks": [
     {
       "id": "grup1",
@@ -4297,7 +4297,7 @@ const SAMPLE19 = {
   "name": "Dragostea din tei",
   "prepSeconds": 1.44,
   "defaultLineSeconds": 1.85,
-  "audio": "OZONE_AUDIO",
+  "audio": "OZONE_AUDIO", "voiceAudio": "OZONE_VOICE_AUDIO",
   "tracks": [
     {
       "id": "dan",
@@ -4900,7 +4900,7 @@ const SAMPLE20 = {
   "name": "Y.M.C.A.",
   "prepSeconds": 19.3,
   "defaultLineSeconds": 3.8,
-  "audio": "YMCA_AUDIO",
+  "audio": "YMCA_AUDIO", "voiceAudio": "YMCA_VOICE_AUDIO",
   "tracks": [
     {
       "id": "grup1",
@@ -5226,7 +5226,7 @@ const SAMPLE21 = {
   "name": "The Roof Is on Fire",
   "prepSeconds": 8.72,
   "defaultLineSeconds": 4.9,
-  "audio": "ROOF_AUDIO",
+  "audio": "ROOF_AUDIO", "voiceAudio": "ROOF_VOICE_AUDIO",
   "tracks": [
     {
       "id": "solo",
@@ -5727,7 +5727,7 @@ const SAMPLE22 = {
   "name": "Who Let the Dogs Out",
   "prepSeconds": 11.03,
   "defaultLineSeconds": 1.85,
-  "audio": "DOGS_AUDIO",
+  "audio": "DOGS_AUDIO", "voiceAudio": "DOGS_VOICE_AUDIO",
   "tracks": [
     {
       "id": "solo",
@@ -7817,6 +7817,17 @@ const AUDIO_FILES = {
   AZI_GRIVEI_E_MANIOS_AUDIO: "audio-azi-grivei-e-manios.js?v=55",
   VALAHIA_BANANA_VOICE_AUDIO: "audio-valahia-banana-voice.js?v=55",
   VALAHIA_BANANA_AUDIO: "audio-valahia-banana.js?v=55",
+  TREI_SE_VOICE_AUDIO: "audio-3-sud-est-voice.js?v=56",
+  BUG_MAFIA_VOICE_AUDIO: "audio-bug-mafia-voice.js?v=56",
+  DOGS_VOICE_AUDIO: "audio-dogs-voice.js?v=56",
+  FELIZ_NAVIDAD_VOICE_AUDIO: "audio-feliz-navidad-voice.js?v=56",
+  JINGLE_VOICE_AUDIO: "audio-jingle-bells-voice.js?v=56",
+  LAST_CHRISTMAS_VOICE_AUDIO: "audio-last-christmas-voice.js?v=56",
+  LERUI_LER_VOICE_AUDIO: "audio-leru-i-ler-voice.js?v=56",
+  MOS_CRACIUN_VOICE_AUDIO: "audio-mos-craciun-voice.js?v=56",
+  OZONE_VOICE_AUDIO: "audio-o-zone-voice.js?v=56",
+  ROOF_VOICE_AUDIO: "audio-roof-voice.js?v=56",
+  YMCA_VOICE_AUDIO: "audio-ymca-voice.js?v=56",
 };
 const audioLoads = {};
 function loadAudioFile(key) {
@@ -8219,6 +8230,8 @@ const sampleSelect = $("sample-select");
 const homeView = $("home-view"), playerView = $("player-view");
 const catalogSearch = $("catalog-search"), tagFilters = $("tag-filters");
 const songGrid = $("song-grid"), catalogCount = $("catalog-count"), catalogEmpty = $("catalog-empty");
+const catalogSort = $("catalog-sort"), btnMore = $("btn-more");
+let catalogLimit = 12;
 const nsfwToggle = $("nsfw-toggle"), nsfwModal = $("nsfw-modal"), nsfwForm = $("nsfw-form");
 const sourceLink = $("source-link");
 const nsfwAnswer = $("nsfw-answer"), nsfwError = $("nsfw-error");
@@ -8317,7 +8330,7 @@ function renderTagFilters() {
   const all = el("button", "tag-chip", "Toate");
   all.type = "button";
   all.setAttribute("aria-pressed", selectedTags.size === 0 ? "true" : "false");
-  all.addEventListener("click", () => { selectedTags.clear(); renderTagFilters(); renderCatalog(); });
+  all.addEventListener("click", () => { selectedTags.clear(); catalogLimit = 12; renderTagFilters(); renderCatalog(); });
   tagFilters.appendChild(all);
 
   for (const tag of TAG_DEFS) {
@@ -8357,12 +8370,17 @@ function renderCatalog() {
   nsfwToggle.checked = unlocked;
   songGrid.innerHTML = "";
   const visible = SAMPLES.map((_, i) => i).filter(songMatches);
+  const sortMode = catalogSort?.value ?? "score";
+  if (sortMode === "score") visible.sort((a, b) => CATALOG_META[b].score - CATALOG_META[a].score || a - b);
+  else if (sortMode === "new") visible.sort((a, b) => b - a);
+  else if (sortMode === "az") visible.sort((a, b) => SAMPLES[a].name.localeCompare(SAMPLES[b].name, "ro"));
+  else if (sortMode === "duration") visible.sort((a, b) => CATALOG_META[a].duration - CATALOG_META[b].duration);
   catalogCount.textContent = visible.length === 1
     ? "1 melodie"
     : visible.length + " melodii";
   catalogEmpty.hidden = visible.length !== 0;
 
-  for (const index of visible) {
+  for (const index of visible.slice(0, catalogLimit)) {
     const sample = SAMPLES[index], meta = CATALOG_META[index];
     const locked = Boolean(meta.nsfw && !unlocked);
     const card = el("button", "song-card" + (locked ? " locked" : ""));
@@ -8387,6 +8405,8 @@ function renderCatalog() {
     card.addEventListener("click", () => openSong(index));
     songGrid.appendChild(card);
   }
+  btnMore.hidden = visible.length <= catalogLimit;
+  if (!btnMore.hidden) btnMore.textContent = "Arată mai multe (" + (visible.length - catalogLimit) + " rămase)";
 }
 
 sampleSelect.addEventListener("change", () => {
@@ -8402,7 +8422,9 @@ sampleSelect.addEventListener("change", () => {
   updateSourceLink(index);
   document.title = config.name + " · Karaoke JS";
 });
-catalogSearch.addEventListener("input", renderCatalog);
+catalogSearch.addEventListener("input", () => { catalogLimit = 12; renderCatalog(); });
+catalogSort.addEventListener("change", () => { catalogLimit = 12; renderCatalog(); });
+btnMore.addEventListener("click", () => { catalogLimit += 24; renderCatalog(); });
 nsfwToggle.addEventListener("change", () => {
   if (nsfwToggle.checked) {
     if (!isNsfwUnlocked()) openNsfwGate(null);

@@ -317,3 +317,24 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 }
 
 #btn-voice.voice-on { background: var(--gold); color: #241a05; border-color: var(--gold); font-weight: 700; }
+
+/* v56: catalog mai aerisit */
+.catalog-toolbar { display:flex; flex-wrap:wrap; gap:10px; align-items:stretch; position:sticky; top:0; z-index:5; padding:10px 0; background:linear-gradient(var(--bg,#171126) 85%, transparent); }
+.catalog-toolbar .search-box { flex:1 1 220px; margin:0; }
+.sort-box { display:flex; align-items:center; gap:8px; padding:0 12px; border:1px solid var(--border,rgba(255,247,237,.16)); border-radius:14px; background:var(--surface,#241a3d); color:var(--text-muted,#cfc4e8); font-size:14px; }
+.sort-box select { background:transparent; color:var(--text,#fff7ed); border:0; outline:0; font-size:15px; padding:12px 0; }
+.sort-box option { color:#171126; }
+.btn-request { display:inline-flex; align-items:center; }
+.btn-more { display:block; margin:22px auto 6px; padding:14px 28px; }
+.btn-more[hidden] { display:none; }
+@media (max-width:640px){ .song-grid{grid-template-columns:1fr 1fr;gap:10px} .song-card{min-height:0;padding:14px} .song-card h3{font-size:16px} .song-tags{display:none} .hero h1{font-size:clamp(34px,10vw,48px)} }
+
+/* v56b: controale mari pe telefon, mai puține versuri vizibile */
+@media (max-width:640px){
+  .row { height:118px; font-size:21px; padding:8px 10px; }
+  #controls { gap:10px; padding:12px 10px calc(12px + env(safe-area-inset-bottom)); }
+  #controls button { padding:15px 18px; font-size:16px; border-radius:14px; }
+  #btn-play { min-width:150px; font-size:17px; }
+  #controls label { font-size:13px; }
+  #controls input[type="range"] { width:84px; height:28px; }
+}

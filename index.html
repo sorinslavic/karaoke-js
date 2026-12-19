@@ -65,13 +65,26 @@
         </div>
       </div>
 
-      <label class="search-box" for="catalog-search">
-        <span aria-hidden="true">⌕</span>
-        <input id="catalog-search" type="search" placeholder="Caută melodie, artist sau tag…" autocomplete="off">
-      </label>
+      <div class="catalog-toolbar">
+        <label class="search-box" for="catalog-search">
+          <span aria-hidden="true">⌕</span>
+          <input id="catalog-search" type="search" placeholder="Caută melodie, artist sau tag…" autocomplete="off">
+        </label>
+        <label class="sort-box" for="catalog-sort">
+          <span>Ordonează</span>
+          <select id="catalog-sort">
+            <option value="score">★ Recomandate</option>
+            <option value="new">Cele mai noi</option>
+            <option value="az">A–Z</option>
+            <option value="duration">Durată</option>
+          </select>
+        </label>
+        <a class="btn btn-ghost btn-request" target="_blank" rel="noopener" href="https://github.com/sorinslavic/karaoke-js/issues/new?title=Cerere%20melodie%3A%20&body=Artist%20%2F%20titlu%3A%0ALink%20YouTube%20(op%C8%9Bional)%3A%0APentru%20cine%20(copii%20%2F%20petrecere%20%2F%20colind)%3A">＋ Cere o melodie</a>
+      </div>
       <div id="tag-filters" class="tag-filters" aria-label="Filtre pe taguri"></div>
       <p id="catalog-count" class="catalog-count" aria-live="polite"></p>
       <div id="song-grid" class="song-grid"></div>
+      <button id="btn-more" class="btn btn-ghost btn-more" type="button" hidden>Arată mai multe</button>
       <div id="catalog-empty" class="empty-state" hidden>
         <strong>Nicio melodie pe filtrele astea.</strong>
         <span>Încearcă mai puține taguri sau alt cuvânt de căutare.</span>
