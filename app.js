@@ -12,52 +12,7 @@
 //   // track, null = pauza. seconds suprascrie durata doar pentru randul ala.
 // }
 
-const SAMPLE = {
-  name: "Domn, domn să-nălțăm",
-  prepSeconds: 5,
-  defaultLineSeconds: 1.9,
-  tracks: [
-    { id: "baieti", name: "BĂIEȚI" },
-    { id: "fete", name: "FETE" },
-  ],
-  rows: [
-    { baieti: "Domn, domn să-nălțăm", fete: null },
-    { baieti: "Domn, domn să-nălțăm", fete: null },
-    { baieti: "Domn, domn să-nălțăm", fete: "Am plecat să colindăm" },
-    { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
-    { baieti: "Când boierii nu-s acasă", fete: "Când boierii nu-s acasă" },
-    { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
-    { baieti: "Când boierii nu-s acasă", fete: "Când boierii nu-s acasă" },
-    { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
-    { baieti: "Domn, domn să-nălțăm", fete: null },
-    { baieti: "Domn, domn să-nălțăm", fete: null },
-    { baieti: "Domn, domn să-nălțăm", fete: "C-au plecat la vânătoare" },
-    { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
-    { baieti: "Să vâneze căprioare", fete: "Să vâneze căprioare" },
-    { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
-    { baieti: "Să vâneze căprioare", fete: "Să vâneze căprioare" },
-    { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
-    { baieti: "Domn, domn să-nălțăm", fete: null },
-    { baieti: "Domn, domn să-nălțăm", fete: null },
-    { baieti: "Domn, domn să-nălțăm", fete: "Căprioare n-au vânat" },
-    { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
-    { baieti: "Și-au vânat un iepuraș", fete: "Și-au vânat un iepuraș" },
-    { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
-    { baieti: "Și-au vânat un iepuraș", fete: "Și-au vânat un iepuraș" },
-    { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
-    { baieti: "Domn, domn să-nălțăm", fete: null },
-    { baieti: "Domn, domn să-nălțăm", fete: null },
-    { baieti: "Domn, domn să-nălțăm", fete: "Să facă din blana lui" },
-    { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
-    { baieti: "Veșmânt frumos Domnului", fete: "Veșmânt frumos Domnului" },
-    { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
-    { baieti: "Veșmânt frumos Domnului", fete: "Veșmânt frumos Domnului" },
-    { baieti: "Domn, domn să-nălțăm", fete: "Domn, domn să-nălțăm" },
-    { baieti: "Domn, domn să-nălțăm", fete: null },
-    { baieti: "Domn, domn să-nălțăm", fete: null },
-  ],
-};
-
+const SAMPLE = {"name": "Domn, domn să-nălțăm", "prepSeconds": 2.75, "defaultLineSeconds": 2.22, "audio": "DOMN_DOMN_AUDIO", "voiceAudio": "DOMN_DOMN_VOICE_AUDIO", "voiceDefault": true, "tracks": [{"id": "baieti", "name": "BĂIEȚI", "color": "#50afff"}, {"id": "fete", "name": "FETE", "color": "#ff6eaf"}], "rows": [{"baieti": "Domn, domn să-nălțăm", "fete": null, "seconds": 2.38}, {"baieti": "Domn, domn să-nălțăm", "fete": null, "seconds": 2.38}, {"baieti": "Domn, domn să-nălțăm", "fete": "Am plecat să colindăm", "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": "Domn, domn să-nălțăm", "seconds": 2.22}, {"baieti": "Când boierii nu-s acasă", "fete": "Când boierii nu-s acasă", "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": "Domn, domn să-nălțăm", "seconds": 2.22}, {"baieti": "Când boierii nu-s acasă", "fete": "Când boierii nu-s acasă", "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": "Domn, domn să-nălțăm", "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": null, "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": null, "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": "C-au plecat la vânătoare", "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": "Domn, domn să-nălțăm", "seconds": 2.22}, {"baieti": "Să vâneze căprioare", "fete": "Să vâneze căprioare", "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": "Domn, domn să-nălțăm", "seconds": 2.22}, {"baieti": "Să vâneze căprioare", "fete": "Să vâneze căprioare", "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": "Domn, domn să-nălțăm", "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": null, "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": null, "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": "Căprioare n-au vânat", "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": "Domn, domn să-nălțăm", "seconds": 2.22}, {"baieti": "Și-au vânat un iepuraș", "fete": "Și-au vânat un iepuraș", "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": "Domn, domn să-nălțăm", "seconds": 2.22}, {"baieti": "Și-au vânat un iepuraș", "fete": "Și-au vânat un iepuraș", "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": "Domn, domn să-nălțăm", "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": null, "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": null, "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": "Să facă din blana lui", "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": "Domn, domn să-nălțăm", "seconds": 2.22}, {"baieti": "Veșmânt frumos Domnului", "fete": "Veșmânt frumos Domnului", "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": "Domn, domn să-nălțăm", "seconds": 2.22}, {"baieti": "Veșmânt frumos Domnului", "fete": "Veșmânt frumos Domnului", "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": "Domn, domn să-nălțăm", "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": null, "seconds": 2.22}, {"baieti": "Domn, domn să-nălțăm", "fete": null, "seconds": 2.22}, {"baieti": "⏸ Final", "fete": "⏸ Final", "seconds": 5.51}]};
 const SAMPLE2 = {
   "name": "O, ce veste minunată",
   "prepSeconds": 14.05,
@@ -255,146 +210,7 @@ const SAMPLE2 = {
   ]
 };
 
-const SAMPLE3 = {
-  "name": "Iată vin colindători",
-  "prepSeconds": 7.5,
-  "audio": "IATA_AUDIO",
-  "defaultLineSeconds": 2.94,
-  "tracks": [
-    {
-      "id": "fundal",
-      "name": "FUNDAL",
-      "color": "#f5c542"
-    },
-    {
-      "id": "fete",
-      "name": "FETE",
-      "color": "#ff6eaf"
-    },
-    {
-      "id": "baieti",
-      "name": "BĂIEȚI",
-      "color": "#50afff"
-    }
-  ],
-  "rows": [
-    {
-      "fundal": "Colinde, colinde, colinde, colinde",
-      "fete": null,
-      "baieti": null,
-      "seconds": 4.3
-    },
-    {
-      "fundal": "Colinde, colinde, colinde, colinde",
-      "fete": "Iată vin colindători",
-      "baieti": null,
-      "seconds": 3.72
-    },
-    {
-      "fundal": "Colinde, colinde",
-      "fete": "Florile dalbe",
-      "baieti": "Florile dalbe",
-      "seconds": 1.9
-    },
-    {
-      "fundal": "Colinde, colinde, colinde",
-      "fete": "Noaptea pe la cântători",
-      "baieti": null,
-      "seconds": 3.19
-    },
-    {
-      "fundal": "Colinde, colinde, colinde, colinde",
-      "fete": "⏸ Pauză",
-      "baieti": "⏸ Pauză",
-      "seconds": 3.75
-    },
-    {
-      "fundal": "Colinde, colinde, colinde, colinde",
-      "fete": "Și ei vin mereu, mereu",
-      "baieti": null,
-      "seconds": 3.72
-    },
-    {
-      "fundal": "Colinde, colinde",
-      "fete": "Florile dalbe",
-      "baieti": "Florile dalbe",
-      "seconds": 1.9
-    },
-    {
-      "fundal": "Colinde, colinde, colinde",
-      "fete": "Și-l aduc pe Dumnezeu",
-      "baieti": null,
-      "seconds": 3.19
-    },
-    {
-      "fundal": "Colinde, colinde, colinde, colinde",
-      "fete": "⏸ Pauză",
-      "baieti": "⏸ Pauză",
-      "seconds": 3.75
-    },
-    {
-      "fundal": "Colinde, colinde, colinde, colinde",
-      "fete": "Dumnezeu adevărat",
-      "baieti": null,
-      "seconds": 3.72
-    },
-    {
-      "fundal": "Colinde, colinde",
-      "fete": "Florile dalbe",
-      "baieti": "Florile dalbe",
-      "seconds": 1.9
-    },
-    {
-      "fundal": "Colinde, colinde, colinde",
-      "fete": "Soare-n raze luminat",
-      "baieti": null,
-      "seconds": 3.19
-    },
-    {
-      "fundal": "Colinde, colinde, colinde, colinde",
-      "fete": "⏸ Pauză",
-      "baieti": "⏸ Pauză",
-      "seconds": 3.75
-    },
-    {
-      "fundal": "Colinde, colinde, colinde, colinde",
-      "fete": "Iată vin colindători",
-      "baieti": null,
-      "seconds": 3.72
-    },
-    {
-      "fundal": "Colinde, colinde",
-      "fete": "Florile dalbe",
-      "baieti": "Florile dalbe",
-      "seconds": 1.9
-    },
-    {
-      "fundal": "Colinde, colinde, colinde",
-      "fete": "Noaptea pe la cântători",
-      "baieti": null,
-      "seconds": 3.19
-    },
-    {
-      "fundal": "Colinde, colinde, colinde, colinde",
-      "fete": "⏸ Pauză",
-      "baieti": "⏸ Pauză",
-      "seconds": 3.75
-    },
-    {
-      "fundal": "Colinde, colinde, colinde, colinde",
-      "fete": null,
-      "baieti": null,
-      "seconds": 3.32
-    },
-    {
-      "fundal": "⏸ Final",
-      "fete": "⏸ Final",
-      "baieti": "⏸ Final",
-      "seconds": 11.57
-    }
-  ]
-};
-
+const SAMPLE3 = {"name": "Iată vin colindători", "prepSeconds": 5.25, "defaultLineSeconds": 1.86, "audio": "IATA_AUDIO", "voiceAudio": "IATA_VOICE_AUDIO", "voiceDefault": true, "tracks": [{"id": "fundal", "name": "FUNDAL", "color": "#f5c542"}, {"id": "fete", "name": "FETE", "color": "#ff6eaf"}, {"id": "baieti", "name": "BĂIEȚI", "color": "#50afff"}], "rows": [{"fundal": "Colinde, Colinde, Colinde", "fete": "Iată vin colindători", "baieti": null, "seconds": 3.0}, {"fundal": "Colinde, Colinde, Colinde", "fete": "Florile dalbe", "baieti": "Florile dalbe", "seconds": 2.55}, {"fundal": "Colinde, Colinde", "fete": "Noaptea pe la cântători", "baieti": null, "seconds": 1.53}, {"fundal": "Colinde, Colinde", "fete": "Florile dalbe", "baieti": "Florile dalbe", "seconds": 1.56}, {"fundal": "Colinde, Colinde", "fete": "Florile dalbe", "baieti": "Florile dalbe", "seconds": 1.51}, {"fundal": "Colinde", "fete": "⏸ Pauză", "baieti": "⏸ Pauză", "seconds": 1.02}, {"fundal": "Colinde, Colinde, Colinde", "fete": "Și ei vin mereu, mereu", "baieti": null, "seconds": 3.0}, {"fundal": "Colinde, Colinde, Colinde", "fete": "Florile dalbe", "baieti": "Florile dalbe", "seconds": 2.55}, {"fundal": "Colinde, Colinde", "fete": "Și-L aduc pe Dumnezeu", "baieti": null, "seconds": 1.53}, {"fundal": "Colinde, Colinde", "fete": "Florile dalbe", "baieti": "Florile dalbe", "seconds": 1.56}, {"fundal": "Colinde, Colinde", "fete": "Florile dalbe", "baieti": "Florile dalbe", "seconds": 1.51}, {"fundal": "Colinde", "fete": "⏸ Pauză", "baieti": "⏸ Pauză", "seconds": 1.02}, {"fundal": "Colinde, Colinde, Colinde", "fete": "Dumnezeu adevărat", "baieti": null, "seconds": 3.0}, {"fundal": "Colinde, Colinde, Colinde", "fete": "Florile dalbe", "baieti": "Florile dalbe", "seconds": 2.55}, {"fundal": "Colinde, Colinde", "fete": "Soare-n raze luminat", "baieti": null, "seconds": 1.53}, {"fundal": "Colinde, Colinde", "fete": "Florile dalbe", "baieti": "Florile dalbe", "seconds": 1.56}, {"fundal": "Colinde, Colinde", "fete": "Florile dalbe", "baieti": "Florile dalbe", "seconds": 1.51}, {"fundal": "Colinde", "fete": "⏸ Pauză", "baieti": "⏸ Pauză", "seconds": 1.02}, {"fundal": "Colinde, Colinde, Colinde", "fete": "Cum e bine să trăim", "baieti": null, "seconds": 3.0}, {"fundal": "Colinde, Colinde, Colinde", "fete": "Florile dalbe", "baieti": "Florile dalbe", "seconds": 2.55}, {"fundal": "Colinde, Colinde", "fete": "Prin El să ne mântuim", "baieti": null, "seconds": 1.53}, {"fundal": "Colinde, Colinde", "fete": "Florile dalbe", "baieti": "Florile dalbe", "seconds": 1.56}, {"fundal": "Colinde, Colinde", "fete": "Florile dalbe", "baieti": "Florile dalbe", "seconds": 1.51}, {"fundal": "Colinde", "fete": "⏸ Pauză", "baieti": "⏸ Pauză", "seconds": 1.02}, {"fundal": "⏸ Final", "fete": "⏸ Final", "baieti": "⏸ Final", "seconds": 7.03}]};
 const SAMPLE4 = {
   "name": "Jingle Bells",
   "prepSeconds": 7,
@@ -1164,127 +980,7 @@ const SAMPLE6 = {
   ]
 };
 
-const SAMPLE7 = {
-  "name": "Deschide ușa, creștine",
-  "prepSeconds": 6,
-  "defaultLineSeconds": 6,
-  "audio": "DESCHIDE_USA_AUDIO",
-  "tracks": [
-    {
-      "id": "fete",
-      "name": "FETE",
-      "color": "#ff6eaf"
-    },
-    {
-      "id": "baieti",
-      "name": "BĂIEȚI",
-      "color": "#50afff"
-    }
-  ],
-  "rows": [
-    {
-      "fete": "Deschide ușa, creștine",
-      "baieti": null,
-      "seconds": 6
-    },
-    {
-      "fete": null,
-      "baieti": "Deschide ușa, creștine",
-      "seconds": 6
-    },
-    {
-      "fete": "Că venim din nou la tine",
-      "baieti": "Că venim din nou la tine",
-      "seconds": 6
-    },
-    {
-      "fete": "La mulți ani, mulți ani cu bine",
-      "baieti": "La mulți ani, mulți ani cu bine",
-      "seconds": 6
-    },
-    {
-      "fete": "⏸ Pauză",
-      "baieti": "⏸ Pauză",
-      "seconds": 12
-    },
-    {
-      "fete": null,
-      "baieti": "Drumu-i lung și-am obosit",
-      "seconds": 6
-    },
-    {
-      "fete": "Drumu-i lung și-am obosit",
-      "baieti": null,
-      "seconds": 6
-    },
-    {
-      "fete": "De departe am venit",
-      "baieti": "De departe am venit",
-      "seconds": 6
-    },
-    {
-      "fete": "La mulți ani, mulți ani cu bine",
-      "baieti": "La mulți ani, mulți ani cu bine",
-      "seconds": 6
-    },
-    {
-      "fete": "⏸ Pauză",
-      "baieti": "⏸ Pauză",
-      "seconds": 12
-    },
-    {
-      "fete": "Noi la Viflaim am fost",
-      "baieti": null,
-      "seconds": 6
-    },
-    {
-      "fete": null,
-      "baieti": "Noi la Viflaim am fost",
-      "seconds": 6
-    },
-    {
-      "fete": "Unde s-a născut Hristos",
-      "baieti": "Unde s-a născut Hristos",
-      "seconds": 6
-    },
-    {
-      "fete": "La mulți ani, mulți ani cu bine",
-      "baieti": "La mulți ani, mulți ani cu bine",
-      "seconds": 6
-    },
-    {
-      "fete": "⏸ Pauză",
-      "baieti": "⏸ Pauză",
-      "seconds": 12
-    },
-    {
-      "fete": null,
-      "baieti": "Și-am văzut și pe-a Sa mamă",
-      "seconds": 6
-    },
-    {
-      "fete": "Și-am văzut și pe-a Sa mamă",
-      "baieti": null,
-      "seconds": 6
-    },
-    {
-      "fete": "Pe care Maria o cheamă",
-      "baieti": "Pe care Maria o cheamă",
-      "seconds": 6
-    },
-    {
-      "fete": "La mulți ani, mulți ani cu bine",
-      "baieti": "La mulți ani, mulți ani cu bine",
-      "seconds": 6
-    },
-    {
-      "fete": "⏸ Final",
-      "baieti": "⏸ Final",
-      "seconds": 8.05
-    }
-  ]
-};
-
+const SAMPLE7 = {"name": "Deschide ușa, creștine", "prepSeconds": 8.7, "defaultLineSeconds": 5.03, "audio": "DESCHIDE_USA_AUDIO", "voiceAudio": "DESCHIDE_USA_VOICE_AUDIO", "voiceDefault": true, "tracks": [{"id": "fete", "name": "FETE", "color": "#ff6eaf"}, {"id": "baieti", "name": "BĂIEȚI", "color": "#50afff"}], "rows": [{"fete": "Deschide ușa, creștine", "baieti": null, "seconds": 5.03}, {"fete": null, "baieti": "Deschide ușa, creștine", "seconds": 5.03}, {"fete": "Că venim și noi la tine", "baieti": "Că venim și noi la tine", "seconds": 5.03}, {"fete": "La mulți ani, mulți ani cu bine", "baieti": "La mulți ani, mulți ani cu bine", "seconds": 5.03}, {"fete": null, "baieti": "Noi la Viflaim am fost", "seconds": 5.03}, {"fete": "Noi la Viflaim am fost", "baieti": null, "seconds": 5.03}, {"fete": "Unde s-a născut Hristos", "baieti": "Unde s-a născut Hristos", "seconds": 5.03}, {"fete": "La mulți ani, mulți ani cu bine", "baieti": "La mulți ani, mulți ani cu bine", "seconds": 5.03}, {"fete": "Și-am văzut și pe-a Sa mamă", "baieti": null, "seconds": 5.03}, {"fete": null, "baieti": "Și-am văzut și pe-a Sa mamă", "seconds": 5.03}, {"fete": "Pe care Maria o cheamă", "baieti": "Pe care Maria o cheamă", "seconds": 5.03}, {"fete": "La mulți ani, mulți ani cu bine", "baieti": "La mulți ani, mulți ani cu bine", "seconds": 5.03}, {"fete": null, "baieti": "Cum umblă din casă-n casă", "seconds": 5.03}, {"fete": "Cum umblă din casă-n casă", "baieti": null, "seconds": 5.03}, {"fete": "Ca pe Fiul să-L nască", "baieti": "Ca pe Fiul să-L nască", "seconds": 5.03}, {"fete": "La mulți ani, mulți ani cu bine", "baieti": "La mulți ani, mulți ani cu bine", "seconds": 5.03}, {"fete": "Umblă-n jos și umblă-n sus", "baieti": null, "seconds": 5.03}, {"fete": null, "baieti": "Umblă-n jos și umblă-n sus", "seconds": 5.03}, {"fete": "Ca să-L nască pe Iisus", "baieti": "Ca să-L nască pe Iisus", "seconds": 5.03}, {"fete": "La mulți ani, mulți ani cu bine", "baieti": "La mulți ani, mulți ani cu bine", "seconds": 5.03}, {"fete": null, "baieti": "Umblă-n sus și umblă-n jos", "seconds": 5.03}, {"fete": "Umblă-n sus și umblă-n jos", "baieti": null, "seconds": 5.03}, {"fete": "Ca să-L nască pe Hristos", "baieti": "Ca să-L nască pe Hristos", "seconds": 5.03}, {"fete": "La mulți ani, mulți ani cu bine", "baieti": "La mulți ani, mulți ani cu bine", "seconds": 5.03}, {"fete": "Tot umblând găsi apoi", "baieti": null, "seconds": 5.03}, {"fete": null, "baieti": "Tot umblând găsi apoi", "seconds": 5.03}, {"fete": "Un staul mândru de oi", "baieti": "Un staul mândru de oi", "seconds": 5.03}, {"fete": "La mulți ani, mulți ani cu bine", "baieti": "La mulți ani, mulți ani cu bine", "seconds": 5.03}, {"fete": null, "baieti": "Îngerii din cer coboară", "seconds": 5.03}, {"fete": "Îngerii din cer coboară", "baieti": null, "seconds": 5.03}, {"fete": "Staulul de-l înconjoară", "baieti": "Staulul de-l înconjoară", "seconds": 5.03}, {"fete": "La mulți ani, mulți ani cu bine", "baieti": "La mulți ani, mulți ani cu bine", "seconds": 5.03}, {"fete": "Îngerii cu flori în mână", "baieti": null, "seconds": 5.03}, {"fete": null, "baieti": "Îngerii cu flori în mână", "seconds": 5.03}, {"fete": "Împletesc mândră cunună", "baieti": "Împletesc mândră cunună", "seconds": 5.03}, {"fete": "La mulți ani, mulți ani cu bine", "baieti": "La mulți ani, mulți ani cu bine", "seconds": 5.03}, {"fete": null, "baieti": "Pe cunună-i scris frumos", "seconds": 5.03}, {"fete": "Pe cunună-i scris frumos", "baieti": null, "seconds": 5.03}, {"fete": "Astăzi s-a născut Hristos", "baieti": "Astăzi s-a născut Hristos", "seconds": 5.03}, {"fete": "La mulți ani, mulți ani cu bine", "baieti": "La mulți ani, mulți ani cu bine", "seconds": 5.03}, {"fete": "Pe cunună-i scris așa", "baieti": null, "seconds": 5.03}, {"fete": null, "baieti": "Pe cunună-i scris așa", "seconds": 5.03}, {"fete": "Că s-a născut Mesia", "baieti": "Că s-a născut Mesia", "seconds": 5.03}, {"fete": "La mulți ani, mulți ani cu bine", "baieti": "La mulți ani, mulți ani cu bine", "seconds": 5.03}, {"fete": null, "baieti": "Care cu puterea Sa", "seconds": 5.03}, {"fete": "Care cu puterea Sa", "baieti": null, "seconds": 5.03}, {"fete": "Va împărți lumea", "baieti": "Va împărți lumea", "seconds": 5.03}, {"fete": "La mulți ani, mulți ani cu bine", "baieti": "La mulți ani, mulți ani cu bine", "seconds": 5.03}, {"fete": "La mulți ani, mulți ani cu bine", "baieti": "La mulți ani, mulți ani cu bine", "seconds": 10.0}, {"fete": "⏸ Final", "baieti": "⏸ Final", "seconds": 3.87}]};
 const SAMPLE8 = {
   "name": "Leru-i ler",
   "prepSeconds": 5.8,
@@ -7536,13 +7232,13 @@ const TAG_DEFS = [
   { id: "copii", label: "Copii" },
 ];
 const CATALOG_META = [
-  { artist: "Colind tradițional românesc", duration: 69.6, icon: "⭐", score: 4.0, quality: "a cappella, ritm constant", tags: ["colinde", "romaneasca", "traditional"] },
+  { artist: "Corul de Cameră Preludiu", duration: 84.06, icon: "⭐", source: "https://www.youtube.com/watch?v=J-I8tV4XV9k", score: 3.6, quality: "cor a cappella, voce coborâtă, voce ON", tags: ["colinde", "romaneasca", "traditional"] },
   { artist: "Colind tradițional românesc", duration: 195.06, icon: "✨", source: "https://www.youtube.com/watch?v=HN5rPAxE0nY", score: 4.6, quality: "negativ cu voce slabă, calibrat", tags: ["colinde", "romaneasca", "traditional", "balade"] },
-  { artist: "Colind tradițional românesc", duration: 76.93, icon: "🔔", source: "https://www.youtube.com/watch?v=RBpuRFZXnQ0", score: 4.8, quality: "negativ curat, 3 voci", tags: ["colinde", "romaneasca", "traditional"] },
+  { artist: "Corul Madrigal", duration: 56.96, icon: "🔔", source: "https://www.youtube.com/watch?v=6WYgRo8Dtvo", score: 3.6, quality: "cor a cappella, voce coborâtă, voce ON", tags: ["colinde", "romaneasca", "traditional"] },
   { artist: "Colind internațional", duration: 98.20, icon: "🛷", source: "https://www.youtube.com/watch?v=I0wt0SCc47c", score: 4.9, quality: "negativ curat", tags: ["colinde", "pop", "international", "petrecere"] },
   { artist: "Colind tradițional românesc", duration: 161.64, icon: "🌟", source: "https://www.youtube.com/watch?v=GITHbkqIxhs", score: 4, quality: "voce coborâtă, ghid", tags: ["colinde", "romaneasca", "traditional", "balade"] },
   { artist: "Wham!", duration: 278.45, icon: "💔", source: "https://www.youtube.com/watch?v=JRNs1yGfbsU", score: 5.0, quality: "karaoke oficial, negativ original", tags: ["pop", "colinde", "international", "balade"] },
-  { artist: "Colind tradițional românesc", duration: 146.05, icon: "🚪", source: "https://www.youtube.com/watch?v=qoPusSJuBMA", score: 4.9, quality: "negativ curat", tags: ["colinde", "romaneasca", "traditional"] },
+  { artist: "Ștefan Hrușcă", duration: 264.01, icon: "🚪", source: "https://www.youtube.com/watch?v=3GnP2qBBGqI", score: 3.8, quality: "voce coborâtă, strofe complete, voce ON", tags: ["colinde", "romaneasca", "traditional"] },
   { artist: "Colind tradițional românesc", duration: 213.21, icon: "🌿", source: "https://www.youtube.com/watch?v=NozSVu3ae_I", score: 4.6, quality: "negativ curat", tags: ["colinde", "romaneasca", "traditional", "folk"] },
   { artist: "Fuego", duration: 198.95, icon: "🎄", source: "https://www.youtube.com/watch?v=OQ4adis20SM", score: 3.0, quality: "voce ghid audibilă", tags: ["colinde", "romaneasca", "pop", "balade"] },
   { artist: "Toni de la Brașov", duration: 173.57, icon: "🎅", source: "https://www.youtube.com/watch?v=kre7sv5XKbQ", score: 3.2, quality: "voce coborâtă, versuri reconstruite", tags: ["colinde", "romaneasca", "petrecere", "manele"] },
@@ -7757,11 +7453,11 @@ let audioEl = null;
 // Audio-urile se incarca lenes, doar melodia aleasa (nu toate 14 deodata).
 const AUDIO_FILES = {
   OCE_AUDIO: "audio-o-ce-veste.js?v=12",
-  IATA_AUDIO: "audio-iata.js?v=24",
+  IATA_AUDIO: "audio-iata.js?v=68",
   JINGLE_AUDIO: "audio-jingle.js?v=34",
   STEAUA_AUDIO: "audio-steaua.js?v=35",
   LAST_CHRISTMAS_AUDIO: "audio-last-christmas.js?v=37",
-  DESCHIDE_USA_AUDIO: "audio-deschide-usa.js?v=37",
+  DESCHIDE_USA_AUDIO: "audio-deschide-usa.js?v=68",
   LERUI_LER_AUDIO: "audio-lerui-ler.js?v=38",
   IMPODOBESTE_AUDIO: "audio-impodobeste-bradul.js?v=38",
   MANEA_AUDIO: "audio-manea-craciun.js?v=38",
@@ -7884,6 +7580,7 @@ const AUDIO_FILES = {
   CAROL_OF_THE_BELLS_AUDIO: "audio-carol-of-the-bells.js?v=67",
   WE_WISH_YOU_VOICE_AUDIO: "audio-we-wish-you-a-merry-christmas-voice.js?v=67",
   WE_WISH_YOU_AUDIO: "audio-we-wish-you-a-merry-christmas.js?v=67",
+
 };
 const audioLoads = {};
 function loadAudioFile(key) {
@@ -7968,7 +7665,14 @@ async function seekTo(seconds) {
     render(target);
   }
 }
+let wakeLock = null;
+async function keepScreenAwake() {
+  try { if ("wakeLock" in navigator && document.visibilityState === "visible") wakeLock = await navigator.wakeLock.request("screen"); } catch {}
+}
+function releaseScreen() { try { wakeLock && wakeLock.release(); } catch {} wakeLock = null; }
+document.addEventListener("visibilitychange", () => { if (state === "playing") keepScreenAwake(); });
 async function play() {
+  keepScreenAwake();
   const key = activeAudioKey();
   if (key && AUDIO_FILES[key] && !window[key]) {
     playBtn.textContent = "⏳ Se încarcă melodia…";
@@ -8002,6 +7706,7 @@ function pause() {
   cancelAnimationFrame(rafId);
 }
 function stop(next) {
+  releaseScreen();
   if (next === "done" && audioEl) audioEl.pause();
   state = next;
   playBtn.textContent = "▶ Pornește";
@@ -8456,6 +8161,7 @@ function renderCatalog() {
     const easy = meta.tags.includes("copii") || /jingle|feliz|ymca|haaland|dai dai/i.test(sample.name);
     const diff = hard ? ["🔴 Greu", "diff-hard"] : easy ? ["🟢 Ușor", "diff-easy"] : ["🟡 Mediu", "diff-mid"];
     card.appendChild(el("p", "song-diff " + diff[1], diff[0]));
+    if (sample.voiceAudio) card.appendChild(el("p", "voice-badge", "🎤 Voce ON/OFF"));
     const stars = "★".repeat(Math.round(meta.score)) + "☆".repeat(5 - Math.round(meta.score));
     const label = meta.score >= 4.8 ? "Karaoke perfect" : meta.score >= 4.2 ? "Foarte bun" : meta.score >= 3.5 ? "Bun · fun" : "Fun · voce ghid";
     const scoreEl = el("p", "song-score", stars + " " + meta.score.toFixed(1) + " · " + label);
